@@ -1,9 +1,9 @@
 # STATE
 
-Milestone: Bible Parts 0 to 12 saved: the Bible is complete.
-Step: no further parts. Building has not started.
-Passed: PART-00.md to PART-12.md saved verbatim and pushed. Layout of 0.8 in place.
-Failed: nothing.
-Next action: wait for Nir. Building (the Engine, Part 1) and the day-one tasks of 0.10 have not started and need his explicit go-ahead.
+Milestone: Bible Parts 0 to 12 saved: the Bible is complete. Google Play developer account created; identity verification is in progress.
+Step: stopped for the night on 13 December 2026. Driver's-license photos from both sides were submitted with Nir's phone. Google then required another document for verification. Nir will use his passport or national identity card tomorrow; they are at his parents' home. Building has not started.
+Passed: PART-00.md to PART-12.md saved verbatim and pushed. Layout of 0.8 in place. Personal Google Play developer account created for Nir Strulovitz and the USD 25 registration fee paid; receipt issued on 13 December 2026. Account dashboard reached successfully.
+Failed: identity verification is not complete; Google requested an additional document after the driver's-license upload.
+Next action: tomorrow, guide Nir from the actual screen, one action at a time, to resume the EXISTING personal developer account's identity verification. Remind him even if he does not ask: DO NOT register a new account and DO NOT pay again. Continue with his passport or national identity card. Afterwards complete the remaining trader-status, Android-device and contact-phone tasks shown by Google. Building still needs Nir's explicit go-ahead.
 
 Mode: all 12 parts are saved. No building until Nir says so; do not ask about it.

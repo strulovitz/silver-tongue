@@ -40,3 +40,13 @@
 
 ## 2026-12-13 (13)
 - Saved bible/PART-12.md verbatim and pushed. The Bible is complete (Parts 0 to 12).
+
+## 2026-12-13 (14)
+- Read the whole Bible and amendments, then guided Nir through Google Play Console signup.
+- Created a personal developer account with public developer name Nir Strulovitz, following Part 7.4.
+- Registration fee paid successfully; Google displayed "Developer account created" and sent the receipt.
+- Entered truthful experience and app-plan answers: first Android app, one app planned, no earnings, no special app category, website https://www.strulovitz.org.
+- Submitted clear photos of both sides of Nir's driver's license through Google's smartphone identity-verification flow.
+- Google then requested another document. Identity verification remains incomplete; Nir stopped for the night and plans to continue with his passport or national identity card tomorrow.
+- Tomorrow's instruction, to repeat even if Nir does not ask: resume the existing account from its current screen; do NOT register again and do NOT pay again. Guide him from screen views, one action at a time.
+- Trader-status declaration, Android-device verification and contact-phone verification remain. No app building started.
