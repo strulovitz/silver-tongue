@@ -1,0 +1,6 @@
+# LOG
+
+## 2026-12-13
+- Created repository strulovitz/silver-tongue with the layout of Bible 0.8.
+- Saved bible/PART-00.md verbatim.
+- Created memory/STATE.md, memory/LOG.md, memory/DECISIONS.md, bible/AMENDMENTS.md, config/settings.example.env and .gitignore.

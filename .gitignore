@@ -1,0 +1,6 @@
+# git-ignore for Silver Tongue. Rule 12: privacy by construction.
+
+config/settings.env
+logs/
+events/*
+!events/sample-meeting/
