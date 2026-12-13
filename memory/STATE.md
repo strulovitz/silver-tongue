@@ -1,7 +1,7 @@
 # STATE
 
-Milestone: Bible Part 0 saved.
-Step: repository created with the layout of 0.8.
-Passed: bible/PART-00.md saved verbatim; memory files created; repository pushed.
+Milestone: Bible Parts 0 and 1 saved.
+Step: waiting for Part 2.
+Passed: PART-00.md and PART-01.md saved verbatim and pushed. Layout of 0.8 in place.
 Failed: nothing.
-Next action: save Part 1 verbatim when Nir pastes it.
+Next action: save Part 2 verbatim when Nir pastes it. The Engine (Part 1) and the day-one tasks of 0.10 are not started; they wait for Nir's go-ahead.
