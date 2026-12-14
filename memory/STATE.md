@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 8, Hive of Hives, is LIVE. Nir's panel-08.png (1536x1024) is saved as story/episodes/001/panel-08.png and in the website repository; the full panel 8 block is on the live comic Page. The next answer is panel 9, Too Weak to Rule. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Fable's panel 8 answer is saved verbatim as story/episodes/001/answer-11.md; the image prompt is story/overview/prompts/panel-08.txt. Waiting for Nir's panel-08.png; then add the panel 8 block after panel 7 and make it live. The next answer is panel 9, Too Weak to Rule. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 7, The Monastery, is LIVE. Nir's panel-07.png (1536x1024) is saved as story/episodes/001/panel-07.png and in the website repository; the full panel 7 block is on the live comic Page. The next answer is panel 8, Hive of Hives. Google Play identity verification is still the open owner task.
