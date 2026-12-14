@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 10, The Fall of Big AI, is LIVE. Nir's panel-10.png (1536x1024) is saved as story/episodes/001/panel-10.png and in the website repository; the full panel 10 block is on the live comic Page. The next answer is panel 11, One and the Same. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Fable's panel 10 answer is saved verbatim as story/episodes/001/answer-13.md; the image prompt is story/overview/prompts/panel-10.txt. Waiting for Nir's panel-10.png; then add the panel 10 block after panel 9 and make it live. The next answer is panel 11, One and the Same. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 9, Too Weak to Rule, is LIVE. Nir's panel-09.png (1536x1024) is saved as story/episodes/001/panel-09.png and in the website repository; the full panel 9 block is on the live comic Page. The next answer is panel 10, The Fall of Big AI. Google Play identity verification is still the open owner task.
