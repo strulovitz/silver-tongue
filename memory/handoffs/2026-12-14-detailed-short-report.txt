@@ -1,0 +1,125 @@
+ENGINE TUNING — DETAILED SHORT REPORT
+
+Full run: 533 calls, 24m53s, 8 runs, 2 rounds. Tokens: 1,100,869 prompt and 121,323 completion. Cheat Sheet: valid, 51 moments. Two moments steps failed after retries.
+
+RUN r1_v1: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=13, cuts=0
+Dana: turns=5, cuts=0
+Marcus: turns=7, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=3, cuts=0
+
+RUN r1_v2: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('p3', 1, 2)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=11, cuts=1
+Dana: turns=8, cuts=0
+Marcus: turns=7, cuts=0
+Priya: turns=2, cuts=1
+Tom: turns=2, cuts=0
+
+RUN r1_v3: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('OUR_GUY', 3, 13)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=13, cuts=3
+Dana: turns=8, cuts=0
+Marcus: turns=5, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=2, cuts=0
+
+RUN r1_v4: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('OUR_GUY', 3, 12)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=3
+Dana: turns=5, cuts=0
+Marcus: turns=6, cuts=1
+Priya: turns=2, cuts=0
+Tom: turns=5, cuts=0
+
+RUN r2_v1: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=0
+Dana: turns=10, cuts=0
+Marcus: turns=3, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=3, cuts=0
+
+RUN r2_v2: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=0
+Dana: turns=5, cuts=0
+Marcus: turns=4, cuts=0
+Priya: turns=5, cuts=0
+Tom: turns=4, cuts=0
+
+RUN r2_v3: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('OUR_GUY', 3, 12)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=3
+Dana: turns=3, cuts=0
+Marcus: turns=10, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=3, cuts=0
+
+RUN r2_v4: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=11, cuts=1
+Dana: turns=4, cuts=0
+Marcus: turns=9, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=4, cuts=0
+
+NEXT SPEAKER, IN TWO LINES
+The Stage manager picks first; existing guards still prevent repeats and bring OUR_GUY in regularly. If the avatar's latest line ends in a question naming someone, the last person named speaks next.
+Otherwise, anyone silent for 12 turns speaks next; when several qualify, the person silent longest goes first.
+
+WHAT ENDS A RUN
+A run ends naturally only when the Stage manager returns end=true at or after MIN_TURNS. Otherwise it ends at MAX_TURNS.
+Actual endings: {'max_turns': 8}
+
+GHOST PROMPT FILE, WHOLE
+You are playing {{NAME}}, {{ROLE}}, in a simulated conversation. Stay in character completely.
+YOUR PRIVATE SHEET (nobody else sees it): {{SHEET}}
+THE SETTING: {{SETTING}}
+YOUR MOOD AND PLAN TODAY: {{MOOD}}
+THE OTHERS PRESENT: {{PUBLIC_CAST}}
+THE CONVERSATION SO FAR:
+{{TRANSCRIPT}}
+WHAT YOU ARE TRYING TO DO RIGHT NOW: {{DIRECTION}}
+Speak now as {{NAME}}: one to three spoken sentences, in this person's own style. Go after what you want and protect what you hide. Do not help {{OUR_GUY_NAME}} unless it serves you. Real people interrupt, dodge, push, change the subject and ask awkward questions. No narration, no actions, no stage directions, never speak for anyone else.
+RULES FOR THIS TURN (they win over anything above that disagrees):
+- Make one point: one demand or one question, in at most two spoken sentences. Never stack several demands in one turn.
+- Speak only for yourself. Do not state another person's position or wishes for them; leave that for them to say.
+- Do not repeat yourself. If you have made the same demand or asked the same question twice without getting what you want, do not say it a third time: carry out what you threatened, change your offer, or move to a different concern from your sheet. Do not start two of your turns the same way.
+- When someone gives you a clear answer or corrects you, treat it as said and react to it. Do not ask for it again.
+- Use only facts from your sheet and words actually spoken above. Never claim that someone said something that is not in the conversation.
+Return: {"says": ""}
