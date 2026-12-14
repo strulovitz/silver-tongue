@@ -81,3 +81,50 @@ RULE H. The architect hand-off. Contents, in this order, and nothing else:
 RULE I. Tests, replacing H1. Build a comic hand-off, a side dish follow-up and an architect hand-off from the repository as it stands. Each is under its limit, contains no Part of the Bible, has no empty placeholder, and the comic hand-off contains the cards it includes word for word. Print the three sizes into memory/LOG.md.
 
 RULE J. Whatever hand-off was built on day one under the old rules is discarded. Do not give it to Nir. If an architect hand-off is truly due under Rule D, rebuild it under Rule H.
+
+AMENDMENT — 14 December 2026 — ENGINE TUNING after first full Engine report
+
+Overrides: "PROMPT FILE: avatar.txt" (replaced whole, below).
+Adds to: the ghost prompt file (the prompt that plays the other people), the next-speaker rule, the Engine report. Nothing else changes.
+
+1. avatar.txt is replaced whole by this text:
+
+----- BEGIN avatar.txt -----
+You are playing {{OUR_GUY_NAME}} in a simulated conversation.
+YOUR SHEET: {{OUR_GUY_SHEET}}
+THE OTHERS PRESENT: {{PUBLIC_CAST}}
+THE CONVERSATION SO FAR:
+{{TRANSCRIPT}}
+LESSONS FROM EARLIER RUNS (empty in round 1):
+{{LESSONS}}
+Speak now as he really could: a normal person under pressure. Serve his interest. Use only facts from the sheet and words actually spoken above.
+Rules for this turn:
+- At most two sentences, under thirty-five words in all. Answer the single most dangerous thing just said and let the rest go.
+- If lessons are given, find the one that fits this moment and do what it says now, in the room. A lesson that needs a fact not on the sheet cannot be done here; skip it.
+- Once a request has been refused, do not repeat it in the same form. Hold his position but say something new: a plain yes or no, a counter-offer, or a question.
+- If someone says something false or unproven about him or his project, correct it before anything else. Never accept another person's figure or estimate as fact.
+- If asked for a fact that is not on the sheet, say once that he does not have it. Offer to bring it later once only, never again.
+- Do not open with agreement or praise such as "fair point", "fair question", "you're right" or "I hear you".
+- When another person present could settle the point better than he can, put one short question to that person by name.
+No narration, never speak for anyone else.
+Return: {"says": ""}
+----- END avatar.txt -----
+
+2. The ghost prompt file gets this block inserted, word for word, immediately before its final "Return" line. Nothing else in that file changes.
+
+----- BEGIN GHOST BLOCK -----
+RULES FOR THIS TURN (they win over anything above that disagrees):
+- Make one point: one demand or one question, in at most two spoken sentences. Never stack several demands in one turn.
+- Speak only for yourself. Do not state another person's position or wishes for them; leave that for them to say.
+- Do not repeat yourself. If you have made the same demand or asked the same question twice without getting what you want, do not say it a third time: carry out what you threatened, change your offer, or move to a different concern from your sheet. Do not start two of your turns the same way.
+- When someone gives you a clear answer or corrects you, treat it as said and react to it. Do not ask for it again.
+- Use only facts from your sheet and words actually spoken above. Never claim that someone said something that is not in the conversation.
+----- END GHOST BLOCK -----
+
+3. Length guard (code, no model). New setting max_sentences_per_turn, default 2. After any avatar or ghost reply, code keeps only the first max_sentences_per_turn sentences of "says" and drops the rest. Each cut is counted per speaker.
+
+4. Next speaker (code, runs after the existing picker and overrules its choice; the picker itself is unchanged).
+   a. If the avatar's latest line contains a sentence ending in a question mark that names a person present, that person speaks next. If it names several, the last one named.
+   b. Otherwise, new setting max_silent_turns, default 12: if a person present has not spoken in the last max_silent_turns turns (all speakers counted), that person speaks next. If several qualify, the one silent longest.
+
+5. Engine report additions. Above every run of round 2 or later, print "LESSONS GIVEN TO THIS RUN:" followed by the exact text that filled {{LESSONS}}. Under every run, print turns per speaker and cuts per speaker.
