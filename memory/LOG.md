@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (26)
+- Fable sent the panel 11 answer. Saved it verbatim as story/episodes/001/answer-14.md.
+- Saved the image prompt exactly as story/overview/prompts/panel-11.txt.
+- Waiting for Nir's panel-11.png; then add the panel 11 block after panel 10 and make it live.
+- The next answer is panel 12, the last one.
+
 ## 2026-12-14 (25)
 - Nir's panel 10 image (1536x1024) is saved as story/episodes/001/panel-10.png; the same file is the live panel image in the website repository.
 - The full PANEL 10 BLOCK is live on the comic Page after panel 9; the page and image answer 200.
