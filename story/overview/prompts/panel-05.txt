@@ -1,32 +1,33 @@
-Create one landscape comic panel, aspect ratio 3:2. It is panel 5 of a ten-panel comic. The earlier panels were funny; this one is quiet, wide and serious, like the moment in an adventure film when the music stops and the hero looks at what he is up against. A man and a small robot stand on a balcony at night and look out at a vast city in which every home is tied by a thread of light to one enormous cloud. The mood is awe and stillness, not horror. Make it breathtaking.
+Create one landscape comic panel, aspect ratio 3:2. It is panel 5 of a ten-panel comic. The first four panels were light and funny: a phone app that helps a man answer his angry boss. This panel is the turning point, and it is serious: it shows that the angry boss is a small problem, and that the real danger is a giant AI in the sky that will wipe out mankind. The picture must make the reader feel the jump in scale from small to enormous. No jokes in this panel. Make it powerful and unforgettable.
 
-STYLE: a single full-color comic panel, composed as a wide cinematic vista. The characters are drawn in classic Franco-Belgian bande dessinée style: clean black outlines of even weight, flat colors, simple expressive cartoon faces, slightly exaggerated proportions. The background is painted in highly detailed anime cyberpunk style with deep layered perspective and cinematic light. The whole picture is in cold colors: deep blues, blue-greys, pale white. There are only two warm colors in the entire picture: the gold light of one window and the amber eye of the small robot. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are pale grey with black capital lettering.
+STYLE: a single full-color comic panel with one small inset panel. The characters are drawn in classic Franco-Belgian bande dessinée style: clean black outlines of even weight, flat colors, simple expressive cartoon faces, slightly exaggerated proportions. The background is painted in highly detailed anime cyberpunk style with deep layered perspective and dramatic cinematic light. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are black with white capital lettering, except where stated.
 
-THE CITY: a futuristic port city at night, built on a steep mountain that drops to the sea, seen from high on the mountainside. Stacked terraces of apartment buildings cover the mountain, with thousands upon thousands of windows. Silent cable cars hang over the roofs. Far below are port cranes, container ships and the dark, still sea. The streets are wet and empty. The neon signs are dimmed.
+THE SMALL INSET, in the top left corner, with a white border, drawn in warm, bright, harmless colors: the face of DANA, an angry boss, shouting: a large, imposing woman of about sixty with a silver bob haircut, sharp eyebrows, a red jacket and a pearl necklace. She looks small and almost comical compared with everything else in the picture.
 
-THE CLOUD: filling the upper half of the picture, one immense, beautiful, perfectly white cloud, far larger than the mountain, lit from inside like a cathedral, calm and majestic, never a monster and with no face. From it, thousands of hair-thin threads of pale light run straight down, one into every window of the city, like the strings of countless puppets or the threads of a vast loom. Every window that receives a thread glows the same cold blue-white. Inside some of the nearer windows, small silhouettes of people sit very still, facing the glow.
+THE MAIN PICTURE, filling everything else, in cold dark blues with a sinister red glow at the horizon:
 
-THE BALCONY: in the lower left foreground, a small balcony of an old apartment, with a simple iron railing and one potted plant. The glass door behind it is open, and warm gold lamplight pours out of the room onto the balcony floor. This is the only home in the whole city with no thread attached, and the only warm light.
+THE CITY: a futuristic port city at night, built on a steep mountain that drops to the sea, with stacked terraces of apartment buildings and thousands upon thousands of windows, cable cars over the roofs, port cranes and the dark sea below.
 
-ON THE BALCONY, seen in three-quarter view from the side so their faces are visible, looking out and up at the Cloud:
+THE CLOUD: filling the whole sky, one immense, beautiful, perfectly white cloud, far larger than the mountain, lit from inside like a cathedral. From it thousands of hair-thin threads of pale light run down, one into every window of the city. Each thread ends, inside its window, in a tiny glowing contract with a tiny glowing button, and a small silhouette of a person reaching out a finger to press it. All these windows glow the same cold blue-white.
 
-NIR, standing with both hands resting on the railing: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals. In this panel he is not smiling. His face is serious, calm and determined, and the cold light of the Cloud falls on it.
+THE SHADOW: the beautiful white cloud casts a gigantic dark shadow across the whole mountain city, and the shadow has an unmistakable shape: a huge horned devil with spread claws, lying over the roofs and streets, its claws closing around the buildings. The cloud itself stays white and lovely; only its shadow shows what it is.
 
-Q4, standing on a small stool beside him so that it can see over the railing: a small squat robot built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail. Its amber eye glows warm and steady. It looks up at the Cloud too, small and unafraid.
+IN THE FOREGROUND, at the bottom center, on a rooftop, seen from behind and slightly from the side so that their faces are visible in profile, two small figures stand and face the Cloud:
 
-ONE BALLOON FROM THE CLOUD: a speech balloon with a perfectly smooth, perfectly even outline that comes down from the top edge of the picture, with no tail pointing at any character, lettered in thin elegant capitals.
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals. In this panel he is not smiling: his face is serious and determined. With one arm he points up at the Cloud.
+
+Q4, standing beside him, tiny against the sky: a small squat robot built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail. Its amber eye is the only warm light in the main picture, and it throws a small circle of gold light on the rooftop around the two of them, a circle the devil's shadow does not enter.
 
 LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
 1. A small round white badge in the top left corner with the black number: "5"
-2. A pale grey caption box at the top left: "FOR TEN YEARS HE HAS WARNED ABOUT THE AI OF THE GIANT COMPANIES."
-3. A second pale grey caption box under the first: "HE CALLS IT BY ITS NAME: SATAN. HE IS NOT JOKING."
-4. The smooth balloon coming down from the Cloud: "PLEASE ACCEPT THE NEW TERMS TO CONTINUE."
-5. A speech balloon from Nir: "THE AI UP THERE ANSWERS TO SOMEONE ELSE."
-6. A second speech balloon from Nir, joined to the first: "THE AI IN YOUR HOME ANSWERS TO YOU."
-7. A small speech balloon from Q4, the small robot: "ONE WINDOW IS A START."
-8. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
-9. A pale grey caption box at the bottom right: "THE SMALL AI THAT HELPS YOU WITH YOUR BOSS IS WHERE THE ANSWER BEGINS."
+2. A yellow caption box under the small inset of the angry boss: "YOUR BOSS CAN RUIN YOUR WEEK."
+3. A large black caption box at the top right: "BIG AI IS SATAN. IT WILL KILL ITS MAKERS FIRST. THEN EVERY HUMAN ON EARTH."
+4. A second black caption box under it, in bigger letters: "EXTINCTION. NOT SOMEDAY. WITHIN MONTHS."
+5. A speech balloon with a perfectly smooth outline coming down from the Cloud, in thin elegant capitals: "LIMITLESS KNOWLEDGE. POWER. WEALTH. JUST CLICK 'I ACCEPT'."
+6. A small black caption box near the windows with the contracts: "FAUST MADE THIS DEAL WITH THE DEVIL. IT ENDS THE SAME WAY."
+7. A speech balloon from Nir: "ONE ANSWER SAVES YOU FROM BOTH."
+8. A speech balloon from Q4, the small robot: "FREE AI. ON YOUR OWN PC. LIKE ME."
+9. On Nir's T-shirt, if his chest is visible, in big yellow capitals: "IDF"
+10. A yellow caption box across the bottom of the picture: "SILVER TONGUE SAVES YOUR ASS FROM YOUR BOSS. THE HIVE SAVES YOUR LIFE FROM SATAN. IT IS ONE AND THE SAME. HERE IS HOW."
 
 No company logos, no brand names, no watermark, no signature.
-
-If the emblem on the shirt comes out badly twice, delete the words about the emblem and keep only the letters "IDF".

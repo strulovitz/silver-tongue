@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (13)
+- Fable replaced the panel 5 answer with a new plan and a new panel 5, The Bigger Problem. Saved the new answer verbatim as story/episodes/001/answer-8.md.
+- Replaced the panel 5 image prompt with the new one in story/overview/prompts/panel-05.txt; the old prompt is thrown away (the old answer is kept as story/episodes/001/answer-7.md).
+- Saved the new 10-panel plan and the exact numbers in story/overview/plan.md.
+- The HTML text for all panels comes in one block after panel 10. The next panel is panel 6, One Hive. Waiting for Nir's panel-05.png (The Bigger Problem).
+
 ## 2026-12-14 (12)
 - Fable sent the panel 5 answer. Saved it verbatim as story/episodes/001/answer-7.md.
 - Saved the image prompt exactly as story/overview/prompts/panel-05.txt.
