@@ -1,0 +1,7 @@
+OUR GUY'S GOAL:
+{{GOAL}}
+SOURCE FILE NAME: {{SOURCE_NAME}}
+SOURCE TEXT:
+{{SOURCE_TEXT}}
+Condense this source into notes relevant to our guy's goal. Keep every fact that could matter in the conversation; remove repetition and irrelevant material. Do not invent facts.
+Return: {"notes": ""}

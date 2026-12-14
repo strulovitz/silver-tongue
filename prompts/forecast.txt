@@ -1,0 +1,4 @@
+ALL SHEETS: {{SHEETS}}
+ALL COACH REPORTS, BY ROUND: {{COACH_REPORTS}}
+Forecast the real conversation for our guy to read the night before. Reason in writing: start from the people and what they want, extend along how the runs went, then correct for what surprised us, like an archer aiming the second arrow into the wind measured by the first. Give your confidence in words, name the surprises that are more likely than they look, and say what you would not bet on.
+Return: {"reasoning": "", "headline": "at most 12 words", "tldr": "two or three sentences", "forecast": "how it will probably go, by theme", "people": [{"id": "p1", "expect": "what this person will probably do and want from him"}], "do": ["three things"], "dont": ["three things"], "opening": "how he should open"}

@@ -1,0 +1,14 @@
+{
+  "meeting": {
+    "SMART": "shows he understands the matter",
+    "FUNNY": "light, never at another person's expense",
+    "BOSS": "pleases the most senior person present",
+    "PEERS": "makes his equals like him"
+  },
+  "date": {
+    "WITTY": "quick and playful",
+    "WARM": "sincere and romantic",
+    "COOL": "relaxed and confident",
+    "CURIOUS": "shows real interest in her"
+  }
+}

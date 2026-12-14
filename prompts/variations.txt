@@ -1,0 +1,6 @@
+THE SHEETS:
+{{SHEETS}}
+EARLIER ROUNDS AND WHAT THE COACH LEARNED (empty in round 1):
+{{EARLIER}}
+Write {{COUNT}} variations of how this conversation could go. In round 1 the first is the most probable course and the others are different kinds of trouble that fit these people: hostility, a surprise, a change of subject, an alliance against him, pressure to decide on the spot. In later rounds, write new variations that test the Coach's lessons and go where earlier rounds did not. Each must differ in what happens, not in wording.
+Return: {"variations": [{"title": "", "twist": "what is different this time", "opening": "how it starts and who starts it", "moods": [{"id": "p1", "mood": "", "secret_plan": "what this person intends to do in this variation"}], "trouble": "the hard moment that should arrive for our guy"}]}

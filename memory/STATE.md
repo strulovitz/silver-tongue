@@ -1,14 +1,13 @@
 # STATE
 
-2026-12-14 evening: Milestone A1 is complete. The twelve-panel comic is complete and live. Track A has started on the laptop.
+2026-12-14 night: Milestones A1 and A2 are complete. The twelve-panel comic is complete and live. Track A has a working, resumable Engine.
 
-Google Play: the existing personal developer account is active. Nir's national ID photos were submitted successfully and Google says identity verification may take a few days. Non-trader status was declared and saved. Android-device access was verified with the Google Play Console phone app. Contact-phone verification remains blocked until Google approves the identity documents. Do not create another account or pay again.
+Google Play: the existing personal developer account is active. National-ID verification is still under Google review. Non-trader status and Android-device access are complete. Contact-phone verification remains blocked until identity approval. Do not create another account or pay again.
 
-A1 results:
-- Battery test passed and recorded. On mains, qwen3:8b hardware-only generation was about 85 tokens/second after warm-up. During 20 minutes on battery with the lid closed in an open-top bag, generation averaged about 49 tokens/second, battery fell from 96% to 31%, and the highest GPU temperature was 55 C. The test did not stop for heat. Raw results: logs/a1-battery-test.jsonl.
-- Lid test passed: the heartbeat had no gap while the lid was closed.
-- Rode USB microphone test passed: 35 seconds of synthetic English speech played about two metres from the transmitter was recorded clearly enough for Nir to understand. Raw recording: logs/a1-rode-test.wav.
-- Phone-hotspot link test passed with mobile data off. Laptop to phone: ping 3/3 to the phone gateway. Phone to laptop: the phone loaded the test page from the laptop. The working method is phone hotspot, laptop joins. Raw results: logs/a1-link-retry.jsonl.
-- Full OpenJDK 21, adb, and the official Android command-line tools are installed. adb devices -l detects Nir's Samsung SM-S908E as an authorized USB device.
+A1: battery, lid, Rode microphone, phone-hotspot networking, full JDK, Android command-line tools and authorized Samsung adb detection all passed. The 20-minute bag test averaged about 49 tokens/second on battery versus 85 on mains, used 65 battery percentage points, and reached 55 C maximum.
 
-Next action: begin milestone A2, the Engine, following bible/PART-01.md. Copy only the permitted functions from crystal-balls/common.py, keep the MIT notice, create the sample event and prompts, and implement the Engine with resumable tests. Development language models must be cloud models through OpenRouter until A6. Choose real model slugs with Nir from the live OpenRouter list and ask for the key only when settings.env is needed.
+A2: T1 to T5 passed with the current allocation. Director google/gemini-4-hydrogen; Coach openai/gpt-6.1-terra; Stage moonshotai/kimi-k3.1-pro; Avatar anthropic/claude-haiku-5.5; Cast tencent/hy4, inclusionai/ling-3.2-flash, deepseek/deepseek-v4.1-flash-1017, openai/gpt-6-luna, qwen/qwen4-35b-a3b, upstage/solar-mini-4-5. Six offline Engine tests pass. T2 completed two runs and a valid Cheat Sheet. T3 proved a killed run resumes without repeating finished steps. T4 completed all eight runs in two rounds in 26 minutes 55 seconds, with 577 calls, 1,305,051 prompt tokens and 112,680 completion tokens. The Cheat Sheet is valid with 65 moments. One moments_r2_v4 step failed after retries and was logged; the Engine continued as required. T5 produced events/t4-meeting/REPORT.txt with all required sections.
+
+Nir approved trying his 13-word retry-margin idea directly in memory/DECISIONS.md; it fixed the failed gaps step. Qwen4 Max was removed after reproducibly returning input JSON instead of the Stage object. An exact later diagnostic reproduced that failure.
+
+Next action: make the one-time ENGINE TUNING architect hand-off from events/t4-meeting/REPORT.txt, as required by bible/PART-01.md section 1.13. Nir pastes it into a new chat with the architect and returns the answer. Then file any amendment and begin milestone A3 (Live) without changing prompts autonomously.

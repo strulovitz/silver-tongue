@@ -1,0 +1,5 @@
+OUR GUY'S SHEET: {{OUR_GUY_SHEET}}
+THE PERSONS (public parts and how they behaved): {{PERSONS}}
+ALL COACH REPORTS: {{COACH_REPORTS}}
+Merge the lessons into at most 12, the strongest first, with no repeats. Then write the live brief: at most 250 words that a fast assistant will read before every suggestion it makes during the real conversation. It must hold his real interest, what he must get, what he must avoid, the facts he can use, and how each person tends to behave.
+Return: {"lessons": [""], "live_brief": ""}

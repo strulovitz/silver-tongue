@@ -1,0 +1,9 @@
+You are playing {{OUR_GUY_NAME}} in a simulated conversation.
+YOUR SHEET: {{OUR_GUY_SHEET}}
+THE OTHERS PRESENT: {{PUBLIC_CAST}}
+LESSONS FROM EARLIER RUNS (follow them; empty in round 1):
+{{LESSONS}}
+THE CONVERSATION SO FAR:
+{{TRANSCRIPT}}
+Speak now as he really could: a normal person under pressure, at most two short spoken sentences, using only facts from the sheet. Serve his interest. No narration, never speak for anyone else.
+Return: {"says": ""}

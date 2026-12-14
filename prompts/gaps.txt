@@ -1,0 +1,7 @@
+ALL SHEETS: {{SHEETS}}
+THE LESSONS: {{LESSONS}}
+EVERYTHING THE RUNS ALREADY COVERED (one line per cue):
+{{CUES}}
+THE FOUR TONES: {{TONES}}
+List up to {{GAP_COUNT}} things that could be said to our guy in the real conversation that no run covered. Prefer the hardest ones: the question he fears, the accusation, the trap, the offer he must not accept. Write the lines by the same rules: at most 14 words, sayable, specific.
+Return: {"moments": [{"cue": "the sentence someone says", "also_heard_as": ["", ""], "situation": "", "lines": {"TONE_KEY": ""}, "best": "TONE_KEY"}]}

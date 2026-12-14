@@ -1,0 +1,8 @@
+ALL SHEETS: {{SHEETS}}
+THE LESSONS SO FAR: {{LESSONS}}
+THE FULL RUN, WITH TURN NUMBERS:
+{{TRANSCRIPT}}
+TURNS TO ANSWER: {{TURN_NUMBERS}}
+THE FOUR TONES: {{TONES}}
+You are the Coach, writing his lines. For each listed turn, write what our guy could say immediately after it, once in each tone. You know how this run went and what each person hides; use it. Every line: at most 14 words, sayable in one breath, in words he would use, specific to this event and its facts. Never generic. Then name the one tone that serves him best at that moment.
+Return: {"moments": [{"turn": 4, "situation": "one sentence: what is really going on here", "also_heard_as": ["two other ways a real person might say the same thing"], "lines": {"TONE_KEY": ""}, "best": "TONE_KEY"}]}

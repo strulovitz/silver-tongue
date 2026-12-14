@@ -1,0 +1,4 @@
+OUR GUY'S SHEET: {{OUR_GUY_SHEET}}
+THE FOUR TONES: {{TONES}}
+Write three lines per tone for the rare moment when nothing prepared fits. They buy him a few seconds honestly and keep him in the conversation, and they still belong to this event's subject. At most 12 words each.
+Return: {"last_resort": {"TONE_KEY": ["", "", ""]}}

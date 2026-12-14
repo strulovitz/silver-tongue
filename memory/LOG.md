@@ -224,3 +224,13 @@
 - A1e: installed default-jdk/OpenJDK 21, adb, and Google's official command-line tools under ~/Android/Sdk/cmdline-tools/latest. adb devices -l detects SM-S908E as an authorized USB device. Milestone A1 is complete.
 - Saved the desktop microphone-test handoff as memory/handoffs/2026-12-14-desktop-microphone-test.txt and pushed it separately in commit 55d7c9e.
 - Next: begin A2, the Engine, using cloud models through OpenRouter as required by the Bible.
+
+## 2026-12-14 (32)
+- Built the Engine foundation, all Part 1 prompts, the sample event, JSON validators, resumable simulation rounds, spending and stop guards, Python-only packing and plain-text reporting. Six offline tests pass, including clean stop, mid-run resume and prevention of incomplete Cheat Sheets.
+- Nir chose the final model allocation: Director google/gemini-4-hydrogen; Coach openai/gpt-6.1-terra; Stage moonshotai/kimi-k3.1-pro; Avatar anthropic/claude-haiku-5.5; Cast tencent/hy4, inclusionai/ling-3.2-flash, deepseek/deepseek-v4.1-flash-1017, openai/gpt-6-luna, qwen/qwen4-35b-a3b, upstage/solar-mini-4-5. T1 passed all ten roles/models with thinking off where required.
+- Qwen4 Max was removed from Stage after three wrong JSON responses at each of two turns. A later controlled diagnostic with a complete 486-token prompt reproduced the fault: Qwen4 Max returned the input cast array rather than the requested next/direction/end object. The exact request and raw response are in logs/engine/qwen-stage-diagnostic-request.json and qwen-stage-diagnostic-response.json.
+- Fresh T2 completed two runs in 6 minutes 51 seconds with 72 calls. The Cheat Sheet passed validation. The optional gaps step initially failed on a 15-word line; Nir approved a 13-word retry margin, which fixed it. The final T2 Cheat Sheet has 28 valid moments after 75 calls.
+- T3 killed the Engine after two turns. It resumed at turn 3, did not repeat Sheets or Variations, completed both 12-turn runs without duplicate turn numbers, and produced a valid Cheat Sheet with 72 calls.
+- Full T4 completed all eight runs in two rounds in 26 minutes 55 seconds. Totals: 577 calls, 1,305,051 prompt tokens and 112,680 completion tokens. All runs finished. moments_r2_v4 failed after retries and was logged; the Engine continued. The Cheat Sheet is valid with 65 moments.
+- T5 wrote events/t4-meeting/REPORT.txt with the Forecast, final lessons, one full run from each round, both Coach reports and 20 moments with four lines. The builder read the entire report. Milestone A2 is complete.
+- Next: the one-time ENGINE TUNING architect hand-off from the T4 report, then A3.

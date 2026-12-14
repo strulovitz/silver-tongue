@@ -1,0 +1,6 @@
+ALL SHEETS, INCLUDING WHAT EACH PERSON HIDES: {{SHEETS}}
+THE VARIATION THAT WAS PLAYED: {{VARIATION}}
+THE FULL RUN, WITH TURN NUMBERS:
+{{TRANSCRIPT}}
+You are the Coach. You see everything and you know how it ended. Judge only by our guy's real interest. Be blunt. Find where he lost ground, where he gained it, and what he was not ready for.
+Return: {"outcome": "how it ended for him, in three sentences", "turning_points": [{"turn": 7, "what_happened": "", "better": "what he should have said or done, and why"}], "lessons": ["plain advice he can follow next time, one or two sentences each, at most 6"], "surprises": ["what the others did that he was not ready for"]}
