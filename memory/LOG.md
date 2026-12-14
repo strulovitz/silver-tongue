@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-14
+- Saved the architect's answer verbatim as story/episodes/001/answer.md: the corrected NIR card, the hero image prompt, and the amendment.
+- Appended the amendment block verbatim to bible/AMENDMENTS.md.
+- Created story/book/characters.md with the frozen cards, using the corrected NIR card.
+- Created story/book/facts.md with the true material and the two added facts.
+- The next panel to write is panel 1, The Moment.
+
 ## 2026-12-13
 - Created repository strulovitz/silver-tongue with the layout of Bible 0.8.
 - Saved bible/PART-00.md verbatim.

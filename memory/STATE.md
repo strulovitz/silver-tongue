@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14: The architect's corrected NIR card, hero image prompt and amendment are saved. story/book/characters.md and story/book/facts.md are frozen. The next panel to write is panel 1, The Moment. Google Play identity verification is still the open owner task.
+
 Milestone: Bible Parts 0 to 12 saved: the Bible is complete. Google Play developer account created; identity verification is in progress.
 Step: stopped for the night on 13 December 2026. Driver's-license photos from both sides were submitted with Nir's phone. Google then required another document for verification. Nir will use his passport or national identity card tomorrow; they are at his parents' home. Building has not started.
 Passed: PART-00.md to PART-12.md saved verbatim and pushed. Layout of 0.8 in place. Personal Google Play developer account created for Nir Strulovitz and the USD 25 registration fee paid; receipt issued on 13 December 2026. Account dashboard reached successfully.
