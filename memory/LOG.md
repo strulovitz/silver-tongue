@@ -259,3 +259,9 @@
 - At Nir's explicit instruction, prepared the Engine tuning report-back for Fable. It contains the untrimmed r2_v3 run with its lessons and Coach report, 10 moments, all per-speaker counts, the failed cut test, the next-speaker rules, and the whole ghost prompt. The impossibility of fitting every round-two transcript under the 30,000-character cap is stated plainly in the hand-off and in memory/DECISIONS.md.
 - Report-back size: 29,199 characters, about 7,300 tokens. Saved as memory/handoffs/2026-12-14-engine-tuning-report-back.txt.
 - Next: Nir pastes the report-back into a new Fable chat and returns the answer.
+
+## 2026-12-14 (36) — STOPPED FOR THE NIGHT
+- Nir decided to work tomorrow with GPT-6.3 Astra as architect instead of Claude Fable, and DeepSeek V4.1 Flash as builder instead of Kimi K3.1 Pro. Appended this decision to bible/AMENDMENTS.md and memory/DECISIONS.md. The Engine's model allocation does not change.
+- Replaced the unwanted large report-back with a 4,633-character detailed short report in memory/handoffs/2026-12-14-detailed-short-report.txt, pushed in commit c211308.
+- Recorded the exact stopping point in memory/STATE.md: A1 and A2 complete; the tuned full run finished; the cut-rate test fails in 4 of 8 runs; A3 has not started; the Captain's Log interview is unanswered; no new comic or side-dish hand-off exists; nothing is running.
+- Tomorrow the next builder reads the whole Bible, all amendments and the three memory files, then gives Nir a short plain status and waits for his explicit direction.

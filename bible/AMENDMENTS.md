@@ -128,3 +128,7 @@ RULES FOR THIS TURN (they win over anything above that disagrees):
    b. Otherwise, new setting max_silent_turns, default 12: if a person present has not spoken in the last max_silent_turns turns (all speakers counted), that person speaks next. If several qualify, the one silent longest.
 
 5. Engine report additions. Above every run of round 2 or later, print "LESSONS GIVEN TO THIS RUN:" followed by the exact text that filled {{LESSONS}}. Under every run, print turns per speaker and cuts per speaker.
+
+AMENDMENT — 14 December 2026 — BUILDER AND ARCHITECT FOR TOMORROW
+
+Nir has decided that tomorrow, 15 December 2026, GPT-6.3 Astra will replace Claude Fable as the architect, and DeepSeek V4.1 Flash will replace Kimi K3.1 Pro as the builder in OpenCode. This changes who does those jobs; it does not change the Engine's model allocation or any technical setting. All other Bible rules and amendments remain in force, including CHEAP HAND-OFFS. The next builder must first read the whole Bible, all amendments, and the three memory files, then follow memory/STATE.md exactly.
