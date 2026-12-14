@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 7, The Monastery, is LIVE. Nir's panel-07.png (1536x1024) is saved as story/episodes/001/panel-07.png and in the website repository; the full panel 7 block is on the live comic Page. The next answer is panel 8, Hive of Hives. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Fable's panel 7 answer is saved verbatim as story/episodes/001/answer-10.md; the image prompt is story/overview/prompts/panel-07.txt. Waiting for Nir's panel-07.png; then add the panel 7 block after panel 6 and make it live. The next answer is panel 8, Hive of Hives. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 6, One Hive, is LIVE. Nir's image is saved as panel-06.png in both repos (the source file was named panel7, but the badge says 6); the full panel 6 block is on the live comic Page. The next answer is panel 7, The Monastery. Google Play identity verification is still the open owner task.
