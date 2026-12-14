@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (22)
+- Fable sent the panel 9 answer. Saved it verbatim as story/episodes/001/answer-12.md.
+- Saved the image prompt exactly as story/overview/prompts/panel-09.txt.
+- Waiting for Nir's panel-09.png; then add the panel 9 block after panel 8 and make it live.
+- The next answer is panel 10, The Fall of Big AI.
+
 ## 2026-12-14 (21)
 - Nir's panel 8 image (1536x1024) is saved as story/episodes/001/panel-08.png; the same file is the live panel image in the website repository.
 - The full PANEL 8 BLOCK is live on the comic Page after panel 7; the page and image answer 200.
