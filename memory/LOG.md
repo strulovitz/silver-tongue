@@ -13,6 +13,13 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (28)
+- Fable sent the last answer, panel 12. Saved it verbatim as story/episodes/001/answer-15.md.
+- Saved the image prompt exactly as story/overview/prompts/panel-12.txt.
+- Panel 4 prompt already says "a warm, modest smile" and "his posture is relaxed and casual"; no change was needed.
+- Link check: the planned site/apostles.html, site/join.html and site/silver-tongue.html do not exist yet (the server returns the home page), so those three lines will be plain text with "(coming soon)". Course categories 6 and 5 and github.com/strulovitz answer 200.
+- Waiting for Nir's panel-12.png; then add the panel 12 block and the "Where to go next" section, make them live, and commit and push.
+
 ## 2026-12-14 (27)
 - Nir's panel 11 image (1536x1024) is saved as story/episodes/001/panel-11.png; the same file is the live panel image in the website repository.
 - The full PANEL 11 BLOCK is live on the comic Page after panel 10; the page and image answer 200.

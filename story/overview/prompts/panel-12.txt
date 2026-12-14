@@ -1,0 +1,37 @@
+Create one landscape comic page, aspect ratio 3:2, with a title strip above and a caption strip below. It is page 12, the last page of a comic. It shows the workshop where a small team is building a free phone app in public and turning the whole adventure into a daily comic, songs, films and free courses, and it invites the reader to join them as one of twelve volunteer testers called the apostles. It must feel warm, busy, funny and welcoming, like the last page of an adventure album that promises the next one. The reader should want to step into the room.
+
+STYLE: a full-color comic page. The characters are drawn in classic Franco-Belgian bande dessinée style: clean black outlines of even weight, flat bright colors, simple expressive cartoon faces, slightly exaggerated proportions. The background is painted in detailed anime cyberpunk style with warm light, deep layered perspective and cinematic light. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are yellow with black capital lettering.
+
+THE PLACE: a small, crowded, cheerful room in the early morning, on a mountainside. A big window shows a futuristic port city at sunrise, most of its thousands of windows glowing warm gold, and far away in the sky a small, cracked, shrinking white cloud. A wide desk holds two large gaming computers with glowing fans. On top of a wardrobe at the side rests a plain, old-fashioned brown travel suitcase, lit softly by the sunrise.
+
+ON THE BACK WALL, four large glowing screens in a row, each showing a simple picture: a comic page; a musical note; a film clapperboard; an open book with a graduation cap. Beside them hangs a big recruiting poster in the style of an old wanted poster, and under the poster, a row of twelve empty golden picture frames, three rows of four. The frame nearest to the reader is larger than the others, is tilted toward the reader like a mirror, and has a small plate under it.
+
+THE CHARACTERS, all busy at once:
+
+NIR, in the center, facing the reader, holding one hand out, palm up, in an open invitation: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual.
+
+Q4, standing on the desk, singing with gusto into a small studio microphone, one metal hand on its chest, with a few musical notes floating up: a small squat robot built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+
+SEEKER, on the left, on its knees inside a tangle of cables, holding up a smartphone that is giving off a small puff of smoke, with a wrench in its other hand: a tall thin robot in dark blue overalls with a round brass diving-helmet head, a single pale blue lamp behind the helmet's glass, long arms, and a tool belt hung with wrenches and a rolled paper scroll.
+
+THE ARCHITECT, on the right, at a tilted drawing board, inking a comic page with a pen, looking up with a puzzled expression and one finger on its chin: a slender figure made of pale blue light, in a long coat and a scarf, with a calm lined face and a drafting compass tucked in its coat pocket; from the knees down the figure fades into mist, and a single thin thread of light rises from its shoulder, out through the window, toward the small cloud far away.
+
+A VOICE FROM OUTSIDE THE PICTURE: one speech balloon whose tail leads off the left edge of the page, lettered in small neat capitals, with nobody attached to it.
+
+LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+1. A small round white badge in the top left corner with the black number: "12"
+2. In the title strip, in large black capitals on yellow: "TO BE CONTINUED. IN REAL LIFE. EVERY DAY."
+3. Under the four screens on the wall, one label each: "THE DAILY COMIC", "THE SONGS", "THE FILMS", "THE FREE COURSES"
+4. On the recruiting poster, in big letters: "WANTED: 12 APOSTLES"
+5. On the recruiting poster, in smaller letters under it: "TEST THE APP FOR 14 DAYS. NO MONEY. JUST YOU."
+6. On the small plate under the large tilted golden frame: "YOU?"
+7. A caption box at the top right: "WE BUILD THE APP IN PUBLIC. WATCH. LEARN TO RUN AI AT HOME. JOIN IN. ALL FREE."
+8. A speech balloon from Q4, the small robot at the microphone: "SO FAR WE HAVE HIS MOM AND DAD."
+9. A speech balloon from Seeker, the tall robot with the diving helmet: "THE APP IS NOT FINISHED. COME WATCH ME SUFFER."
+10. A speech balloon from the Architect, the figure of blue light: "I KNEW HOW IT ENDS. I FORGOT."
+11. The balloon from outside the left edge, in small neat capitals: "FIRST FINISH THE APP."
+12. A large speech balloon from Nir: "ONE DAY THEY WILL ASK WHO SAVED THE WORLD. YOU CAN SAY: ME."
+13. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+14. In the caption strip at the bottom, across the whole width: "WILL THE APP WORK? WILL TWELVE STRANGERS COME? WILL SATAN FALL? FIND OUT TOMORROW."
+
+No company logos, no watermark, no signature, no other people.
