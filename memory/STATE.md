@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 2, The Night Before, is LIVE. Fable's answer is saved verbatim as story/episodes/001/answer-4.md; the image prompt is story/overview/prompts/panel-02.txt; Nir's panel-02.png (1536x1024) is story/episodes/001/panel-02.png and is the live image on the comic Page. The next panel is panel 3, The Bag. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Fable's panel 2 answer is saved verbatim as story/episodes/001/answer-4.md; the image prompt is story/overview/prompts/panel-02.txt. Waiting for Nir's panel-02.png; then add the panel 2 block after panel 1 and make it live. The next panel is panel 3, The Bag. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 1, The Moment, is LIVE. Fable's answer is saved verbatim as story/episodes/001/answer-3.md; the image prompt is story/overview/prompts/panel-01.txt; Nir's panel-01.png (1536x1024) is story/episodes/001/panel-01.png and is the live image on the comic Page. The next panel is panel 2, The Night Before. Google Play identity verification is still the open owner task.
