@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 9, Too Weak to Rule, is LIVE. Nir's panel-09.png (1536x1024) is saved as story/episodes/001/panel-09.png and in the website repository; the full panel 9 block is on the live comic Page. The next answer is panel 10, The Fall of Big AI. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Fable's panel 9 answer is saved verbatim as story/episodes/001/answer-12.md; the image prompt is story/overview/prompts/panel-09.txt. Waiting for Nir's panel-09.png; then add the panel 9 block after panel 8 and make it live. The next answer is panel 10, The Fall of Big AI. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 8, Hive of Hives, is LIVE. Nir's panel-08.png (1536x1024) is saved as story/episodes/001/panel-08.png and in the website repository; the full panel 8 block is on the live comic Page. The next answer is panel 9, Too Weak to Rule. Google Play identity verification is still the open owner task.
