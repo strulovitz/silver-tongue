@@ -13,6 +13,9 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (30)
+- At Nir's request, the "The story in one comic" section and its twelve cards were removed from the comic Page. The twelve panels and the "Where to go next" section remain.
+
 ## 2026-12-14 (29)
 - Nir's panel 12 image (1536x1024) is saved as story/episodes/001/panel-12.png; the same file is the live panel image in the website repository.
 - The full PANEL 12 BLOCK and the "Where to go next" section are live on the comic Page after panel 11; the page and image answer 200.
