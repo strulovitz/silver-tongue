@@ -1,5 +1,7 @@
 # STATE
 
+READ memory/RESTART-2026-12-15.md FIRST tomorrow. It is the self-contained instruction file for GPT-6.3 Astra and DeepSeek V4.1 Flash.
+
 2026-12-14 night: STOPPED FOR THE NIGHT. Nothing is running and no paid calls are active. Tomorrow Nir will use GPT-6.3 Astra as architect instead of Claude Fable, and DeepSeek V4.1 Flash as builder instead of Kimi K3.1 Pro. This is recorded in bible/AMENDMENTS.md and memory/DECISIONS.md. The Engine's model allocation does not change.
 
 Google Play: the existing personal developer account is active. National-ID verification is still under Google review. Non-trader status and Android-device verification are complete. Contact-phone verification remains blocked until identity approval. Do not create another account or pay again.
