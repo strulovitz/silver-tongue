@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (16)
+- Saved the new answer verbatim as story/episodes/001/answer-9.md. The text now comes with every panel; the comic is no longer limited to 10 panels.
+- The full PANEL 5 BLOCK is live on the comic Page after panel 4. The page and the home page now say "one comic"; the grid lists 11 panels.
+- Saved the panel 6 image prompt as story/overview/prompts/panel-06.txt. Waiting for Nir's panel-06.png; then add the panel 6 block.
+- The next answer from Fable is panel 7, The Monastery.
+
 ## 2026-12-14 (15)
 - The panel 5 image is now visible on the live comic Page with the title "5. The Bigger Problem" as a simple image block. The full text block for all panels comes after panel 10 and will replace it.
 - The next panel is panel 6, One Hive.

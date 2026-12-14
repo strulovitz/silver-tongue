@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): The full panel 5 text is live; the comic is one comic (the 11-panel plan is story/overview/plan.md). Fable's new answer is saved verbatim as story/episodes/001/answer-9.md; the panel 6 prompt is story/overview/prompts/panel-06.txt. Waiting for Nir's panel-06.png; then add the panel 6 block. The next answer is panel 7, The Monastery. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Panel 5, The Bigger Problem, is drawn and visible on the live comic Page as a simple image block with its title. Nir's panel-05.png (1536x1024) is saved as story/episodes/001/panel-05.png and in the website repository. The full text block for all panels comes after panel 10 and will replace the simple block. The next panel is panel 6, One Hive. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 5, The Bigger Problem, is drawn. Nir's panel-05.png (1536x1024) is saved as story/episodes/001/panel-05.png and in the website repository. The page block for panel 5 waits for the architect's single HTML block for all panels after panel 10. The next panel is panel 6, One Hive. Google Play identity verification is still the open owner task.
