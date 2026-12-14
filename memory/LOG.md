@@ -213,3 +213,14 @@
 - Google then requested another document. Identity verification remains incomplete; Nir stopped for the night and plans to continue with his passport or national identity card tomorrow.
 - Tomorrow's instruction, to repeat even if Nir does not ask: resume the existing account from its current screen; do NOT register again and do NOT pay again. Guide him from screen views, one action at a time.
 - Trader-status declaration, Android-device verification and contact-phone verification remain. No app building started.
+
+## 2026-12-14 (31)
+- Read the whole Bible and amendments at the start of the session, then the three memory files. Ran git pull; the repository was already up to date.
+- Google Play: Nir submitted national-ID photos through the existing verification flow. The dashboard says Google is verifying the identity and may take a few days. Declared and confirmed non-trader status. Verified access to the Samsung with the Google Play Console Android app. Contact-phone verification is unavailable until identity approval. No new account and no second payment.
+- A1a battery test: plugged-in qwen3:8b hardware-only generation measured about 85 tokens/second after warm-up. The 20-minute open-top-bag battery test completed 50 runs in 1218.6 seconds, averaged 49.85 tokens/second across all runs and 49.06 after the first, reached 55 C maximum, and used 65 percentage points of battery (96% to 31%). It did not stop for heat.
+- A1b lid test passed: 253 one-second heartbeats with no gap over two seconds while the lid was closed.
+- A1c microphone test passed: the desktop builder generated synthetic English speech without cloning any voice. Recorded 34.96 seconds from the Jieli/Rode USB source at 16 kHz mono into logs/a1-rode-test.wav. Nir heard the playback and confirmed that the words were clear enough from about two metres away.
+- A1d link test passed with the phone's hotspot and mobile data off. Laptop 10.211.220.251 pinged phone gateway 10.211.220.215 successfully 3/3. The phone then loaded http://10.211.220.251:8765 and received HTTP 200 from the laptop. The laptop returned to the normal nir Wi-Fi. An earlier false failure was caused by the builder's incorrect NetworkManager output parser; this was corrected and the corrected test passed.
+- A1e: installed default-jdk/OpenJDK 21, adb, and Google's official command-line tools under ~/Android/Sdk/cmdline-tools/latest. adb devices -l detects SM-S908E as an authorized USB device. Milestone A1 is complete.
+- Saved the desktop microphone-test handoff as memory/handoffs/2026-12-14-desktop-microphone-test.txt and pushed it separately in commit 55d7c9e.
+- Next: begin A2, the Engine, using cloud models through OpenRouter as required by the Bible.
