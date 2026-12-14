@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 5, The Bigger Problem, is drawn and visible on the live comic Page as a simple image block with its title. Nir's panel-05.png (1536x1024) is saved as story/episodes/001/panel-05.png and in the website repository. The full text block for all panels comes after panel 10 and will replace the simple block. The next panel is panel 6, One Hive. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Panel 5, The Bigger Problem, is drawn. Nir's panel-05.png (1536x1024) is saved as story/episodes/001/panel-05.png and in the website repository. The page block for panel 5 waits for the architect's single HTML block for all panels after panel 10. The next panel is panel 6, One Hive. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Fable replaced panel 5 with The Bigger Problem and gave the new 10-panel plan. The new answer is saved verbatim as story/episodes/001/answer-8.md; the new image prompt is story/overview/prompts/panel-05.txt; the plan and the exact numbers are story/overview/plan.md. The old panel 5 answer is kept as answer-7.md but is superseded. The HTML for all panels comes after panel 10. Waiting for Nir's panel-05.png; the next panel is panel 6, One Hive. Google Play identity verification is still the open owner task.

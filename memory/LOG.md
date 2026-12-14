@@ -13,6 +13,10 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (15)
+- The panel 5 image is now visible on the live comic Page with the title "5. The Bigger Problem" as a simple image block. The full text block for all panels comes after panel 10 and will replace it.
+- The next panel is panel 6, One Hive.
+
 ## 2026-12-14 (14)
 - Nir's panel 5 image (1536x1024, The Bigger Problem) is saved as story/episodes/001/panel-05.png; the same file is in the website repository.
 - The page block for panel 5 waits for the architect's single HTML block for all panels after panel 10, as the new answer says.
