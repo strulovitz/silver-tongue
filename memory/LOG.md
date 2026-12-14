@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (20)
+- Fable sent the panel 8 answer. Saved it verbatim as story/episodes/001/answer-11.md.
+- Saved the image prompt exactly as story/overview/prompts/panel-08.txt.
+- Waiting for Nir's panel-08.png; then add the panel 8 block after panel 7 and make it live.
+- The next answer is panel 9, Too Weak to Rule.
+
 ## 2026-12-14 (19)
 - Nir's panel 7 image (1536x1024) is saved as story/episodes/001/panel-07.png; the same file is the live panel image in the website repository.
 - The full PANEL 7 BLOCK is live on the comic Page after panel 6; the page and image answer 200.
