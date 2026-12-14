@@ -13,6 +13,11 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (17)
+- Nir sent the panel 6 image as silver-tongue-panel7.png; the badge says 6, so it is saved as story/episodes/001/panel-06.png (One Hive). The same file is in the website repository.
+- The full PANEL 6 BLOCK is live on the comic Page after panel 5; the page and image answer 200.
+- The next answer is panel 7, The Monastery.
+
 ## 2026-12-14 (16)
 - Saved the new answer verbatim as story/episodes/001/answer-9.md. The text now comes with every panel; the comic is no longer limited to 10 panels.
 - The full PANEL 5 BLOCK is live on the comic Page after panel 4. The page and the home page now say "one comic"; the grid lists 11 panels.
