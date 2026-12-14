@@ -5,3 +5,5 @@ Deviations from the Bible approved by Nir, with the reason.
 None yet.
 
 2026-12-14: Nir approved trying practical prompt or retry-instruction changes directly, without an architect hand-off, when he explicitly requests the change. The builder must explain any genuine catastrophic risk instead of silently refusing. This does not authorize autonomous prompt rewrites without Nir's direction. First requested change: when a model exceeds a word limit, retry with a safety margin (13 words for a 14-word limit) instead of merely repeating the maximum.
+
+2026-12-14: Nir accepted Claude Fable's CHEAP HAND-OFFS amendment and instructed the builder to apply it always. His complete answer is saved verbatim in memory/handoffs/2026-12-14-cheap-handoffs-answer.md. The oversized day-one Engine hand-off was discarded without being sent. Comic hand-offs are capped at 12,000 characters, side-dish follow-ups at 5,000, and architect hand-offs at 30,000. No hand-off may contain the Bible or a whole Part of it.

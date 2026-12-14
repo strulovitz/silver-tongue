@@ -234,3 +234,12 @@
 - Full T4 completed all eight runs in two rounds in 26 minutes 55 seconds. Totals: 577 calls, 1,305,051 prompt tokens and 112,680 completion tokens. All runs finished. moments_r2_v4 failed after retries and was logged; the Engine continued. The Cheat Sheet is valid with 65 moments.
 - T5 wrote events/t4-meeting/REPORT.txt with the Forecast, final lessons, one full run from each round, both Coach reports and 20 moments with four lines. The builder read the entire report. Milestone A2 is complete.
 - Next: the one-time ENGINE TUNING architect hand-off from the T4 report, then A3.
+
+## 2026-12-14 (33)
+- Saved Claude Fable's complete cheap-handoffs answer verbatim as memory/handoffs/2026-12-14-cheap-handoffs-answer.md. Appended his CHEAP HAND-OFFS block verbatim to bible/AMENDMENTS.md and verified an exact string match with his block.
+- Discarded the old 222,139-character Engine hand-off without Nir sending it. Replaced story/book/brief.md with Fable's short background.
+- Implemented story/handoff.py with hard character limits and a largest-section error when a hand-off is too big. No hand-off may contain the Bible or a whole Part of it.
+- Rebuilt the Engine architect hand-off under Rule H as memory/handoffs/2026-12-14-engine-tuning-small.txt. It contains only avatar.txt and the trimmed T4 material: forecast, final lessons, one last-round run with Coach, and 10 moments.
+- Rule I sizes: comic=11,942 characters (about 2,986 tokens); side dish=790 characters (about 198 tokens); architect=29,668 characters (about 7,417 tokens).
+- Added story/test_handoff.py. All 10 Engine and hand-off tests pass, including verbatim character cards, trimmed report material, and refusal to write an oversized file.
+- Next: Nir sends the small Engine hand-off to Fable in a new chat and returns the answer.

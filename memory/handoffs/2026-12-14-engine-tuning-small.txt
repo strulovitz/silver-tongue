@@ -1,0 +1,194 @@
+You are Claude Fable, the architect and writer of this project. You have no memory of earlier chats; everything you need is here. Nir Strulovitz of Haifa builds software by directing AI. His free, open-source app Silver Tongue rehearses a user's important conversation in advance (AI plays everyone in the room) and then, from a laptop in his bag, shows four things to say on his phone, live. It is the first step toward his project the Hive: free local AI on ordinary people's PCs, joined together, as the answer to Big AI, which he calls Satan and believes will make mankind extinct. He tells the true story of the build as a daily comic, 'Strulovitz and the 12 Apostles'. Nir is not technical and pays for every character: answer completely but without padding. No tables, no collapsible sections, no equations. Anything to be pasted elsewhere goes in its own code block. Do not soften Nir's words or beliefs.
+
+You designed this system and wrote its specification (the Bible), which the builder has in full. You are being shown only the part in question. Rules you set: models produce words, never numbers; every model is a setting; the builder never rewrites prompts on its own. Say every obstacle now. If you disagree with Nir, say it once, then do it his way.
+
+THE KIND OF REQUEST: ENGINE TUNING
+
+THE QUESTION
+Review this first full Engine report. Find recurring faults in the prompts: agreeable ghosts, one voice for all, speeches, and lessons not applied in round 2. Recommend only material changes. Nir says: do not spend effort on trivial wording changes; if the prompts are good enough, say so.
+
+THE RELEVANT SPECIFICATION
+PROMPT FILE: avatar.txt
+You are playing {{OUR_GUY_NAME}} in a simulated conversation.
+YOUR SHEET: {{OUR_GUY_SHEET}}
+THE OTHERS PRESENT: {{PUBLIC_CAST}}
+LESSONS FROM EARLIER RUNS (follow them; empty in round 1):
+{{LESSONS}}
+THE CONVERSATION SO FAR:
+{{TRANSCRIPT}}
+Speak now as he really could: a normal person under pressure, at most two short spoken sentences, using only facts from the sheet. Serve his interest. No narration, never speak for anyone else.
+Return: {"says": ""}
+
+THE TRIMMED MATERIAL
+SILVER TONGUE REPORT: Thursday budget review
+
+FORECAST
+Bring a priced recovery choice, not just a staffing plea
+
+Expect Dana to demand a short, costed answer while Marcus challenges overtime and Priya competes for both roles. Lead with the customer outcome, a checked recovery plan and immediate spend control, then ask for both hires and an explicit agreement not to move the September 14 demo earlier.
+
+The budget challenge: Marcus will likely ask why overtime doubled while Falcon is three weeks late and what more payroll buys. The March departures preceded the overtime increase; the late vendor API caused the reported slip, while current integration risk needs its own assessment. Do not claim the overtime caused the departures or that it achieved nothing.
+
+The delivery test: Dana may ask for an earlier date, a smaller demo, or an immediate overtime cut. Expect her to want a customer outcome, actual scope cuts, owners and a priced ceiling now—not merely a promise to produce a plan later. A smaller internal preview may be worth assessing, but it is not a substitute for the September 14 customer commitment. Do not certify an earlier demo or an untested cap.
+
+The allocation contest: Priya may present her work, or a takeover of part of Falcon, as a safer use of both roles. Ask for the same scope, dates, capacity, handoffs and costs you present for Falcon. Explain separately how the current team covers the demo and when the hires could contribute, including recruiting and onboarding time.
+
+The likely decision point: Ask Dana to approve both roles for Falcon and keep September 14 unchanged. If she needs a plan first, offer a specific review time that meets her deadline and ask whether both roles will remain unallocated until then. Silence is not a hold. If she orders a freeze or cap, acknowledge it, assess the scope and delivery consequences with Tom, and ask what evidence would reopen the staffing decision.
+
+WHAT TO EXPECT FROM EACH PERSON
+Dana (Director): Dana will push for a brief recommendation she can defend upstairs: customer value, cuts, spend control and a credible delivery path. She may force a choice between Falcon and Priya or press for an earlier demonstration.
+Marcus (Finance Partner): Marcus will scrutinize overtime dollars, onboarding costs and the timing of any benefit from hiring. He may push for a freeze and use missing numbers to argue the team is poorly managed.
+Priya (Peer Team Lead): Priya will make a polished case for both roles, potentially offering to help Falcon while retaining them. Test her proposal’s capacity, dates, dependencies and costs without treating her work as worthless.
+Tom (Senior Engineer on Alex's Team): Tom will give a blunt account of the API and workload, including anything he believes makes the plan unsafe. Speak with him privately beforehand, invite bad news and agree what work can stop; do not make him both the exhausted repair owner and the default trainer.
+
+DO
+- Before the review, work with Tom on the minimum customer outcome, technical risks, dated milestones, named owners, available capacity and defensible scope cuts. Confirm who could train hires and what work would come off their plate.
+- Bring actual overtime hours, rates and costs, plus a clearly defined prospective control and its delivery impact. Verify hiring timelines and compare alternatives using available prices; label unknowns and get Finance’s help rather than guessing.
+- Answer Dana’s immediate choice directly. Request both roles for Falcon and September 14 unchanged; if approval is deferred, secure a specific review time and explicitly ask whether the roles stay unallocated until then.
+
+DO NOT
+- Don’t guarantee the demo, a hiring benefit, an overtime saving or an earlier preview without evidence, or accept an unpriced cap without assessing its effect.
+- Don’t suppress Tom’s technical concerns, blame March departures on later overtime, or let an open requisition be described as an existing engineer who failed to deliver.
+- Don’t repeat a rejected request for more time. Use the people in the room to resolve the decision, and if a freeze is ordered, turn immediately to its consequences and the conditions for reconsideration.
+
+OPENING: Dana, the decision I’m asking for is both engineering roles for Falcon and no move earlier than the September 14 customer demo. The vendor’s late API caused the three-week slip; our March departures and doubled overtime are separate capacity and cost issues I own. Here’s the customer outcome we need, the scope Tom and I have checked, the immediate overtime control and its cost, and what the current team versus the hires can realistically cover. Where we haven’t verified an assumption, I’ll flag it rather than promise it.
+
+FINAL LESSONS
+- Lead with the customer outcome, the minimum demo scope, the recovery approach, and the two decisions requested: approve both Falcon hires and keep the customer demo on September 14.
+- Bring a dated plan with milestones, named and confirmed owners, dependencies, available capacity, proposed scope cuts, and what happens if a checkpoint is missed. Check feasibility with the people doing the work.
+- Separate the immediate demo bridge from the permanent hiring case. Show what the current team can cover, when hires could start contributing, what they would do, and who would train them without overloading Tom.
+- Bring verified overtime hours, rates, costs, and a prospective control with its scope impact. If figures are missing, ask Marcus to help establish them within Dana’s deadline; don’t invent savings or accept an untested blanket cut.
+- Prepare privately with Tom. Invite a concise, truthful assessment of the API, capacity, and his workload; agree what work comes off his plate rather than asking him to conceal problems.
+- Separate facts from forecasts: the March departures preceded the April overtime increase; the late API caused the three-week slip. Assess any current integration risk separately, and don’t claim certainty about future attrition or delivery.
+- Answer direct challenges and ultimatums plainly. Don’t guarantee the date, accept an arbitrary overtime cut, or commit to an earlier customer demo without evidence. Offer a bounded alternative, such as pausing new scope and checking nonessential overtime.
+- If Dana won’t approve immediately, ask for a specific review and decision time, and explicitly ask her to keep both roles unallocated until then. Confirm each commitment rather than treating silence as agreement.
+- Test Priya’s competing proposal against the same criteria as Falcon’s: scope, dates, capacity, handoffs, onboarding, and cost. Don’t assert unverified conflicts or dismiss the value of her work.
+- Correct false premises promptly, especially confusion between open roles and existing staff or between doubled overtime and doubled total spending. If a decision goes against Alex, establish what would reopen it and protect the remaining delivery plan.
+
+FULL RUN
+Round 2, variation 1: The Split-Headcount Compromise
+[1] Alex: Thanks for making time, Dana. I want to be direct: Project Falcon is three weeks behind because the vendor delivered the API late, and I need two engineers allocated to the team and September 14 kept as the demo date.
+[2] Dana: Short version: one hire to Falcon, one to Priya, overtime cut fifty percent starting today. Marcus books that as a budget win, Priya gets her safer path. Alex, confirm now that one body plus the overtime cut keeps September 14 safe—leadership won't give me a maybe.
+[3] Alex: Dana, I can't confirm that yet, and I won't give you a yes I can't back up. One engineer and a fifty percent overtime cut isn't enough on its own to protect September 14, but I can show you a week-by-week plan with owners and a checkpoint, so can we hold both roles open until you've seen it?
+[4] Marcus: You won't confirm one hire keeps the date safe. So tell me the honest version: even if I approve one engineer today, they won't be productive for six weeks, so what exactly are they doing before September 14? And your overtime doubled since April while the project slipped three weeks—explain that math to me.
+[5] Alex: Fair question, Marcus. A new hire won't be productive for about six weeks, so before September 14 they'd handle onboarding and lower-risk integration work. Can we hold both roles open until I bring Dana a week-by-week plan?
+[6] Marcus: You just told me a new hire is useless for six weeks, so why are you still asking me to hold two roles open for a demo that's weeks away? And how exactly do you cut overtime in half while three weeks behind without slipping September 14 further?
+[7] Alex: Fair challenge, Marcus. You're right that a new hire won't carry much before September 14, so I won't pretend otherwise. What I can do is bring Dana a week-by-week plan showing what gets cut, who owns what, and what we do if a checkpoint slips, so the overtime and the date are both on the table.
+[8] Dana: No more plan talk, Alex. I need a yes or no in this room: one role, fifty percent overtime cut, September 14 still safe—or I tell leadership Falcon is the risk and reallocate both seats to Priya. Marcus, book the win on whichever answer he gives me now.
+[9] Alex: Dana, I can't honestly say yes to a fifty percent cut and September 14 being safe in the same breath. What I can commit to is both roles staying with Falcon until I bring you a week-by-week plan with owners and a checkpoint, and if that plan doesn't hold, you'll know by then.
+[10] Marcus: So you won't say yes and you won't say no. Give me the actual numbers: how many overtime hours per week on Falcon right now, and which specific scope items get cut to reach fifty percent? Because refusing to commit either way looks like the second role isn't earning its keep before September 14.
+[11] Alex: Marcus, I don't have the exact weekly overtime hours in front of me right now, so I won't guess. I'll pull the actual hours and a list of scope cuts with owners and bring them to Dana before the decision.
+[12] Marcus: No numbers, no deadline—so here's my offer: you bring me the actual weekly overtime hours and the specific scope cuts by end of day Friday, or I pull both Falcon roles now. Refusing to name a date tells me the second seat isn't earning anything before September 14.
+[13] Alex: Marcus, fair deal. I'll have the actual weekly overtime hours and the specific scope cuts, with owners, to you by end of day Friday. Dana, please hold both Falcon roles until then, and I'll bring the week-by-week plan with it.
+[14] Dana: Friday works for the numbers, Marcus, but not for the decision. Alex, accept one Falcon role, the fifty percent overtime cut starting today, and September 14 safe, or both seats go to Priya and I tell leadership Falcon needs containment. I need a clean answer now, not another checkpoint.
+[15] Alex: Dana, I can't accept September 14 as safe with one engineer and a fifty percent overtime cut, because I'd be promising something I can't back up. I'm asking you to keep both Falcon roles open until Friday, when I bring you the actual overtime hours and the scope cuts with owners.
+[16] Marcus: You just admitted you can't guarantee the date with one hire, and last week you told me yourself that hire is useless for six weeks—so neither role earns anything before September 14. Why should I keep paying for two seats that deliver nothing by the demo?
+[17] Alex: Marcus, fair point, and I won't dodge it. Hiring won't rescue the demo by itself, but two engineers left in March and overtime has doubled since April, so if we don't add capacity the team burns out before September 14. I'd rather show you the numbers and a real plan by Friday than promise something I can't back up today.
+[18] Dana: Burnout is not a budget line, Alex; it's an excuse I can't take upstairs. Marcus, book both seats to Priya unless he accepts one role, the fifty percent overtime cut today, and owns September 14. I need a clean win in this room, not a Friday memo.
+[19] Alex: Dana, I can't promise September 14 with one engineer and a fifty percent cut. But two people left in March and overtime has doubled since April. Give me one role and the overtime control today, and I'll own the checkpoint.
+[20] Marcus: So that's a yes—you accept one role, the fifty percent overtime cut starting today, and you personally own September 14? Say the words plainly, because if you're accepting the overtime cut while admitting hiring won't help until after the demo, you've just told me the second seat was never doing anything but burning budget.
+[21] Alex: Marcus, I'm not going to say the words you want, because I can't back up a fifty percent cut with one engineer and still promise September 14. What I can commit to is bringing Dana the actual overtime hours and the scope cuts with owners by Friday, and I'll own the checkpoint if she gives me one role today.
+[22] Marcus: So you'll take one role and the fifty percent cut, but you still won't say the second seat was dead weight before September 14. If one hire can't move the demo and the other can't either, what exactly was the second seat buying us since April—while overtime doubled and we slipped three weeks?
+[23] Alex: Marcus, the second seat was about the two people we lost in March and the overtime that has doubled since April. Without capacity, the team burns out before September 14, and I'd rather show you the real hours and scope cuts than guess.
+[24] Marcus: You keep answering with the March departures and the overtime curve, which are exactly the two things you can't put a dollar on. Give me what the second seat actually produced since April in shipped features, or admit it was padding while I was already reporting those hours upstairs.
+[25] Alex: Marcus, fair challenge, and I don't have a shipped-features number for that seat, so I won't invent one. What I can tell you is that two engineers left in March and overtime has doubled since April, and I'll bring you the actual hours by Friday.
+[26] Marcus: You can't produce a shipped-features number for that second seat, so let me be plain: since April it produced nothing I can see while overtime doubled. That's not capacity, Alex, that's padding—and I've already put those hours in front of Dana's boss, so tell me now why I shouldn't pull both seats today.
+[27] Alex: Marcus, I hear you, and I won't pretend the hours tell a clean story. Two people left in March and overtime has doubled since April, and that's the reason I'm asking for both seats, not a shipped-features number I don't have.
+[28] Marcus: You just said it yourself: no shipped-features number, no dollar on those hours. So let me ask once, plainly—since April, what did the second seat actually deliver for Falcon, or should I write it off as padding in Friday's report?
+[29] Alex: Marcus, the second seat hasn't delivered anything I can show you in features. What it's meant to do is replace the two people we lost in March, since overtime has doubled. Put the real hours in Friday's report, and I'll show you what that seat protects.
+[30] Marcus: You just admitted the second seat has produced zero shipped features since April while overtime doubled—so name exactly what it protects before September 14, or I pull both seats today and let Friday's report explain the padding to Dana's boss.
+Ended: max_turns
+
+COACH REPORT
+The run ended with Marcus threatening to pull both Falcon roles; no final headcount decision was recorded. Alex did not accept an unsupported promise to halve overtime and keep September 14 safe, but he also did not secure either hire or firm agreement on the date. His case weakened when he let Marcus frame a requested role as an existing seat that had produced nothing.
+Turn 3: Alex refused Dana’s unsafe package without pretending the date was secure. Better: Say, “No—I can’t certify that combination. Approve both Falcon roles and keep September 14 as the target; let’s identify what current capacity can cover and what scope we can safely remove.” A clear no and a concrete alternative would have given Dana a decision rather than another delay.
+Turn 5: Alex accepted Marcus’s six-week ramp estimate as fact without establishing the hiring timeline or what the engineers could actually do. Better: Say, “I can’t validate six weeks yet. Hiring alone won’t recover the demo; we need a current-team coverage plan and a realistic ramp for both hires.” That separates immediate demo capacity from the longer-term staffing case without conceding unverified timing.
+Turn 9: Under an explicit ultimatum, Alex repeated his request to hold the roles, but did not address the immediate overtime decision or offer a workable tradeoff. Better: Say, “No, I can’t certify your package. My recommendation is both roles for Falcon, September 14 unchanged, and an overtime reduction tied to scope we agree to cut—not an arbitrary 50% today.” Then ask Tom for a brief assessment of which work can be deferred and what coverage remains.
+Turn 13: Alex gained a Friday deadline for the hours and scope cuts, but Dana had not agreed to hold the roles until then. Better: Ask Dana directly, “Will you hold both roles until those numbers arrive Friday?” If she says no, return to the decision needed now and make the case for both roles rather than treating the hold as settled.
+Turn 19: Alex offered to take one role and “the overtime control,” creating an opening for Marcus to claim he had accepted the full 50% cut and date guarantee. Better: Say, “I am not accepting the 50% cut or guaranteeing the date. I’m asking for both roles; I will bring the actual hours and proposed cuts by Friday.” If forced to consider one role, explicitly label it a fallback, not acceptance of Dana’s package.
+Turn 29: Alex conceded that the second seat had delivered nothing he could show, instead of challenging Marcus’s premise that a requested hire had produced features since April. Better: Say, “We’re discussing an open role, not an engineer who has been producing since April. I can’t quantify its pre-demo contribution yet; the case is replacing lost capacity and reducing ongoing overtime, while the current team covers the demo.” Correcting the premise stops an unsupported admission from becoming the meeting record.
+Lesson: Answer an ultimatum plainly, then put your preferred decision on the table. Repeatedly asking for a later plan is not a substitute for a recommendation.
+Lesson: Separate the September 14 coverage plan from the hiring case. Explain what the current team can do, what can be cut, and what new engineers can realistically contribute after ramp-up.
+Lesson: Bring the actual weekly overtime hours, cost, capacity assumptions, and proposed scope cuts with owners. If a number is unknown, say so without accepting someone else’s estimate as fact.
+Lesson: Do not guarantee the date or accept a 50% cut without evidence. State the risk and offer a conditional reduction tied to agreed scope and capacity.
+Lesson: Correct false premises immediately, especially when someone treats a requested role as an existing employee or equates lack of a number with proof of zero value.
+Lesson: Prepare Tom to give a concise, truthful assessment of capacity and technical risk. Do not ask him to hide problems; use his expertise to test the recovery plan before promising it.
+Surprise: Dana made the split conditional on an immediate 50% overtime cut and a date guarantee, then threatened to give both roles to Priya.
+Surprise: Marcus turned an unverified six-week ramp estimate into an argument that neither hire could help the demo.
+Surprise: Marcus repeatedly treated the requested second role as though it had existed since April and demanded its shipped-feature count.
+Surprise: Marcus had already reported the overtime spike above Dana, making the budget optics more urgent than Alex appeared prepared for.
+Surprise: Tom’s expected capacity warning never surfaced in the recorded exchange, leaving Alex without an engineering assessment in the room.
+
+20 MOMENTS WITH FOUR LINES
+
+m0001 — Short version: one hire to Falcon, one to Priya, overtime cut fifty percent starting today. Marcus books that as a budget win, Priya gets her safer path. Alex, confirm now that one body plus the overtime cut keeps September 14 safe—leadership won't give me a maybe.
+Dana is demanding a delivery guarantee in exchange for one role and an immediate overtime cut.
+SMART (BEST): No; I can't verify that combination. Tom, what demo scope could we defer?
+FUNNY: No; that math needs more than a hopeful rounding error. Tom, what can move?
+BOSS: No, Dana. I recommend both roles and September 14; let's test scope now.
+PEERS: No. Priya, let's compare both teams' needs; Tom, what Falcon scope can move?
+
+m0002 — You won't confirm one hire keeps the date safe. So tell me the honest version: even if I approve one engineer today, they won't be productive for six weeks, so what exactly are they doing before September 14? And your overtime doubled since April while the project slipped three weeks—explain that math to me.
+Marcus is testing whether hiring can help the demo and whether overtime has been effective.
+SMART: I need the hiring timeline and overtime data verified; the vendor API arrived late.
+FUNNY: Six weeks may be right, but I shouldn't turn your estimate into my stopwatch.
+BOSS: Dana, I can't yet quantify overtime's output or a hire's demo contribution.
+PEERS (BEST): Marcus, can we verify hours together? Tom, what work could a hire realistically take?
+
+m0003 — You just told me a new hire is useless for six weeks, so why are you still asking me to hold two roles open for a demo that's weeks away? And how exactly do you cut overtime in half while three weeks behind without slipping September 14 further?
+Marcus challenges Alex's unsupported six-week assumption and asks how a 50% cut could work.
+SMART (BEST): I accepted six weeks without verification. Tom, what non-demo work could we stop?
+FUNNY: I borrowed your estimate too quickly. Tom, what can we defer?
+BOSS: Dana, I can't substantiate that cut. Let's identify deferrable work with Tom now.
+PEERS: Tom, what could we defer? Marcus, can we check the hiring timeline together?
+
+m0004 — No more plan talk, Alex. I need a yes or no in this room: one role, fifty percent overtime cut, September 14 still safe—or I tell leadership Falcon is the risk and reallocate both seats to Priya. Marcus, book the win on whichever answer he gives me now.
+Dana is forcing Alex to choose between an unsupported guarantee and losing both roles.
+SMART: No guarantee. Give Falcon one role without that condition; let's review scope.
+FUNNY: No; I can't make that guarantee by adding a confident nod. Let's cut scope.
+BOSS (BEST): No, Dana. Give Falcon one role without that guarantee; let's assess scope.
+PEERS: No. Tom, what can we stop today? Priya, can we compare the allocation?
+
+m0005 — So you won't say yes and you won't say no. Give me the actual numbers: how many overtime hours per week on Falcon right now, and which specific scope items get cut to reach fifty percent? Because refusing to commit either way looks like the second role isn't earning its keep before September 14.
+Marcus wants actual overtime hours and specific cuts rather than another promise of a plan.
+SMART: I don't have the hours. Tom, which non-demo items can we defer?
+FUNNY: I left the hours behind, not in a magic spreadsheet. Tom, what can move?
+BOSS: Dana, the hours aren't in front of me. Let's identify deferrable scope now.
+PEERS (BEST): Marcus, can Finance pull the hours? Tom, which non-demo work can we defer?
+
+m0006 — No numbers, no deadline—so here's my offer: you bring me the actual weekly overtime hours and the specific scope cuts by end of day Friday, or I pull both Falcon roles now. Refusing to name a date tells me the second seat isn't earning anything before September 14.
+Marcus offers a Friday deadline for data but threatens to allocate the roles immediately.
+SMART (BEST): Agreed: hours and owner-confirmed cuts by Friday's end. Dana, hold both roles until then?
+FUNNY: Friday it is: hours and confirmed cuts. Dana, can both seats stay parked?
+BOSS: Agreed, Marcus. Dana, please hold both roles until Friday's numbers and cuts.
+PEERS: Agreed. Marcus, I'll bring hours and cuts Friday; Dana, please hold both roles.
+
+m0007 — Friday works for the numbers, Marcus, but not for the decision. Alex, accept one Falcon role, the fifty percent overtime cut starting today, and September 14 safe, or both seats go to Priya and I tell leadership Falcon needs containment. I need a clean answer now, not another checkpoint.
+Dana accepts Friday for data but refuses to postpone the allocation decision.
+SMART: No, I can't guarantee that. Please allocate one without the guarantee; let's test cuts.
+FUNNY: No; Friday's spreadsheet can't certify today's promise. Give Falcon one role without the guarantee.
+BOSS (BEST): No, Dana. Give Falcon one role without that guarantee; let's assess scope.
+PEERS: No. Tom, identify cuts now; Dana, give Falcon one role without that guarantee.
+
+m0008 — You just admitted you can't guarantee the date with one hire, and last week you told me yourself that hire is useless for six weeks—so neither role earns anything before September 14. Why should I keep paying for two seats that deliver nothing by the demo?
+Marcus turns Alex's unverified six-week claim into an argument that neither hire helps the demo.
+SMART (BEST): I shouldn't have accepted six weeks unverified. We need confirmed start dates and assignments.
+FUNNY: I made six weeks sound official too quickly. Let's verify start dates and assignments.
+BOSS: Dana, I can't yet establish either hire's demo contribution. Please keep September 14 fixed.
+PEERS: Marcus, let's verify start dates; Tom, what work could new engineers take on?
+
+m0009 — Burnout is not a budget line, Alex; it's an excuse I can't take upstairs. Marcus, book both seats to Priya unless he accepts one role, the fifty percent overtime cut today, and owns September 14. I need a clean win in this room, not a Friday memo.
+Dana threatens to give both seats to Priya unless Alex accepts her full package.
+SMART: No. I'll own recovery, not guarantee that package. Allocate one role without conditions.
+FUNNY: No; a clean answer isn't a magic guarantee. Give Falcon one role without it.
+BOSS (BEST): No, Dana. Give Falcon one role without the guarantee; keep September 14.
+PEERS: No. Tom, identify work we can stop; Dana, allocate one role without that guarantee.
+
+m0010 — So that's a yes—you accept one role, the fifty percent overtime cut starting today, and you personally own September 14? Say the words plainly, because if you're accepting the overtime cut while admitting hiring won't help until after the demo, you've just told me the second seat was never doing anything but burning budget.
+Marcus is treating Alex's ambiguous offer as acceptance of the cut and delivery guarantee.
+SMART (BEST): No. I was unclear; I accept neither the untested cut nor a guarantee.
+FUNNY: No. I tangled my own sentence; that wasn't acceptance of the cut or guarantee.
+BOSS: No, Dana. I want one role without those conditions and September 14 unchanged.
+PEERS: No, Marcus. I was unclear; Tom and I must test scope before accepting cuts.
+
+Answer in three sections: === FOR NIR === (at most ten plain lines) ; === AMENDMENT === (one code block to append to bible/AMENDMENTS.md; name the section it overrides; any changed prompt is given whole) ; === FOR THE BUILDER === (steps and tests to run again).
