@@ -13,6 +13,11 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (9)
+- Nir's panel 3 image (1536x1024) is saved as story/episodes/001/panel-03.png; the same file is the live panel image in the website repository.
+- Fable's panel 3 block is on the live comic Page (id 61); the page and the image answer 200.
+- The next panel is panel 4, The Man Who Cannot Code.
+
 ## 2026-12-14 (8)
 - Fable sent the panel 3 answer. Saved it verbatim as story/episodes/001/answer-5.md.
 - Saved the image prompt exactly as story/overview/prompts/panel-03.txt.
