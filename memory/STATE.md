@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Fable's panel 1 answer is saved verbatim as story/episodes/001/answer-3.md; the image prompt is story/overview/prompts/panel-01.txt. Waiting for Nir's panel-01.png; then add the panel block to the comic Page and make it live. The next panel is panel 2, The Night Before. Google Play identity verification is still the open owner task.
+
 2026-12-14: Fable's second, app-first answer is saved verbatim as story/episodes/001/answer-2.md. It replaces the first amendment and the first home page HTML. The second NIR card and the second "Who he is" line are frozen in story/book/characters.md; bible/AMENDMENTS.md carries both amendments, the second winning. Nir's real hero image is saved as story/episodes/001/hero.png (1672x941). The next panel to write is panel 1, The Moment. Google Play identity verification is still the open owner task.
 
 Milestone: Bible Parts 0 to 12 saved: the Bible is complete. Google Play developer account created; identity verification is in progress.

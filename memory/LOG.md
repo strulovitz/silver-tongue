@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (4)
+- Fable sent the panel 1 answer. Saved it verbatim as story/episodes/001/answer-3.md.
+- Saved the image prompt exactly as story/overview/prompts/panel-01.txt.
+- Waiting for Nir's panel-01.png; then add Fable's panel 1 block to the comic Page and make it live.
+- The next panel is panel 2, The Night Before.
+
 ## 2026-12-14 (3)
 - Nir's real hero image (1672x941) is saved as story/episodes/001/hero.png. The same file is the site banner in the website repository.
 
