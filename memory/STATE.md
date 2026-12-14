@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Fable's panel 4 answer is saved verbatim as story/episodes/001/answer-6.md; the image prompt is story/overview/prompts/panel-04.txt. Waiting for Nir's panel-04.png; then add the panel 4 block after panel 3 and make it live. The next panel is panel 5, The Cloud. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Panel 3, The Bag, is LIVE. Fable's answer is saved verbatim as story/episodes/001/answer-5.md; the image prompt is story/overview/prompts/panel-03.txt; Nir's panel-03.png (1536x1024) is story/episodes/001/panel-03.png and is the live image on the comic Page. The next panel is panel 4, The Man Who Cannot Code. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Fable's panel 3 answer is saved verbatim as story/episodes/001/answer-5.md; the image prompt is story/overview/prompts/panel-03.txt. Waiting for Nir's panel-03.png; then add the panel 3 block after panel 2 and make it live. The next panel is panel 4, The Man Who Cannot Code. Google Play identity verification is still the open owner task.
