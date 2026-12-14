@@ -1,0 +1,56 @@
+SILVER TONGUE — DESKTOP TASK: CREATE A 30-SECOND MICROPHONE-TEST AUDIO FILE
+
+Hello desktop builder. Nir will copy this whole prompt to you. Please perform this one task on the desktop PC, then stop and report. Do not start any other Silver Tongue work.
+
+PURPOSE
+
+The laptop is at milestone A1c of Silver Tongue: a 30-second recording from the Rode receiver on USB. We need a clean English speech file that Nir can play aloud from his phone across a room. The laptop will record that playback through the Rode system and check whether the speech is clear.
+
+BINDING RULES
+
+- Never use or clone Nir's voice or his girlfriend's voice.
+- Do not clone any real person's voice.
+- Do not use reference recordings left on the machine from other projects.
+- Use a synthetic, built-in, or newly designed native-English voice only.
+- Do not change CUDA, install a large model, or rebuild any tool.
+- Run only one heavy AI tool at a time and stop it after use.
+- Do not upload the audio anywhere. Nir will transfer it himself.
+
+WHICH LOCAL TOOL TO USE
+
+The desktop Linux survey in the Silver Tongue Bible lists these speech tools: Drama 3 (port 8035, HTTP API), VoxCPM2, Zonos, and Voicebox (voice design and Whisper Large; API port 17493).
+
+Use Drama 3 or VoxCPM2 if either already works with a built-in or newly designed native-English voice. Voicebox may be used to design a new voice from a text description if that is the simplest working route. Drama 3 is not being asked to clone anyone. No fixed character voice is needed for this test.
+
+Read the chosen tool's own Quick Guide or existing start script and use its normal interface or documented API. Do not invent an API. If the first tool does not work after a reasonable attempt, stop it and try one of the other listed speech tools. Do not spend the whole session repairing an installation.
+
+TEXT TO SPEAK
+
+Good morning, everyone. Thank you for joining me today. We are checking whether this wireless microphone can carry clear speech across an ordinary room. Sometimes the smallest technical problem can interrupt an important conversation, so it is worth testing everything before we begin. Please listen carefully to the words, the pauses, and the quieter final sentence. If every phrase sounds natural and easy to understand, our microphone test has been successful.
+
+VOICE AND SOUND
+
+Use a clear native-English adult voice, neutral and natural, at an ordinary speaking pace. No accent is required. No music, no background noise, no sound effects, and no added echo. Speak the final sentence slightly more quietly, as the text requests. The complete file should last about 25 to 35 seconds.
+
+FILES TO CREATE
+
+Create both files on the desktop computer:
+
+~/Desktop/silver-tongue-mic-test.wav
+~/Desktop/silver-tongue-mic-test.mp3
+
+The WAV must be PCM 16-bit, mono, 16,000 Hz. Use ffmpeg to convert the generated speech to that format and to make the MP3. Do not overwrite any existing file with the same name; if either name already exists, add -2 to both new filenames.
+
+CHECKS BEFORE REPORTING
+
+- Confirm that both files exist and play from beginning to end.
+- Use ffprobe to confirm the WAV's codec, sample rate, channel count, and duration.
+- Check with ffmpeg that the audio is not silent.
+- Confirm that the duration is between 25 and 35 seconds.
+- Stop the speech tool after generation so its graphics memory is free.
+
+FINAL REPLY TO NIR
+
+Keep the reply short. State which tool you used, the exact full paths of the two files, their durations and sizes, and whether all checks passed. If you could not generate the audio, say plainly what failed and what you tried. Do not claim success without looking at the files and checks.
+
+Nir will email the file to himself and play it on his phone. The laptop builder will handle the Rode recording afterwards.
