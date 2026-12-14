@@ -254,3 +254,8 @@
 - Acceptance results: every person speaks in every run PASS; no turn over two sentences PASS; no banned Avatar openers PASS. Cuts under one in five FAIL in four runs: r1_v2 Priya 1/2, r1_v3 Alex 3/13, r1_v4 Alex 3/12, r2_v3 Alex 3/12. No prompt was adjusted to make the tests pass.
 - events/sample-meeting/REPORT.txt contains all round-two transcripts and the exact lessons given to each. events/sample-meeting/TUNING-REPORT.txt contains all per-speaker counts, test results, the next-speaker rules, actual run endings, and the whole ghost prompt.
 - Next: begin A3 with the tuned sample Cheat Sheet.
+
+## 2026-12-14 (35)
+- At Nir's explicit instruction, prepared the Engine tuning report-back for Fable. It contains the untrimmed r2_v3 run with its lessons and Coach report, 10 moments, all per-speaker counts, the failed cut test, the next-speaker rules, and the whole ghost prompt. The impossibility of fitting every round-two transcript under the 30,000-character cap is stated plainly in the hand-off and in memory/DECISIONS.md.
+- Report-back size: 29,199 characters, about 7,300 tokens. Saved as memory/handoffs/2026-12-14-engine-tuning-report-back.txt.
+- Next: Nir pastes the report-back into a new Fable chat and returns the answer.

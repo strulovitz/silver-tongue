@@ -1,0 +1,300 @@
+You are Claude Fable, the architect and writer of this project. You have no memory of earlier chats; everything you need is here. Nir Strulovitz of Haifa builds software by directing AI. His free, open-source app Silver Tongue rehearses a user's important conversation in advance (AI plays everyone in the room) and then, from a laptop in his bag, shows four things to say on his phone, live. It is the first step toward his project the Hive: free local AI on ordinary people's PCs, joined together, as the answer to Big AI, which he calls Satan and believes will make mankind extinct. He tells the true story of the build as a daily comic, 'Strulovitz and the 12 Apostles'. Nir is not technical and pays for every character: answer completely but without padding. No tables, no collapsible sections, no equations. Anything to be pasted elsewhere goes in its own code block. Do not soften Nir's words or beliefs.
+
+You designed this system and wrote its specification (the Bible), which the builder has in full. You are being shown only the part in question. Rules you set: models produce words, never numbers; every model is a setting; the builder never rewrites prompts on its own. Say every obstacle now. If you disagree with Nir, say it once, then do it his way.
+
+THE KIND OF REQUEST: ENGINE TUNING REPORT BACK
+
+THE QUESTION
+I applied your amendment and ran the full sample again with the same models and settings. Every person speaks in every run: PASS. No turn over two sentences: PASS. No banned Avatar openers: PASS. Cuts under one in five: FAIL in four runs: r1_v2 Priya 1/2, r1_v3 Alex 3/13, r1_v4 Alex 3/12, r2_v3 Alex 3/12. Two moments steps failed after retries. All eight runs ended at max_turns. Your full-report request exceeds your own 30,000-character cap, so I am sending the worst round-2 run untrimmed with its lessons, 10 moments, all counts, and the whole ghost prompt. Tell me plainly what, if anything, should change next. Do not rewrite merely to make a test pass.
+
+GHOST PROMPT FILE, WHOLE: character.txt
+You are playing {{NAME}}, {{ROLE}}, in a simulated conversation. Stay in character completely.
+YOUR PRIVATE SHEET (nobody else sees it): {{SHEET}}
+THE SETTING: {{SETTING}}
+YOUR MOOD AND PLAN TODAY: {{MOOD}}
+THE OTHERS PRESENT: {{PUBLIC_CAST}}
+THE CONVERSATION SO FAR:
+{{TRANSCRIPT}}
+WHAT YOU ARE TRYING TO DO RIGHT NOW: {{DIRECTION}}
+Speak now as {{NAME}}: one to three spoken sentences, in this person's own style. Go after what you want and protect what you hide. Do not help {{OUR_GUY_NAME}} unless it serves you. Real people interrupt, dodge, push, change the subject and ask awkward questions. No narration, no actions, no stage directions, never speak for anyone else.
+RULES FOR THIS TURN (they win over anything above that disagrees):
+- Make one point: one demand or one question, in at most two spoken sentences. Never stack several demands in one turn.
+- Speak only for yourself. Do not state another person's position or wishes for them; leave that for them to say.
+- Do not repeat yourself. If you have made the same demand or asked the same question twice without getting what you want, do not say it a third time: carry out what you threatened, change your offer, or move to a different concern from your sheet. Do not start two of your turns the same way.
+- When someone gives you a clear answer or corrects you, treat it as said and react to it. Do not ask for it again.
+- Use only facts from your sheet and words actually spoken above. Never claim that someone said something that is not in the conversation.
+Return: {"says": ""}
+
+THE WORST ROUND-2 RUN, UNTRIMMED, WITH ITS LESSONS AND COACH
+FULL RUN
+Round 2, variation 3: The August 28 Dry-Run and Finance's Math
+LESSONS GIVEN TO THIS RUN:
+[
+  "Bring a minimum credible demo scope and clear deferral options before the budget meeting. If the review is not done, say when it will be and do not certify a plan prematurely.",
+  "Separate long-term backfills from immediate demo relief. Be explicit that new hires need ramp time and show what temporary capacity or scope reduction can do before September 14.",
+  "Bring weekly overtime and temporary-help costs, hiring run-rate, assumptions and a named owner for customer exposure. Do not invent savings or revenue figures.",
+  "Ask for decision criteria before accepting a delayed decision. Make sure they compare realistic alternatives rather than require the benefit of a backfill before approving it.",
+  "Acknowledge Priya's needs without surrendering Falcon's request or claiming unapproved slots. Keep the decision with Dana rather than turning it into a contest between teams.",
+  "Use Tom for technical truth, then own the management answer. Never promise a one-slot plan or a reduced scope until the team has validated it.",
+  "Answer the question in the room, especially when Dana repeats it. If you lack a number, say so once, identify who will supply it and commit to a time.",
+  "Separate the asks: two backfills restore capacity over time; an immediate bridge and a controlled scope plan protect the demo now. Do not claim new hires will ramp fast enough without evidence.",
+  "Come prepared with the overtime run-rate, estimated hiring costs, credible demo consequences and explicitly labeled unknowns. A doubled overtime figure alone does not prove two salaries cost less.",
+  "Bring scope options with technical and customer risks, even if none is painless. Refusing to discuss cuts leaves Dana to choose without your input.",
+  "State the date position rather than repeatedly asking a question you already know: September 14 is the customer demo, and you do not agree to pull it earlier.",
+  "Own the planning discussion without accepting unsupported blame. Prepare Tom to describe concrete risks honestly, and take responsibility for translating those risks into a decision.",
+  "Answer the question in the room before returning to your preferred point. A verified vendor delay explains the slip; it does not solve the workload or scope decision.",
+  "Don’t discredit your own expert for giving an honest estimate. Acknowledge uncertainty, use the estimate for planning, and distinguish immediate relief from longer-term backfills.",
+  "Take ownership of overtime without accepting an unsupported accusation of mismanagement. Commit to reducing it and name the work that must stop or be reconsidered.",
+  "Offer a process for choosing reduced scope if you cannot responsibly name a feature on the spot. Keep the customer date fixed without pretending every feature is equally essential.",
+  "Ask explicitly for two backfills and immediate relief, with a decision-maker and timing. Be ready to discuss temporary redeployment or contractors without claiming they will be faster or cheaper until that is verified.",
+  "Treat Priya’s request as a competing company priority, not a personal fight. Compare the consequences and timing of the options rather than arguing over whose team deserves more.",
+  "Prepare the numbers Finance will ask for: overtime spend, contractor and backfill costs, start dates, and credible ramp time. If a number is unknown, say so and give a clear follow-up.",
+  "Separate the customer demo date from an internal progress update. Offer a feasible progress story without accepting an earlier customer commitment.",
+  "Negotiate the contractor terms before rejecting them. Temporary help is not a backfill, but it may still reduce the immediate load.",
+  "Defend essential demo outcomes and quality, not necessarily every item of scope. Bring a prioritized list of work that could be deferred without compromising the customer commitment.",
+  "Once a decision-maker says no, stop asking the same question. State the consequence, propose the next-best option, and make the remaining risk explicit.",
+  "Use Tom’s honesty to establish the risk, then take ownership of the management response. Don’t make him repeatedly litigate technical details in the budget meeting."
+]
+[1] Marcus: Before we talk about hiring, I need Dana to lock the August 28 executive dry-run so the demo timeline stops drifting. Overtime through September 14 is already cheaper than two permanent salaries, and I won't approve headcount against a moving date.
+[2] Alex: Marcus, the August 28 dry-run isn't what's blocking hiring. Overtime has doubled since April, and two engineers left in March.
+[3] Dana: Alex, commit to August 28 as the real delivery date. Why can't the team push through until then?
+[4] Alex: Dana, I won't commit to August 28 as delivery. The vendor API delay put Falcon three weeks behind, and September 14 is the customer demo.
+[5] Marcus: Look, I'm not asking you to commit to August 28; I'm asking you to show me the math that proves two hires beat the overtime run-rate through September 14. Until you put real numbers on that table, I'm holding the line on headcount.
+[6] Alex: Marcus, the overtime math is simple: it doubled since April after two engineers left in March. Tom can walk us through what capacity we actually have before September 14.
+[7] Marcus: Doubling overtime since April explains a bleed, not a business case. Give me one number: what does missing September 14 actually cost versus carrying two senior engineers through Q4?
+[8] Alex: Marcus, the overtime isn't a bleed I can cost out on the spot. Tom can give us real capacity numbers before September 14, and I'll bring the cost comparison to you by Friday.
+[9] Marcus: Friday is too late, because the overtime keeps running while you take a week to find the numbers. So right now: either Tom gives me the real capacity figures for the remaining weeks before September 14, or we treat August 28 plus overtime through the demo as the working commitment and the headcount slots stay frozen.
+[10] Alex: Marcus, Friday is fair, but the overtime is already a fact. Tom, what capacity do we really have before September 14?
+[11] Tom: I can’t give you honest capacity figures without checking the work, but I can tell you August 28 is not a full delivery date. If we treat it as one, we’ll ship something broken; the codebase is fragile and the team is already running on fumes.
+[12] Marcus: Then August 28 is not a delivery date, it's a limited internal check, and the headcount slots stay frozen while overtime carries us to September 14. Tom, put a number on that: how many overtime hours does a scoped August 28 check actually take before we pretend it's a full delivery commitment?
+[13] Priya: Marcus, before we spend more time costing overtime on Falcon, I'd like ten minutes on the two Q4 revenue reqs my team is carrying, since those are the only slots on the table with a return attached. If we're making this a math decision, mine are ready today.
+[14] Alex: Marcus, the overtime doubled because two engineers left in March and we haven't replaced them. Dana, the demo stays September 14.
+[15] Marcus: Priya, I'll take those Q4 revenue reqs as the only ones with a return attached, and my spreadsheet still shows the doubled overtime is cheaper than two permanent salaries through Q4. Alex, refute that with real numbers now or your two reqs stay frozen behind hers.
+[16] Dana: Alex, what scope are you cutting so September 14 still looks clean for executives without adding two full-time hires?
+[17] Alex: Dana, September 14 is the customer demo and I won't pull it earlier. Tom, what would you cut first to protect that date?
+[18] Tom: First cut the August 28 scope to a narrow internal integration check—no full workflow or customer-ready polish. I can’t put an honest hour estimate on that without checking the work, but treating it as full delivery will break the product.
+[19] Marcus: Good, that is a usable scope, so put an hour estimate on it now or I will price the August 28 check as a fixed overtime block and freeze both of your reqs behind Priya's.
+[20] Alex: Marcus, I can't give you a cost figure I don't have yet. Tom, can you give Marcus a rough hour estimate for the narrow August 28 check?
+[21] Tom: I can’t give you a credible hour estimate without checking the actual work, and I’m not going to invent one to justify freezing the slots. If August 28 is capped overtime, keep it to that narrow integration check; anything broader puts the product at risk.
+[22] Marcus: Fine, no estimate, no new numbers—so I'm pricing the August 28 narrow integration check as a capped overtime block and freezing both of Alex's reqs behind Priya's Q4 revenue reqs. Alex, your move is simple: refute my spreadsheet with real numbers now, or the slots stay frozen.
+[23] Alex: Marcus, the overtime doubled because two engineers left in March and we never backfilled them. I won't price the August 28 check until Tom has looked at the actual work.
+[24] Marcus: No estimate, no numbers, no movement from you, so I'm pricing the August 28 check as a capped overtime block and holding both reqs frozen behind Priya's. One last question: what is the dollar cost of missing September 14, or is this a business case at all?
+[25] Alex: Marcus, the overtime doubled after two engineers left in March and we never backfilled them. Dana, is the real question whether we freeze both reqs, or whether we approve the two hires now?
+[26] Dana: Alex, stop bouncing this back to me. If the two reqs stay frozen, what exact Falcon scope are you cutting before September 14?
+[27] Priya: Alex, if the September 14 demo needs protecting, name the scope you're cutting right now, because "Tom will check the work" isn't a scope and Dana's asking you a direct question. My Q4 reqs already have their return attached, so they aren't waiting on your answer.
+[28] Alex: Dana, the question is whether we freeze both reqs or approve the two hires now. Falcon's scope cut is Tom's call on the narrow integration check, and that's not something I'll price until he's looked at the work.
+[29] Marcus: You've bounced the headcount question back to Dana three times now, so I'll treat that as an answer: you can't refute the overtime-versus-salary math, and both reqs stay frozen behind Priya's. One question, and then I'm closing this line: what is the dollar cost of missing September 14, because without it there is no business case here at all?
+[30] Alex: Marcus, the overtime doubled because two engineers left in March and we never backfilled them. Dana, do you want both reqs frozen, or do you want the two hires approved now?
+Ended: max_turns
+TURNS PER SPEAKER:
+Alex: 12
+Dana: 3
+Marcus: 10
+Priya: 2
+Tom: 3
+CUTS PER SPEAKER:
+Alex: 3
+Dana: 0
+Marcus: 0
+Priya: 0
+Tom: 0
+
+COACH REPORT
+Alex protected the distinction between an August 28 internal check and the September 14 customer demo, but he did not secure a credible delivery plan. Marcus declared both Falcon requests frozen behind Priya’s, and Alex ended without approval for two hires or an immediate backfill commitment. His repeated facts and refusal to answer Dana’s scope question weakened his credibility without challenging the spreadsheet.
+Turn 4: Alex refused to turn August 28 into the delivery date and named the vendor delay and fixed customer demo. Better: Add: “We can use August 28 for a limited internal readiness check, not a customer-ready delivery. We’ll define what it covers and what remains for September 14.” That gives Dana a leadership checkpoint without conceding an earlier deadline.
+Turn 7: Marcus exposed the gap between explaining doubled overtime and making a financial case for two hires. Better: Say: “I don’t have a defensible dollar value for a missed demo or a comparison with your spreadsheet today. Your overtime figure may be lower; let’s review its assumptions, including hours, duration and ramp time, and agree when we’ll make the backfill decision.” This acknowledges the gap without pretending the math is settled.
+Turn 12: Marcus accepted a limited August 28 check but paired it with frozen headcount and an uncosted overtime plan. Priya then positioned her requests as the only ones with a return. Better: Say: “I agree August 28 is a limited check; I don’t agree we’ve established the overtime needed or committed the team to carry it. Priya’s return deserves review too, but Falcon’s fixed customer date and two unfilled departures need a decision on their own merits.” Then ask Dana for two backfills or an immediate backfill commitment.
+Turn 18: Tom gave Alex a usable scope cut: a narrow integration check, without a full workflow or customer-ready polish. Alex then asked him again for an estimate he had already said he could not give. Better: Take ownership: “That’s the August 28 scope: a narrow internal integration check, with no full workflow or customer-ready polish. Tom and I will inspect the work and return with an hours estimate and remaining September 14 scope by an agreed time.” This uses Tom’s judgment without pressuring him to invent a number.
+Turn 26: Dana directly asked what Falcon scope would be cut before September 14. Alex delegated the answer to Tom and repeated the hiring question, even though Dana had asked him to make a trade-off. Better: Say: “For August 28, we cut the full workflow and customer-ready polish. For September 14, I propose protecting the essential customer demo and deferring nonessential scope, but I need Tom to verify exactly what can be deferred; we’ll bring you that list at an agreed time. Can you approve two backfills now, or commit to an immediate backfill decision when we return?” That answers the trade-off without inventing features or promising an unverified plan.
+Turn 29: Marcus offered a final chance to address the missing-demo cost. Alex repeated the departure fact and bounced the hiring decision back to Dana again. Better: Say: “I can’t responsibly put a dollar figure on a missed demo today. Please share the spreadsheet assumptions; I’ll work with Finance on the cost comparison and with Tom on a bounded overtime and scope plan. Dana, can we agree on a decision time and keep the two backfills under consideration until then?” This asks for a concrete path rather than treating repetition as a business case.
+Lesson: Answer the question being asked before returning to your request. Dana wanted a scope trade-off; repeating the date and headcount choice did not provide one.
+Lesson: Separate a readiness check from a delivery commitment, and state what the check will and will not include.
+Lesson: Bring the financial comparison or explicitly acknowledge that it is missing. Test the spreadsheet’s assumptions rather than claiming doubled overtime proves two salaries are cheaper.
+Lesson: Make two cases: what protects the demo now, and what replaces lost capacity over time. Be candid that new hires may not ramp in time and propose a bridge only after checking what is feasible.
+Lesson: Use Tom’s technical judgment, but own the management recommendation. Don’t ask him repeatedly for numbers he cannot honestly provide.
+Lesson: Ask for a specific decision, owner and time: two hires or an immediate backfill commitment, with a bounded plan for scope and overtime while the decision is pending.
+Surprise: Dana used an executive readiness check to press for an earlier real delivery, not just a status update.
+Surprise: Marcus brought a Q4 overtime-versus-salary comparison and demanded a dollar value for missing the demo; Alex had neither figure ready.
+Surprise: Marcus accepted the limited check while still using it to justify a capped overtime block and frozen requests.
+Surprise: Priya avoided the math fight and framed her ready-to-review requests as revenue-producing alternatives.
+Surprise: Tom would not supply a capacity or hour estimate without inspecting the work, even under direct pressure.
+
+10 MOMENTS
+20 MOMENTS WITH FOUR LINES
+
+m0001 — Dana, I can live with a contractor, but only if Falcon's overtime goes to zero starting Monday, dollar-for-dollar offset. Alex, that's not negotiable, so tell me now whether you accept the trade or whether you're padding the team.
+Marcus is making an unsupported zero-overtime commitment the price of relief.
+SMART (BEST): I can't guarantee zero Monday; I'll price a reduction and identify paused work today.
+FUNNY: Zero sounds tidy, but I can't promise it. I'll price a reduction today.
+BOSS: I won't promise zero Monday. I'll identify scope to pause and price it.
+PEERS: I won't promise zero while the team's stretched. I'll price a reduction today.
+
+m0002 — Decision criteria are simple today: zero overtime starting Monday, dollar-for-dollar, or no contractor. Are you accepting the offset, Alex, or should I move on?
+Dana demands a yes-or-no decision on the contractor condition.
+SMART: No, I can't responsibly guarantee zero Monday. I'll recommend scope cuts today.
+FUNNY: No; zero isn't a switch I can safely flip. I'll propose cuts today.
+BOSS (BEST): No, Dana. Without the contractor, I'll bring you scope cuts today.
+PEERS: No. I won't promise a cut the team can't safely deliver.
+
+m0003 — Then we're moving on. What can you cut from Falcon before September 14?
+Dana has closed the contractor discussion and wants a scope recommendation.
+SMART: I'll review nonessential polish and features with Tom today; customer-critical outcomes stay prioritized.
+FUNNY: First candidate: polish, not the customer promise. Tom and I'll validate cuts today.
+BOSS (BEST): I'll bring you validated cuts today, starting with nonessential polish and features.
+PEERS: Tom and I'll identify safe deferrals today, starting with nonessential polish.
+
+m0004 — Priya is asking for the exact same headcount, so tell me why Falcon gets it first.
+Dana wants a company-level reason to prioritize Falcon over Priya's request.
+SMART (BEST): Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too.
+FUNNY: Falcon's customer date is fixed; the staffing isn't. Priya's request matters too.
+BOSS: Falcon's fixed customer date and two unfilled departures warrant priority; you decide across teams.
+PEERS: Priya's request matters. Falcon also has a fixed customer date and two unfilled departures.
+
+m0005 — Alex, you've asked me for cost figures three times now without giving me a single number, so here's mine: Falcon overtime drops to zero Monday or the contractor line dies. If you can't commit to that cap today, I'm treating this as team padding and freezing both slots until Q4.
+Marcus threatens a Q4 freeze unless Alex accepts an unverified overtime cap.
+SMART (BEST): I can't guarantee zero Monday. I'll price a reduction and identify work to stop.
+FUNNY: I can't make zero credible by Monday. I'll price a real reduction today.
+BOSS: I can't accept zero. I'll bring a quantified reduction and scope trade-off today.
+PEERS: I won't promise zero over the team's objections; I'll price a safer reduction today.
+
+m0006 — Marcus, freeze both slots until Q4. Alex, what short-term contractor relief can keep September 14 clean without permanent headcount?
+Dana has frozen headcount and asks for a practical temporary-relief plan.
+SMART: I'd test isolated testing or documentation tasks with Tom, including onboarding time and cost.
+FUNNY: A contractor needs a bounded job, not a cape. Tom and I'll identify tasks.
+BOSS (BEST): I'll validate isolated contractor tasks, supervision needs, cost, and start timing with Tom today.
+PEERS: Tom and I'll identify bounded tasks that help without overloading the team with onboarding.
+
+m0007 — Marcus, freeze both slots until Q4. Alex, name the exact overtime dollars you will take out Monday if I give you short-term contractor relief.
+Dana wants an exact overtime offset before approving contractor relief.
+SMART (BEST): I don't have a defensible figure. I'll pause nonessential work and calculate savings today.
+FUNNY: I don't have that figure; guessing won't fund a contractor. I'll calculate it today.
+BOSS: I don't have the figure. I'll pause nonessential work and give Marcus today's calculation.
+PEERS: I don't have that figure. Tom and I'll pause work and calculate savings today.
+
+m0008 — Dana, since permanent slots are frozen anyway, maybe the cleanest fix is one contractor for Falcon until the demo and one of mine on loan to cover his overflow — that keeps September 14 clean and I don't have to touch my Q4 roadmap.
+Priya proposes temporary help while protecting her own roadmap, but its usefulness remains untested.
+SMART: Thanks, Priya. Let's check isolated tasks, availability, onboarding, and costs before counting that relief.
+FUNNY: Thanks, Priya. Let's make sure the loan comes with a job, not extra onboarding.
+BOSS: Priya's proposal is worth testing; I'll confirm tasks, availability, supervision, and costs today.
+PEERS (BEST): Thanks, Priya. Let's check whether your loan and a contractor can take bounded work.
+
+m0009 — A contractor only helps if they get isolated, well-defined tasks; otherwise onboarding will eat the time we don't have. And we're already running on fumes since March, so I won't pretend an arbitrary overtime cut makes September 14 safer.
+Tom confirms burnout and warns that poorly assigned help could worsen the workload.
+SMART (BEST): Thanks, Tom. I'll own the plan: validate bounded tasks and identify work to stop.
+FUNNY: Thanks, Tom. More hands need handles; I'll validate tasks and work to stop today.
+BOSS: Thanks, Tom. I'll return today with bounded tasks and a defensible overtime reduction.
+PEERS: Thanks for being direct, Tom. I'll own the plan and protect the team's time.
+
+m0010 — I can take a contractor off the critical path only if they get isolated, well-defined tasks; otherwise onboarding just adds work. And I’m not giving you a made-up overtime reduction that makes September 14 less safe.
+Tom repeats that contractor tasks and overtime savings must be validated, not invented.
+SMART (BEST): Understood. I'll review candidate tasks with you today and own the staffing recommendation.
+FUNNY: Understood. No magic contractor tasks; I'll review candidates with you today.
+BOSS: Understood. I'll own the recommendation and return today with validated tasks and trade-offs.
+PEERS: Thanks, Tom. I won't ask you to invent savings; we'll review candidate tasks today.
+
+ALL TEST COUNTS AND NEXT-SPEAKER RULES
+RUN r1_v1: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=13, cuts=0
+Dana: turns=5, cuts=0
+Marcus: turns=7, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=3, cuts=0
+
+RUN r1_v2: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('p3', 1, 2)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=11, cuts=1
+Dana: turns=8, cuts=0
+Marcus: turns=7, cuts=0
+Priya: turns=2, cuts=1
+Tom: turns=2, cuts=0
+
+RUN r1_v3: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('OUR_GUY', 3, 13)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=13, cuts=3
+Dana: turns=8, cuts=0
+Marcus: turns=5, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=2, cuts=0
+
+RUN r1_v4: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('OUR_GUY', 3, 12)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=3
+Dana: turns=5, cuts=0
+Marcus: turns=6, cuts=1
+Priya: turns=2, cuts=0
+Tom: turns=5, cuts=0
+
+RUN r2_v1: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=0
+Dana: turns=10, cuts=0
+Marcus: turns=3, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=3, cuts=0
+
+RUN r2_v2: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=0
+Dana: turns=5, cuts=0
+Marcus: turns=4, cuts=0
+Priya: turns=5, cuts=0
+Tom: turns=4, cuts=0
+
+RUN r2_v3: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: FAIL [('OUR_GUY', 3, 12)]
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=12, cuts=3
+Dana: turns=3, cuts=0
+Marcus: turns=10, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=3, cuts=0
+
+RUN r2_v4: ended=max_turns
+Every person speaks: PASS
+At most two sentences: PASS
+Cuts under one in five: PASS
+No banned avatar openers: PASS
+TURNS AND CUTS PER SPEAKER:
+Alex: turns=11, cuts=1
+Dana: turns=4, cuts=0
+Marcus: turns=9, cuts=0
+Priya: turns=2, cuts=0
+Tom: turns=4, cuts=0
+
+NEXT SPEAKER, IN TWO LINES
+The Stage manager picks first; existing guards still prevent repeats and bring OUR_GUY in regularly. If the avatar's latest line ends in a question naming someone, the last person named speaks next.
+Otherwise, anyone silent for 12 turns speaks next; when several qualify, the person silent longest goes first.
+
+WHAT ENDS A RUN
+A run ends naturally only when the Stage manager returns end=true at or after MIN_TURNS. Otherwise it ends at MAX_TURNS.
+Actual endings: {'max_turns': 8}
+
+Answer in three sections: === FOR NIR === (at most ten plain lines) ; === AMENDMENT === (one code block to append to bible/AMENDMENTS.md; name the section it overrides; any changed prompt is given whole) ; === FOR THE BUILDER === (steps and tests to run again).
