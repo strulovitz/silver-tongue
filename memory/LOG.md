@@ -13,6 +13,9 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (3)
+- Nir's real hero image (1672x941) is saved as story/episodes/001/hero.png. The same file is the site banner in the website repository.
+
 ## 2026-12-13
 - Created repository strulovitz/silver-tongue with the layout of Bible 0.8.
 - Saved bible/PART-00.md verbatim.
