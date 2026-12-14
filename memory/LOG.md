@@ -13,6 +13,12 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (29)
+- Nir's panel 12 image (1536x1024) is saved as story/episodes/001/panel-12.png; the same file is the live panel image in the website repository.
+- The full PANEL 12 BLOCK and the "Where to go next" section are live on the comic Page after panel 11; the page and image answer 200.
+- All twelve panels are now live. The series, join and app lines are plain text with "(coming soon)" because those pages do not exist yet; the two course links and github.com/strulovitz are live.
+- The comic is complete.
+
 ## 2026-12-14 (28)
 - Fable sent the last answer, panel 12. Saved it verbatim as story/episodes/001/answer-15.md.
 - Saved the image prompt exactly as story/overview/prompts/panel-12.txt.

@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-14 (later): Panel 12, To Be Continued, is LIVE. Nir's panel-12.png (1536x1024) is saved as story/episodes/001/panel-12.png and in the website repository; the full panel 12 block and the "Where to go next" section are on the live comic Page after panel 11. All twelve panels are live and the comic is complete. The series, join and app lines are plain text with "(coming soon)" until those pages are built; the two course links and github.com/strulovitz are live. Google Play identity verification is still the open owner task.
+
 2026-12-14 (later): Fable's last answer, panel 12, is saved verbatim as story/episodes/001/answer-15.md; the image prompt is story/overview/prompts/panel-12.txt. Waiting for Nir's panel-12.png; then add the panel 12 block and the "Where to go next" section after panel 11, make them live, and commit and push. The planned series/join/app pages do not exist yet, so those three lines will be plain text with "(coming soon)". Course categories 6 and 5 and github.com/strulovitz are live. Google Play identity verification is still the open owner task.
 
 2026-12-14 (later): Panel 11, One and the Same, is LIVE. Nir's panel-11.png (1536x1024) is saved as story/episodes/001/panel-11.png and in the website repository; the full panel 11 block is on the live comic Page after panel 10. All eleven panels are live. The next answer is panel 12, the last one. Google Play identity verification is still the open owner task.
