@@ -154,7 +154,7 @@ def build_architect(question=None):
             "one voice for all, speeches, and lessons not applied in round 2. Recommend only material changes. "
             "Nir says: do not spend effort on trivial wording changes; if the prompts are good enough, say so."
         )
-    specification = "PROMPT FILE: avatar.txt\n" + read("prompts/avatar.txt")
+    specification = bible_section(1, "1.13")
     parts = [
         read("story/book/brief.md") + "\n\n" + ARCHITECT_RULES,
         "THE KIND OF REQUEST: ENGINE TUNING\n\nTHE QUESTION\n" + question,

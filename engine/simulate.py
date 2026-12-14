@@ -22,6 +22,7 @@ from .common import (
     usage_snapshot,
 )
 from .pack import pack_event
+from .conversation import limit_sentences, next_speaker_override
 from .validators import (
     validate_coach,
     validate_digest,
@@ -88,6 +89,14 @@ def _speaker_details(sheets, speaker_id):
     return person["name"], person["role"]
 
 
+def _trim_speech(obj, run, speaker_id, settings):
+    maximum = int(settings.get("max_sentences_per_turn", 2))
+    trimmed, was_cut = limit_sentences(obj["says"], maximum)
+    if was_cut:
+        run["cuts"][speaker_id] = run["cuts"].get(speaker_id, 0) + 1
+    return {**obj, "says": trimmed}
+
+
 def _play_run(round_number, variation_index, variation, sheets, lessons,
               settings, event_dir, progress):
     run_name = f"r{round_number}_v{variation_index}"
@@ -106,8 +115,12 @@ def _play_run(round_number, variation_index, variation, sheets, lessons,
             "cast": {person["id"]: models[index % len(models)] for index, person in enumerate(persons)},
             "turns": [],
             "ended": None,
+            "lessons_given": lessons,
+            "cuts": {},
         }
         save_json(run_path, run)
+    run.setdefault("cuts", {})
+    run.setdefault("lessons_given", lessons)
     if run.get("ended"):
         return "done"
 
@@ -141,6 +154,9 @@ def _play_run(round_number, variation_index, variation, sheets, lessons,
             speaker_id = "OUR_GUY"
         if speaker_id == previous:
             speaker_id = next(person["id"] for person in persons if person["id"] != previous)
+        override = next_speaker_override(run, sheets, int(settings.get("max_silent_turns", 12)))
+        if override:
+            speaker_id = override
         speaker_name, speaker_role = _speaker_details(sheets, speaker_id)
         direction = stage["direction"]
 
@@ -156,6 +172,7 @@ def _play_run(round_number, variation_index, variation, sheets, lessons,
                 "avatar.txt", variables, validate_speech(names, speaker_name), "AVATAR",
                 event_dir.name, f"{run_name}_avatar_{turn_number}", settings,
                 stop_check=lambda: _stop_check(event_dir),
+                post_process=lambda obj: _trim_speech(obj, run, "OUR_GUY", settings),
             )
             if speech is None:
                 return "failed"
@@ -186,6 +203,7 @@ def _play_run(round_number, variation_index, variation, sheets, lessons,
                     event_dir.name, f"{run_name}_{speaker_id}_{turn_number}", settings,
                     explicit_model=current_model,
                     stop_check=lambda: _stop_check(event_dir),
+                    post_process=lambda obj: _trim_speech(obj, run, speaker_id, settings),
                 )
                 if speech is not None:
                     break

@@ -223,7 +223,7 @@ def _role_options(role, explicit_model, settings):
 
 
 def llm_json(prompt_file, variables, validator, role, event_id, step_name,
-             settings=None, explicit_model=None, stop_check=None):
+             settings=None, explicit_model=None, stop_check=None, post_process=None):
     """Call one role, validate its JSON, and retry up to the configured limit."""
     if settings is None:
         settings = load_settings()
@@ -289,6 +289,8 @@ def llm_json(prompt_file, variables, validator, role, event_id, step_name,
         )
         try:
             obj = _extract_json(reply)
+            if post_process:
+                obj = post_process(obj)
             validator(obj)
             return obj
         except (ValueError, KeyError, TypeError, json.JSONDecodeError) as error:

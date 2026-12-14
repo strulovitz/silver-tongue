@@ -243,3 +243,14 @@
 - Rule I sizes: comic=11,942 characters (about 2,986 tokens); side dish=790 characters (about 198 tokens); architect=29,668 characters (about 7,417 tokens).
 - Added story/test_handoff.py. All 10 Engine and hand-off tests pass, including verbatim character cards, trimmed report material, and refusal to write an oversized file.
 - Next: Nir sends the small Engine hand-off to Fable in a new chat and returns the answer.
+
+## 2026-12-14 (34)
+- Saved Fable's Engine tuning answer verbatim in memory/handoffs/2026-12-14-engine-tuning-answer.md and appended its amendment unchanged to bible/AMENDMENTS.md. Pushed it separately in commit fb915da.
+- Replaced prompts/avatar.txt exactly with Fable's version and inserted his exact ghost block immediately before the final Return line of prompts/character.txt. The pre-existing contradictory line says "one to three spoken sentences"; it was left unchanged as instructed and quoted in events/sample-meeting/TUNING-REPORT.txt.
+- Implemented max_sentences_per_turn=2 with deterministic cuts counted per speaker, max_silent_turns=12, last-named-person question override, longest-silence override, lessons stored in each run, and turns/cuts in the report. The report now includes all final-round transcripts and their lessons.
+- Seventeen offline tests pass, including Fable's exact Tom and Dana question examples, twelve-turn silence, avatar verbatim text, empty round-one lessons, sentence splitting, and report additions.
+- Rebuilt the cheap hand-offs after the prompt changes: comic=11,214 characters (about 2,804 tokens), side dish=790 characters (about 198 tokens), architect=29,648 characters (about 7,412 tokens).
+- Ran the full tuned sample with the same models and settings as T4. Time: 24 minutes 53 seconds. Calls: 533. Tokens: 1,100,869 prompt and 121,323 completion. All eight runs ended at max_turns. The Cheat Sheet is valid with 51 moments. moments_r2_v2 and moments_r2_v3 failed after retries and were logged.
+- Acceptance results: every person speaks in every run PASS; no turn over two sentences PASS; no banned Avatar openers PASS. Cuts under one in five FAIL in four runs: r1_v2 Priya 1/2, r1_v3 Alex 3/13, r1_v4 Alex 3/12, r2_v3 Alex 3/12. No prompt was adjusted to make the tests pass.
+- events/sample-meeting/REPORT.txt contains all round-two transcripts and the exact lessons given to each. events/sample-meeting/TUNING-REPORT.txt contains all per-speaker counts, test results, the next-speaker rules, actual run endings, and the whole ghost prompt.
+- Next: begin A3 with the tuned sample Cheat Sheet.

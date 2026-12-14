@@ -1,16 +1,34 @@
 """Write a plain-text report for Nir and the architect."""
 
 import argparse
+import json
 from pathlib import Path
 
 from .common import ROOT, load_json, load_settings
 
 
-def _run_text(run):
+def _run_text(run, sheets):
     lines = [f"Round {run['round']}, variation {run['variation_index']}: {run['variation']['title']}"]
+    if run["round"] >= 2:
+        lines.extend([
+            "LESSONS GIVEN TO THIS RUN:",
+            json.dumps(run.get("lessons_given", []), ensure_ascii=False, indent=2),
+        ])
     for turn in run["turns"]:
         lines.append(f"[{turn['n']}] {turn['name']}: {turn['says']}")
     lines.append(f"Ended: {run['ended']}")
+    names = {"OUR_GUY": sheets["our_guy"]["name"]}
+    names.update({person["id"]: person["name"] for person in sheets["persons"]})
+    turns = {speaker_id: 0 for speaker_id in names}
+    for turn in run["turns"]:
+        turns[turn["speaker"]] = turns.get(turn["speaker"], 0) + 1
+    cuts = run.get("cuts", {})
+    lines.append("TURNS PER SPEAKER:")
+    for speaker_id, name in names.items():
+        lines.append(f"{name}: {turns.get(speaker_id, 0)}")
+    lines.append("CUTS PER SPEAKER:")
+    for speaker_id, name in names.items():
+        lines.append(f"{name}: {cuts.get(speaker_id, 0)}")
     return "\n".join(lines)
 
 
@@ -20,6 +38,7 @@ def write_report(event_id, settings=None, event_dir=None):
     event_dir = Path(event_dir) if event_dir else ROOT / "events" / event_id
     work = event_dir / "work"
     sheet = load_json(event_dir / "cheatsheet.json")
+    sheets = load_json(work / "sheets.json")
     forecast = sheet["forecast"]
     lines = [
         f"SILVER TONGUE REPORT: {sheet['event']['title']}",
@@ -45,13 +64,12 @@ def write_report(event_id, settings=None, event_dir=None):
     rounds = int(settings.get("ROUNDS", 2))
     selected = []
     first = work / "runs" / "r1_v1.json"
-    last = work / "runs" / f"r{rounds}_v1.json"
-    for path in [first, last]:
-        if path.exists() and path not in selected:
-            selected.append(path)
+    if first.exists():
+        selected.append(first)
+    selected.extend(path for path in sorted((work / "runs").glob(f"r{rounds}_v*.json")) if path not in selected)
     for path in selected:
         run = load_json(path)
-        lines.extend(["", "FULL RUN", _run_text(run)])
+        lines.extend(["", "FULL RUN", _run_text(run, sheets)])
         coach_path = work / "coach" / f"{path.stem}.json"
         if coach_path.exists():
             coach = load_json(coach_path)

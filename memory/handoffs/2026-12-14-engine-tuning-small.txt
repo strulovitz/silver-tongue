@@ -8,16 +8,13 @@ THE QUESTION
 Review this first full Engine report. Find recurring faults in the prompts: agreeable ghosts, one voice for all, speeches, and lessons not applied in round 2. Recommend only material changes. Nir says: do not spend effort on trivial wording changes; if the prompts are good enough, say so.
 
 THE RELEVANT SPECIFICATION
-PROMPT FILE: avatar.txt
-You are playing {{OUR_GUY_NAME}} in a simulated conversation.
-YOUR SHEET: {{OUR_GUY_SHEET}}
-THE OTHERS PRESENT: {{PUBLIC_CAST}}
-LESSONS FROM EARLIER RUNS (follow them; empty in round 1):
-{{LESSONS}}
-THE CONVERSATION SO FAR:
-{{TRANSCRIPT}}
-Speak now as he really could: a normal person under pressure, at most two short spoken sentences, using only facts from the sheet. Serve his interest. No narration, never speak for anyone else.
-Return: {"says": ""}
+## 1.13 How the prompts are improved
+
+The first REPORT.txt from T4 goes to the architect once, through an architect hand-off (Part 9). His corrections come back as an amendment. After that, the builder does not rewrite prompts on its own judgment. If it sees a recurring fault in the output, it describes the fault to Nir in plain words (Rule 10), and Nir decides whether to make another hand-off.
+
+Milestone A2 is reached when T1 to T5 pass.
+
+END OF PART 1
 
 THE TRIMMED MATERIAL
 SILVER TONGUE REPORT: Thursday budget review

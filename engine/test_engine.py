@@ -50,7 +50,7 @@ class FakeModels:
         self.fail_steps = set()
 
     def call(self, prompt_file, variables, validator, role, event_id, step_name,
-             settings=None, explicit_model=None, stop_check=None):
+             settings=None, explicit_model=None, stop_check=None, post_process=None):
         if stop_check:
             stop_check()
         if step_name in self.fail_steps:
@@ -101,6 +101,8 @@ class FakeModels:
             result = {"last_resort": {tone: ["Let me check that fact.", "I want to answer precisely.", "Give me a moment."] for tone in TONES}}
         else:
             raise AssertionError(prompt_file)
+        if post_process:
+            result = post_process(result)
         validator(result)
         return result
 
@@ -136,6 +138,7 @@ class EngineTests(unittest.TestCase):
             sheet = load_json(self.event_dir / "cheatsheet.json")
             validate_cheatsheet(sheet)
             self.assertEqual(len(sheet["moments"]), 8)
+            self.assertEqual(load_json(self.event_dir / "work" / "runs" / "r1_v1.json")["lessons_given"], [])
             self.assertNotIn("reasoning", sheet["forecast"])
             report = write_report("sample-meeting", self.settings, self.event_dir)
             self.assertIn("20 MOMENTS", report.read_text(encoding="utf-8"))

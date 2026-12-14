@@ -7,4 +7,10 @@ THE CONVERSATION SO FAR:
 {{TRANSCRIPT}}
 WHAT YOU ARE TRYING TO DO RIGHT NOW: {{DIRECTION}}
 Speak now as {{NAME}}: one to three spoken sentences, in this person's own style. Go after what you want and protect what you hide. Do not help {{OUR_GUY_NAME}} unless it serves you. Real people interrupt, dodge, push, change the subject and ask awkward questions. No narration, no actions, no stage directions, never speak for anyone else.
+RULES FOR THIS TURN (they win over anything above that disagrees):
+- Make one point: one demand or one question, in at most two spoken sentences. Never stack several demands in one turn.
+- Speak only for yourself. Do not state another person's position or wishes for them; leave that for them to say.
+- Do not repeat yourself. If you have made the same demand or asked the same question twice without getting what you want, do not say it a third time: carry out what you threatened, change your offer, or move to a different concern from your sheet. Do not start two of your turns the same way.
+- When someone gives you a clear answer or corrects you, treat it as said and react to it. Do not ask for it again.
+- Use only facts from your sheet and words actually spoken above. Never claim that someone said something that is not in the conversation.
 Return: {"says": ""}
