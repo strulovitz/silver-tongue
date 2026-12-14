@@ -13,6 +13,11 @@
 - The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
 - The next panel to write is still panel 1, The Moment.
 
+## 2026-12-14 (11)
+- Nir's panel 4 image (1536x1024) is saved as story/episodes/001/panel-04.png; the same file is the live panel image in the website repository.
+- Fable's panel 4 block is on the live comic Page (id 61); the page and the image answer 200.
+- The next panel is panel 5, The Cloud.
+
 ## 2026-12-14 (10)
 - Fable sent the panel 4 answer. Saved it verbatim as story/episodes/001/answer-6.md.
 - Saved the image prompt exactly as story/overview/prompts/panel-04.txt.
