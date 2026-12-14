@@ -2,13 +2,13 @@
 
 The quoted paragraph under each name is the card: copy it word for word into every image prompt that shows that character. The "Who he is" or "Who they are" line after it is the role, for the story only; do not put it into the image prompt.
 
-Both are copied from bible/PART-08.md section 8.4. The NIR card is the corrected card from bible/AMENDMENTS.md; Nir corrected it once, as the Bible allowed, and it is now frozen.
+Both are copied from bible/PART-08.md section 8.4. The NIR card and his role are the latest corrected versions from bible/AMENDMENTS.md; the second correction replaces the earlier one and is now frozen.
 
 NIR
 
-"NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a confident smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; he gestures with both hands when he talks and stands with his chin slightly up."
+"NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks."
 
-Who he is: the hero. Brilliant in his own eyes and often in fact, completely unable to code, stubborn, generous, easily distracted, never embarrassed.
+Who he is: the hero. Inventive, stubborn, generous, easily distracted, never embarrassed; relatable and casual in manner. The cast teases him about his ego; he is drawn as a modest, likeable man, not as someone full of himself.
 
 Q4 (say "Cue-Four")
 

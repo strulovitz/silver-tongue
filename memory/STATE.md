@@ -1,6 +1,6 @@
 # STATE
 
-2026-12-14: The architect's corrected NIR card, hero image prompt and amendment are saved. story/book/characters.md and story/book/facts.md are frozen. The next panel to write is panel 1, The Moment. Google Play identity verification is still the open owner task.
+2026-12-14: Fable's second, app-first answer is saved verbatim as story/episodes/001/answer-2.md. It replaces the first amendment and the first home page HTML. The second NIR card and the second "Who he is" line are frozen in story/book/characters.md; bible/AMENDMENTS.md carries both amendments, the second winning. The next panel to write is panel 1, The Moment. Google Play identity verification is still the open owner task.
 
 Milestone: Bible Parts 0 to 12 saved: the Bible is complete. Google Play developer account created; identity verification is in progress.
 Step: stopped for the night on 13 December 2026. Driver's-license photos from both sides were submitted with Nir's phone. Google then required another document for verification. Nir will use his passport or national identity card tomorrow; they are at his parents' home. Building has not started.

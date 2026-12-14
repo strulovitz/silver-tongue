@@ -7,6 +7,12 @@
 - Created story/book/facts.md with the true material and the two added facts.
 - The next panel to write is panel 1, The Moment.
 
+## 2026-12-14 (2)
+- Fable sent a second, app-first answer. Saved it verbatim as story/episodes/001/answer-2.md; it replaces the first answer's amendment and the first home page HTML.
+- Appended the second amendment block verbatim to bible/AMENDMENTS.md. The second NIR card and the second "Who he is" line are now in story/book/characters.md; the second amendment replaces the earlier one.
+- The two facts the second answer adds were already in story/book/facts.md once; no duplicate was added.
+- The next panel to write is still panel 1, The Moment.
+
 ## 2026-12-13
 - Created repository strulovitz/silver-tongue with the layout of Bible 0.8.
 - Saved bible/PART-00.md verbatim.
