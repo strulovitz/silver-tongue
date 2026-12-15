@@ -7,6 +7,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIMITS = {"comic": 12000, "sidedish": 5000, "architect": 30000}
+PUBLIC_LOG = "story/log/2026-12-14-public.md"
+HUMAN = (
+    "HUMAN FIRST: Follow the person, relationships, stakes and choices. The Last Alaskans, Alone, "
+    "14 Peaks: people watching may change what happens. If tomorrow's AI fixes the bug, why would "
+    "a stranger still care? Put how it works in Moodle (How Do They Do It?)."
+)
 TONE = (
     "TONE: the cast teases Nir without mercy and he gives it back. Two things are never a joke: "
     "the extinction of mankind and the Hive. Big AI is named Satan in Nir's voice. Nir is never "
@@ -70,12 +76,6 @@ def card(name):
     raise ValueError(f"Character card not found: {name}")
 
 
-def latest_builder_lines():
-    lines = read("memory/LOG.md").splitlines()
-    entries = [line for line in lines if line.startswith("- ") or line.startswith("## ")]
-    return "\n".join(entries[-10:])
-
-
 def last_script():
     text = read("story/episodes/001/answer-15.md")
     start = text.index("<h3>12. To Be Continued</h3>")
@@ -84,7 +84,9 @@ def last_script():
     return re.sub(r"<p><img.*?</p>\n?", "", script, flags=re.DOTALL).strip()
 
 
-def build_comic(pages=1, episode=2, station=2, log_path="story/log/0000-origin.md"):
+def build_comic(pages=1, episode=2, station=2, log_path=None):
+    if not log_path and episode != 2:
+        raise ValueError("Choose the public Captain's Log for this episode with --log")
     pages = int(pages)
     facts = "\n".join(line for line in read("story/book/facts.md").splitlines() if line.startswith("- "))[:700]
     cards = "\n\n".join(card(name) for name in ["NIR", "Q4", "SEEKER", "THE ARCHITECT"])
@@ -100,21 +102,20 @@ def build_comic(pages=1, episode=2, station=2, log_path="story/log/0000-origin.m
     )
     count = read("story/apostles/count.txt")
     parts = [
-        read("story/book/brief.md"), TONE, read("story/book/style.md"), cards, WORLD,
+        read("story/book/brief.md"), TONE + " " + HUMAN, read("story/book/style.md"), cards, WORLD,
         f"Station: {station}. Episode: {episode}. Apostles: {count} of 12.",
         "THE STORY SO FAR\n" + read("story/so-far.md"),
         "THE SCRIPT OF THE LAST EPISODE\n" + last_script(),
-        "TODAY'S CAPTAIN'S LOG\n" + read(log_path),
-        "WHAT THE BUILDER DID TODAY\n" + latest_builder_lines(),
+        "TODAY'S CAPTAIN'S LOG\n" + read(log_path or PUBLIC_LOG),
         "TRUE MATERIAL, AT MOST 10 LINES\n" + facts,
         task,
     ]
     return "\n\n".join(parts)
 
 
-def build_sidedish(requested="DEVLOG", notes="A small earned win and the first real simulation."):
+def build_sidedish(requested="DEVLOG", notes="No earlier episode in this station"):
     text = (
-        f"FOLLOW-UP, SIDE DISH. Build on the episode you just wrote. Notes from earlier episodes of this "
+        f"FOLLOW-UP, SIDE DISH. Build on the episode you just wrote. {HUMAN} Notes from earlier episodes of this "
         f"station: {notes}. Write only these sections: {requested}. The tools and the input each one expects: "
         "No external tool is needed for the requested Devlog. Sections available: === SONG === (title, style "
         "line, lyrics with [verse] [chorus] [bridge]) ; === FILM === (numbered shots: source panel or full "
@@ -181,11 +182,11 @@ def main():
     comic.add_argument("--pages", type=int, default=1)
     comic.add_argument("--episode", type=int, default=2)
     comic.add_argument("--station", type=int, default=2)
-    comic.add_argument("--log", default="story/log/0000-origin.md")
+    comic.add_argument("--log")
     comic.add_argument("--output")
     sidedish = subparsers.add_parser("sidedish")
     sidedish.add_argument("--requested", default="DEVLOG")
-    sidedish.add_argument("--notes", default="A small earned win and the first real simulation.")
+    sidedish.add_argument("--notes", default="No earlier episode in this station")
     sidedish.add_argument("--output")
     architect = subparsers.add_parser("architect")
     architect.add_argument("--question")

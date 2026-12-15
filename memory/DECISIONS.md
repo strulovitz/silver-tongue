@@ -1,5 +1,7 @@
 # DECISIONS
 
+15 December 2026 — Nir: the human story leads every artistic medium. The Last Alaskans, Alone and 14 Peaks are the references. Public support could change the outcome. Moodle shows how the work is made, like How Do They Do It? See the binding human-story amendment. Two Sentences rejected; retain the approved domino words.
+
 Deviations from the Bible approved by Nir, with the reason.
 
 2026-12-15: Standing instruction from Nir: back up all substantive Silver Tongue work to GitHub at each checkpoint, including reading notes, restart documents, drafts and generated editions. This is explicit standing permission to commit and push intended project files by name. Exclude credentials, private personal details, financial and identity records, real events, tester details and other confidential material. Do not upload raw logs or caches as substitutes for reviewed records. Website publication is a separate decision.

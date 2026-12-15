@@ -1,6 +1,12 @@
 # 01. The day that did not end
 
-Open on the piece of work we have, not on an introduction to artificial intelligence. Eight simulated meetings concluded. A person reading their edited transcripts could reasonably say, “Everyone kept it to two sentences.” A person reading the cut counters would disagree. Both people looked carefully. That is a scene, a debugging problem and a lesson. It costs nothing to find it again.
+## The human story comes first — Nir, 15 December
+
+What does it take to sit down at five or six in the evening and start again when nobody has called? Nir remembers a box full of free leaflets and the absence of the one thing he had tied down. Someone took the poster. That earlier outreach was for another project. On December 14 he spent the morning on Google paperwork and still came home to build. He finds it funny that every obstacle seems to leave him with another invention. Let him tell us why. The interview is complete; read it before interpreting the day.
+
+The Last Alaskans asks us to notice a way of life. Alone gives silence time to matter. In 14 Peaks Nir saw the possibility that viewers could help open a door. What if a viewer here could do something the inventor and all his machines cannot? Keep the question real. There are zero testers at this checkpoint. Public support changing Google's response is a hope.
+
+Everything below is an earlier workshop study, superseded as story direction. The two-sentence episode was rejected. A model's fleeting limitation can teach an enduring lesson about checking results in Moodle.
 
 ## The recovery desk, 14 December
 

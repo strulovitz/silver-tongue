@@ -132,3 +132,17 @@ RULES FOR THIS TURN (they win over anything above that disagrees):
 AMENDMENT — 14 December 2026 — BUILDER AND ARCHITECT FOR TOMORROW
 
 Nir has decided that tomorrow, 15 December 2026, GPT-6.3 Astra will replace Claude Fable as the architect, and DeepSeek V4.1 Flash will replace Kimi K3.1 Pro as the builder in OpenCode. This changes who does those jobs; it does not change the Engine's model allocation or any technical setting. All other Bible rules and amendments remain in force, including CHEAP HAND-OFFS. The next builder must first read the whole Bible, all amendments, and the three memory files, then follow memory/STATE.md exactly.
+
+AMENDMENT — 15 December 2026 — THE HUMAN STORY COMES FIRST (Nir)
+
+Binding across Parts 0, 8, 9 and 10, all creative work and future shifts. The series follows a person attempting something difficult in public. Begin with the interview: what did he want, who mattered to him, what stood in his way, what did he choose to do next? Find the detail he cared about. The build supplies evidence of that choice. A day's biggest engineering problem has no automatic claim on a single frame.
+
+Nir's references are The Last Alaskans (ordinary life and the people a difficult undertaking depends on), Alone (the experience of carrying on without an answer) and 14 Peaks (the public can become part of the attempt). Nir remembers public support helping the climber gain access to China. He wonders whether people might help him with Google. Keep that possibility open; never invent support, a motive or an outcome. Let people see where their own action could matter.
+
+Before any brief, song, film, comic, narration or public post, remove the software names and imagine tomorrow's AI has solved the bug. What would a stranger still want to know about the person? If there is no answer, go back to the interview. Keep Nir's humor, political purpose, ordinary desires and contradictions. Do not manufacture heroism or suffering. The creative and educational work carries equal weight with the app.
+
+Moodle's two courses have a different pleasure: How Do They Do It? Take the viewer inside the workshop, show the making of the app and the making of the art, and let them try a transferable skill. A technical failure can make an excellent lesson without becoming the plot. Credit the human decision behind a fix.
+
+CHEAP HAND-OFFS F and G: append the following exact direction to TONE and to the side-dish opening. F item 9 may use a dated public Captain's Log cut preserving the human account and chronology, with zero to ten relevant builder lines. Never silently truncate the interview. Keep existing size limits.
+
+HUMAN FIRST: Follow the person, relationships, stakes and choices. The Last Alaskans, Alone, 14 Peaks: people watching may change what happens. If tomorrow's AI fixes the bug, why would a stranger still care? Put how it works in Moodle (How Do They Do It?).

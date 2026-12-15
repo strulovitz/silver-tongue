@@ -1,4 +1,6 @@
-# 002 — Two Sentences
+# REJECTED by Nir — 002 — Two Sentences
+
+Archive only. Do not script, illustrate or publish this concept. See the human-story amendment. Only the independently approved domino ending carries forward.
 
 Strulovitz and the 12 Apostles | Station 2: In the Beginning Was the Word
 Events: 14 December 2026 | Interview: 15 December | APOSTLES 0 / 12

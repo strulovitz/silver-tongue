@@ -1,5 +1,7 @@
 # 02. How a page earns the last frame
 
+Before layout, describe the human choice in plain language. Imagine the software problem disappeared overnight. Would someone still turn the page? Find an action, a relationship or an absence that makes them want to. Give the same human question to the songwriter, filmmaker and narrator. The technical voice exercises below are practice only.
+
 ## A visual sentence from the introduction
 
 In panel 1 everyone looks at Alex; Alex looks down. We follow his eyes to the screen. A clock makes the blank thought balloon take time. Panel 2 changes the meaning of the answer: now we know someone had to rehearse it. The suit hanging at the far right is tomorrow waiting for him. In panel 3 the Cloud's threads actually bounce; the man with the useless phone does the explaining with his face. These are three different jobs: need, cause, proof. Reverse them and the reader has to listen to an explanation before wanting one.

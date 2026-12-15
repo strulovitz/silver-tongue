@@ -1,5 +1,7 @@
 # 05. Teach the mistake, not the menu
 
+Nir's Moodle reference is How Do They Do It? Follow a thing through the workshop. In the art course, show how an observation becomes a picture and let the student change the framing. In the app course, show the input, the machine's work, the human correction and the evidence it helped. Teach a method that outlasts this model. Neither demonstration dictates the day's human story.
+
 Two classroom prototypes for the same real day. These are authoring material for review, not a published lesson, not quotations from Nir, and not substitutes for the episode and its approved side-dish answer. Each student leaves with an object somebody else can inspect. The code course should work with pencil and paper. An art student should be able to learn composition without renting a GPU.
 
 ## Category 6, building the app. The perfect transcript that failed

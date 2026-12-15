@@ -1,5 +1,7 @@
 # 16. The foreman's book: finish a day and hand it over cheaply
 
+Every creative shift starts with the human-story amendment and the interview. Pass on what the person wanted, the choice they made and what remains uncertain. If a newer AI solving the bug would erase the whole story, stop and reconsider. Give the machinery its own close-up in Moodle.
+
 ## The unit of work is a result someone else can inspect
 
 “Work on audio” can consume an entire day with nothing to hold. “Given these speech flags, return the four expected intervals and explain the forced cut” has an end. “Improve the comic” is open-ended. “Make a five-panel thumbnail from one reviewed incident; show what changes in each panel with all lettering hidden” is a deliverable. Scope the assignment before choosing the model. Put the most expensive attention where a decision changes many downstream actions. Route repetition after the design is explicit.

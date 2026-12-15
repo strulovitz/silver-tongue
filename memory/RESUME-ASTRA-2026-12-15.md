@@ -1,6 +1,6 @@
 # Silver Tongue — resume here after the December 15 reading session
 
-December 14 interview complete. Read story/log/2026-12-14.md. Nir adopted the exact domino closing line in answer 8. Episode 002 creative brief drafted at story/episodes/002/creative-brief.md. Next: get Nir's direction on the brief before writing the panel script. Do not restart the interview.
+December 14 interview complete. Read the human-story amendment in bible/AMENDMENTS.md and story/log/2026-12-14.md. Nir rejected Two Sentences. Do not script it. The approved domino ending stands. Next, with permission, rethink 002 from the human interview, not the engineering diary. No repeat interview.
 
 ## Working agreement
 

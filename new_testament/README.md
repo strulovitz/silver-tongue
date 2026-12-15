@@ -1,14 +1,14 @@
 # SILVER TONGUE — THE NEW TESTAMENT
 
-Construction edition 1, 15 December 2026. Written for Nir Strulovitz by GPT-6.3 Astra in OpenCode. Companion to Claude Fable's original Bible and its amendments. This is a workshop: a manuscript, executable examples, a classroom and a rehearsal deck. The original requirements remain in `bible/`. Proposed implementation decisions here are not retroactive amendments. The code in this folder runs separately from the product.
+Construction edition 2, 15 December 2026. Written for Nir Strulovitz by GPT-6.3 Astra in OpenCode. Companion to Claude Fable's original Bible and its amendments. This is a workshop: a manuscript, executable examples, a classroom and a rehearsal deck. The original requirements remain in `bible/`. Proposed implementation decisions here are not retroactive amendments. The code in this folder runs separately from the product.
 
 ## First five minutes
 
-For the unfinished day, begin with 01. For the next builder read 16, then the chapter for the assigned boundary. For the shortest demonstration of why the app is difficult, go to case m0038, read only the first question, answer it, then read the changed one. For a problem that cannot be fixed with a better prompt, see the two-name example in 06. For a way to make a comic and two lessons from a single engineering failure, combine 01, 02 and 05.
+Human story first. Read the 15 December human-story amendment in `bible/AMENDMENTS.md` and chapter 01 before choosing any creative subject. Follow the person through the day in the comic, music and film. Take the machines apart in the classroom. For the next builder read 16, then the chapter for the assigned boundary. For engineering exercises see case m0038 and the two-name example in 06.
 
 ## Map of the workshop
 
-01. Yesterday. The evidence board for 14 December, three possible dramatic constructions and the unanswered interview. Use with Bible 8.9 and `story/log/2026-12-14.md`.
+01. Yesterday. The completed interview in `story/log/2026-12-14.md` governs. The engineering board is classroom material.
 
 02. Comic. Five- and six-panel page structures, eyelines, cast voice tests, continuity, art direction, visual proof and fourteen conditional station constructions. Use with Part 8 and the amended NIR card.
 
@@ -42,7 +42,7 @@ For the unfinished day, begin with 01. For the next builder read 16, then the ch
 
 ## Reading copy and offline checks
 
-The GitHub backup includes [the complete reading copy](editions/edition-01/book.html) and [all 51 exercises](editions/edition-01/cases.json). Download the HTML and open it in a browser. To archive a later edition use `python3 -B -m new_testament.workbook edition-02 --archive` with a new label.
+The GitHub backup includes [the complete reading copy](editions/edition-02/book.html) and [all 51 exercises](editions/edition-02/cases.json). Download the HTML and open it in a browser. To archive a later edition use `python3 -B -m new_testament.workbook edition-03 --archive` with a new label.
 
 From `/home/nir/silver-tongue` with Python 3 and Pillow available:
 

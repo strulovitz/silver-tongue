@@ -1,5 +1,7 @@
 # STATE
 
+15 December creative override: read THE HUMAN STORY COMES FIRST in bible/AMENDMENTS.md before any creative work. Episode 002's technical concept was rejected. Interview complete. See memory/RESUME-ASTRA-2026-12-15.md for the next step.
+
 CURRENT: Read memory/RESUME-ASTRA-2026-12-15.md first. Resume the December 14 interview at question 4. This supersedes the earlier morning restart.
 
 2026-12-15: Astra completed the 16-part New Testament companion (d84b933), 19 offline checks, and the book readings. See memory/ASTRA-READING-2026-12-15.md. Nir switches manually: Astra for design and writing, DeepSeek for routine building, Kimi for bounded integration. Back up project work to GitHub at each checkpoint. See DECISIONS.md.
