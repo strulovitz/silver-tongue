@@ -1,6 +1,6 @@
 # Silver Tongue — resume here after the December 15 reading session
 
-First reply: greet Nir briefly and ask only: “Thinking back to December 14, what genuinely made you laugh or struck you as absurd that day?” Wait. This is Captain's Log question 4. Do not restart the interview. The Worker Bee who apologized about Pompeii was an April incident remembered on December 15. Let Nir choose his December 14 moment.
+December 14 interview complete. Read story/log/2026-12-14.md. Nir adopted the exact domino closing line in answer 8. Next: ask for permission to prepare the episode 002 comic brief unless already granted. Do not restart the interview.
 
 ## Working agreement
 
@@ -12,9 +12,9 @@ First reply: greet Nir briefly and ask only: “Thinking back to December 14, wh
 
 ## What to do after the first reply
 
-Continue questions 5–8 one at a time from story/log/2026-12-14.md, using answers already given. The first three answers are saved as excerpts. Keep the December 15 verification message separate from the December 14 submission. Nir wants no further identity submissions. GitHub/APK first. No change to the twelve testers without him. The existing Google account was paid for already.
+Keep the December 15 verification message separate from the December 14 submission. Nir wants no further identity submissions. GitHub/APK first. No change to the twelve testers without him. The existing Google account was paid for already.
 
-Before writing, read memory/ASTRA-READING-2026-12-15.md. Nir approved the secular “mission from God” framing, fighting fire with fire, and “The machines are interchangeable. The mission is not.” He rejected a hero asking permission. Keep his political voice. Use the suitcase alone. True events only; never invent a human quote or a company's motives. The comic can tease Nir, never extinction or the Hive. The completed overview and hero are in story/episodes/001/. The next daily episode is 002. Check the latest amended cards, count and recap before preparing any brief. Use new_testament/01-yesterday.md and 02-comic.md as studies, not history.
+Before writing, read memory/ASTRA-READING-2026-12-15.md. Nir approved the secular “mission from God” framing, fighting fire with fire, and “The machines are interchangeable. The mission is not.” He rejected a hero asking permission. Keep his political voice. Later clarification supersedes the suitcase-only rule: Nir permits writing about his parents and mentioning his girlfriend's love of anime and comics and the inspiration for AlphaBabes and Learnime. True events only; never invent a human quote or a company's motives. The comic can tease Nir, never extinction or the Hive. The completed overview and hero are in story/episodes/001/. The next daily episode is 002. Check the latest amended cards, count and recap before preparing any brief. Use new_testament/01-yesterday.md and 02-comic.md as studies, not history.
 
 Creative and educational work is equal to the app. Finish the missed day first. After interview and authorization: comic brief and script, complete image prompts, art review, both course lessons, and the music/voice/film work. Follow the original side-dish cadence and verify tools before claiming they work. The two classroom drafts and the paper trailer are prototypes, not finished productions. No publication yet for episode 002.
 
