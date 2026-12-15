@@ -1,5 +1,7 @@
 # Silver Tongue | Morning art shift | 16 December 2026
 
+For music, voices, editing, subtitles and other routine jobs use [DAILY-STUDIO.md](DAILY-STUDIO.md). If Nir asks for music, start there instead of the picture instructions. Do one requested task at a time.
+
 For DeepSeek V4.1 Flash in OpenCode on Nir's Debian laptop. This is a narrowly scoped art operator shift. The writing is already on GitHub. Nir cannot scroll: friendly, one short screen, one step at a time, then wait. He operates Sunburst and decides if he likes each image. No subagents. No automatic model calls, purchases or paid retries. Nir controls the image tool and its own costs. Avoid large outputs and repeated context. Do not rewrite the prompts or replan the story.
 
 ## First reply

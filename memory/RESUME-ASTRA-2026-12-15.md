@@ -1,5 +1,7 @@
 # Silver Tongue — resume here after the December 15 reading session
 
+Daily economy: DAILY-STUDIO.md is the reusable Flash operator card for local song generation, voices, editing, subtitles, course preparation and filing. Start only the task Nir names. No render was started as part of writing this guide.
+
 Bedtime checkpoint, 16 December 2026: start with ART-TOMORROW.md. Nir wants low-cost guidance through the existing Sunburst prompts. First task: The Power of Love with DeepSeek Flash. Nir confirmed he loves the title and the spoken exchange in “As Long as She Likes”: the gift of enough time for her to forget the clock. Keep those lines spoken. The one-time Moodle transition after the new picture is a separate integration task.
 
 Nir approved the revised song “As Long as She Likes” at 940a9dd. Preserve it. Apply the Bible's whole-project craft standard everywhere, including art direction, writing, teaching, music and product design. Before writing songs read new_testament/03-sound.md. Adjacent rhymes must sound good, mean something and stay true to the person. Nir faces danger and works on the solution.
