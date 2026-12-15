@@ -32,12 +32,12 @@ Nir's wager: how you treat somebody you could afford to hurt tells a potential a
 Three names interrupt the race between Washington and Beijing: Vasily Arkhipov, Stanislav Petrov, Boris Yeltsin. Then a little booklet on the pavement outside the American embassy in Tel Aviv.<br>
 Nir's answer: an uncontrolled AI can kill the winner as easily as the loser. He went to the Americans first. After the beating and arrest he describes, he sent the Hive to Chinese embassies. How do you reach people if governments won't act?
 
-## 7. Ghost: What If Your Christmas Photo Were Two Metres Deep?
+## 7. Ghost: Games Become Holograms. Grandma Too.
 
-A family photograph opens sideways. The candles stand in front of Grandma, the Christmas tree several layers behind her. Seen from the side, the picture occupies six different places in the room.<br>
+A dragon flies out over a gamer's table. Same table, same six reflections, one Christmas photo later: Grandma is sitting between the candles and the tree. The gamer leans sideways to see how far back the tree goes.<br>
 Ghost was meant to show young people the Hive at work. Nir got a new way to display pictures out of making the commercial. People who saw it loved it. What could he give someone who would never come to see the apparatus?
 
-## 8. Second Opinion: The Question That Could Save Your Life
+## 8. Second Opinion: Expose Big Pharma Lies and Save Lives
 
 Two medicine boxes beside a bed. “What if the second drug is treating a side effect of the first?” A finger follows the symptom backwards through Second Opinion to a research paper the patient had never been shown.<br>
 Nir takes one idea from the Hive book and builds it for one home PC. He wants it to save lives. That night he's staring at the ceiling again: if even that doesn't bring people running, what have they wanted for five thousand years?
@@ -52,10 +52,10 @@ Nir can sit at home and forecast the news in 32 countries. It takes him an hour 
 This time the back of the monitor faces us. Nir shuts up and listens. In the glass: a table of friends laughing, a boss considering a promotion, somebody on a first date hoping there'll be a second.<br>
 His father's answer: people want to impress the people around them. Get the job. Get the raise. Get the girl. And in every one of those rooms, the future depends on what somebody says next.
 
-## 11. Cyrano in Your Pocket: What If You Could Rehearse Tomorrow's Date Tonight?
+## 11. James Bond Has an Earpiece. You Have Silver Tongue.
 
-Under the balcony, Q4 has brought a whole rehearsal company. We see the same date three times. In one version the man trying to impress her finally stops talking. For the first time, she gets to finish her story.<br>
-Crystal Balls asked what the world might do next. Silver Tongue asks what the person opposite you might say if you changed one sentence. You can try it tonight, before tomorrow counts.
+An agent in a tuxedo listens to his earpiece. Pull back: it's an ordinary young man imagining himself on a mission. His date has just asked, “So why did you swipe right?” Under the table, Q4 is running mission control from a laptop bag.<br>
+Crystal Balls asked what the world might do next. Silver Tongue lets you rehearse three ways tomorrow's date might go. Then, when the question comes, four lines on your phone and the choice is yours.
 
 ## 12. I Built an App to Help You Ask for What You Want. Now It's My Turn.
 
@@ -94,6 +94,6 @@ For Second Opinion, let readers trace two possible paths to the same symptom. Bl
 
 **9–10.** [Crystal Balls](https://strulovitz.org/crystal-balls.html): compare two successive weeks for motion, then compare the earlier forecast with what actually happened to estimate the wind. Timestamp the next forecast before the news arrives. Show a real dated example with its score, denominator and comparison before claiming a measured advantage. Thirty-two countries describes scope, not accuracy. The real father spent an hour challenging the analogies, then liked the forecast. Do not invent his exact words or merge the two remembered conversations into a dated transcript. The son's frustration is a better question than a polite survey. It is Dad, not Q4, who supplies the insight that finally changes the design.
 
-**11–12.** The balcony is a new comic staging of the old Cyrano device, no film or TV recreation. Silver Tongue's extra trick is the rehearsal BEFORE the whisper. A simulation plays several sides; a coach compares paths. The planned phone display offers four lines. The human chooses, including silence. Use a date, a raise and the peer group; do not promise a romantic outcome. First show how a person could benefit, then return to the fight against concentrated power. Keep fighting fire with fire, the atheist on a mission from God, and the silver bullet and vampire in Nir's voice. The real tests that evening were components, not a finished live demonstration. Google consumed the morning, verification was pending, and the new request arrived December 15. Preserve GitHub/APK first and zero of twelve at the December 14 checkpoint.
+**11–12.** The date is an imagined use case. The reader should recognise the spy fantasy before the reveal. Silver Tongue's extra trick is the rehearsal BEFORE the whisper. A simulation plays several sides; a coach compares paths. The planned phone display offers four lines. The human chooses, including silence. Use a date, a raise and the peer group; do not promise a romantic outcome. First show how a person could benefit, then return to the fight against concentrated power. Keep fighting fire with fire, the atheist on a mission from God, and the silver bullet and vampire in Nir's voice. The real tests that evening were components, not a finished live demonstration. Google consumed the morning, verification was pending, and the new request arrived December 15. Preserve GitHub/APK first and zero of twelve at the December 14 checkpoint.
 
 What the old title was trying to say: the computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. Say it in the story. The actual ending is the audience's decision. As in the part of 14 Peaks that moved Nir, viewers can affect an unfinished undertaking. The phone goes face down. He cannot make the reader say yes.
