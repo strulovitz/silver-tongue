@@ -1,6 +1,6 @@
 # Silver Tongue — resume here after the December 15 reading session
 
-December 14 interview complete. Read the human-story amendment in bible/AMENDMENTS.md and story/log/2026-12-14.md. Nir rejected Two Sentences. Do not script it. The approved domino ending stands. Replacement brief: story/episodes/002/creative-brief-02.md (Take One). Await Nir's direction before scripting. Keep his unsoftened opinions in his voice. No repeat interview.
+December 14 interview complete. Read the human-story amendment in bible/AMENDMENTS.md and story/log/2026-12-14.md. Nir rejected Two Sentences and asked for Fable's overview format instead of the six-panel brief. Current draft: story/episodes/002/take-one-album-01.md, separate cover and 12 landscape pictures with prose underneath. First prompt: panel-01-prompt-01.txt. Present one picture's text at a time for review. The proposed first-person narration needs Nir's review; keep the approved domino ending verbatim. No repeat interview. No images generated or publication authorized.
 
 ## Working agreement
 
