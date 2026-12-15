@@ -18,71 +18,71 @@ Lyrics:
 
 ```text
 [Verse 1]
-I've seen the room in photographs,
-The bench, the curve of blue.
-I've worked out where we'll leave our coats
-And what the train will cost for two.
-There's one expense I can't compute,
-One thing I cannot buy:
-How long a woman needs to watch
-A cloud go floating by.
+I know the fare. I know the train.
+I know the shortcut if there's rain.
+I've walked from our hotel to there
+A hundred times from this old chair.
+And every night at half past three,
+When sleep has had enough of me,
+I take the flight I can afford.
+I close my eyes. We climb aboard.
 
 [Chorus]
-As long as she likes,
-As long as she likes,
-Let the last bus leave without us.
-We can walk tonight.
-Give me a minute in that room,
-Just a minute of my life.
-I'll watch her watch the lilies
-For as long as she likes.
+She finds a lily, palest pink,
+And leans so close I almost think
+That if she leaned an inch or two,
+She'd leave a ripple in the blue.
+A thousand miles to see Monet,
+And I'm the one who looks away.
+
+[Spoken, a childlike question, then his answer]
+How long can she stay?
+As long as she likes.
 
 [Verse 2]
-I gave the girl a world to fly,
-She took it for a spin.
-I built a mountain out of sums
-And couldn't get the tourists in.
-I put a game inside the door,
-I hid the sums beneath.
-The little fellow on my desk
-Is sleeping on my sleeve.
+Some men send roses. I built a sky
+And gave her wings to let her fly.
+She flew beyond the world I'd drawn.
+I built the rest of it till dawn.
+I bought a brain that wasn't cheap
+To earn our fare while I'm asleep.
+At three I lie awake instead.
+Guess who's tucked up snug in bed?
 
 [Chorus]
-As long as she likes,
-As long as she likes,
-Let the last bus leave without us.
-We can walk tonight.
-Give me a minute in that room,
-Just a minute of my life.
-I'll watch her watch the lilies
-For as long as she likes.
+She finds a lily, palest pink,
+And leans so close I almost think
+That if she leaned an inch or two,
+She'd leave a ripple in the blue.
+A thousand miles to see Monet,
+And I'm the one who looks away.
+
+[Spoken]
+How long can she stay?
+As long as she likes.
 
 [Bridge]
-I put the whole world in a ball,
-I turned it in my hand.
-My father turned the screen away
-And made me understand.
-Somewhere a man is wide awake,
-Rehearsing every word,
-Hoping when he gets the chance
-He'll find the nerve.
+I know the price of every seat
+In every café on that street.
+But tell me, what's a minute worth
+If it's the last one left on Earth?
+And if that minute fell to you,
+Whose face would you be turning to?
 
 [Final chorus]
-As long as you like,
-As long as you like,
-Who's the one you'd sit beside
-If all you had was tonight?
-I've told you where I'd spend my minute.
-You know where you'd spend yours.
-The water's full of lilies.
-They're opening the doors.
+She finds a lily, palest pink,
+And leans so close I almost think
+That if she leaned an inch or two,
+She'd leave a ripple in the blue.
+A thousand miles to see Monet,
+And I'm the one who looks away.
 
-[Outro]
-She'll be looking at the lilies.
-I'll be looking at her.
+[Outro, spoken after the last chord]
+How long can she stay?
+As long as she likes.
 ```
 
-Three takes for Nir: A as written, B voice and guitar only, C acoustic trio with accordion answering each verse instead of the piano. The coats, bus and room are imagined. Choose the take in which the singer most naturally makes the shift from “she” to “you”. Save the three performances separately. Keep the end of the film spoken, no lyric competing with it.
+Let the sung couplets land in pairs. Pronounce Monet “mo-NAY” against “away”. The title is a spoken exchange between Q4 and Nir, outside the metre. Leave a beat after “drawn” before the answer “dawn”. The flight, gallery and street are imagined. Three takes for Nir: A as written, B voice and guitar only, C acoustic trio with accordion answering each verse instead of the piano. Save the three performances separately. Keep the end of the film spoken, no lyric competing with it.
 
 ## Voice direction
 
