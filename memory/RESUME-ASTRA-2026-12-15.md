@@ -1,5 +1,7 @@
 # Silver Tongue — resume here after the December 15 reading session
 
+Latest: Sunburst panel 1 moved out of Pictures to story/episodes/002/panel-01.png. The hidden Moodle draft is module 62 on deb-server (overview 61). See moodle.html and moodle-draft.php beside the panel. Verify with PHP CLI; --create only for a missing draft on another host. The overview uses a separate website builder. Ask Nir “Publish?” before opening the episode to guests or linking it from the overview. Older generation status below is superseded.
+
 Nir returned from Windows. Pulled 70e1c86 and verified all six 1536x1024 PNGs open under story/episodes/002/comparison/ (Standard and High for each model). See desktop-results.md there and story/broadcasts.md for the English YouTube titles and playlist. Next with Nir: same first prompt for Sunburst. Phone is the live camera. Nir asked about humor: recheck Bible 8.1–8.2 before album review. Give Nir his comebacks; let the jokes return after the serious turn.
 
 December 14 interview complete. Read the human-story amendment in bible/AMENDMENTS.md and story/log/2026-12-14.md. Nir rejected Two Sentences and asked for Fable's overview format instead of the six-panel brief. Current draft: story/episodes/002/take-one-album-01.md, separate cover and 12 landscape pictures with prose underneath. First prompt: panel-01-prompt-01.txt. Present one picture's text at a time for review. The proposed first-person narration needs Nir's review; keep the approved domino ending verbatim. No repeat interview. No images generated or publication authorized.
