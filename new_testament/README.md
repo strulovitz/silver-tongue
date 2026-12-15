@@ -1,6 +1,8 @@
 # SILVER TONGUE — THE NEW TESTAMENT
 
-Construction edition 2, 15 December 2026. Written for Nir Strulovitz by GPT-6.3 Astra in OpenCode. Companion to Claude Fable's original Bible and its amendments. This is a workshop: a manuscript, executable examples, a classroom and a rehearsal deck. The original requirements remain in `bible/`. Proposed implementation decisions here are not retroactive amendments. The code in this folder runs separately from the product.
+Construction edition 3, 16 December 2026. Written for Nir Strulovitz by GPT-6.3 Astra in OpenCode. Companion to Claude Fable's original Bible and its amendments. This is a workshop: a manuscript, executable examples, a classroom and a rehearsal deck. The original requirements remain in `bible/`. Proposed implementation decisions here are not retroactive amendments. The code in this folder runs separately from the product.
+
+Nir's standard for the whole project: bring the same invention and care to every medium as to the code. Chapter 03 shows how an approved lyric earns its rhymes and anticipates the final picture. Chapter 16 carries that standard into every handoff.
 
 ## First five minutes
 
@@ -42,7 +44,7 @@ Human story first. Read the 15 December human-story amendment in `bible/AMENDMEN
 
 ## Reading copy and offline checks
 
-The GitHub backup includes [the complete reading copy](editions/edition-02/book.html) and [all 51 exercises](editions/edition-02/cases.json). Download the HTML and open it in a browser. To archive a later edition use `python3 -B -m new_testament.workbook edition-03 --archive` with a new label.
+The GitHub backup includes [the complete reading copy](editions/edition-03/book.html) and [all 51 exercises](editions/edition-03/cases.json). Download the HTML and open it in a browser. To archive a later edition use `python3 -B -m new_testament.workbook edition-04 --archive` with a new label.
 
 From `/home/nir/silver-tongue` with Python 3 and Pillow available:
 

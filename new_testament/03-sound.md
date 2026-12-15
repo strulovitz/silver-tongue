@@ -1,29 +1,64 @@
 # 03. A sound the reader can recognize with the screen off
 
+## The standard Nir approved: a rhyme that changes the story
+
+Every song starts with a real question. Here it is: how long would he let her stand in front of her favourite painting? The title answers it: “As Long as She Likes.” The whole difficulty is whether they have that much time.
+
+From the approved lyric in `story/episodes/002/rehearse/production.md`:
+
+    She finds a lily, palest pink,
+    And leans so close I almost think
+    That if she leaned an inch or two,
+    She'd leave a ripple in the blue.
+
+Sing the ends in pairs: pink/think, two/blue. Now cover the last line. What impossible thing is about to happen? Her nearness to the painting could disturb its surface. The listener gets to see it before the singer explains anything. Keep the breath moving through “think”; the thought is unfinished even though the rhyme has arrived.
+
+    She sees the lilies of Monet.
+    I see our children here one day.
+    Some close their eyes and call it fate.
+    I face it now. I will not wait.
+
+Monet/day and fate/wait are two pairs joined by the long vowel. On the same two beats, “She sees” becomes “I see”. She sees a painting; he sees a family they hope to have. The rejected rhyme with “looks away” sounded plausible and reversed his character. He faces a danger and goes to work. If a lyric fails that test, start the pair again.
+
+On the final return, keep the first two lines. Replace the last two:
+
+    And that's what keeps me wide awake:
+    There's no fate but the one we make.
+
+The sleepless inventor returns. “I” becomes “we”. The last picture on the motorcycle now has a line the listener has already learned to sing. Keep the surprise of that return. Another song should find its own device.
+
+### Before delivering a lyric
+
+1. Write the literal meaning in one sentence. Whose voice is this? What would that person never say?
+2. Speak the lines in pairs. Tap the pulse and mark the stressed syllables. Can the singer use ordinary pronunciation and breathe where the thought allows? Cut filler before asking a singer to rush.
+3. Read just the line endings aloud. Check the rhyme by ear, not spelling. Then read the couplet as prose. If the second line only repeats the first, give it a job. If the rhyme forced a false idea, change both endings.
+4. Compare first chorus and last. Identify the exact word, image or change of speaker that the intervening story has earned. A repeated hook can stay; the listener should hear it differently.
+5. Check the lyric against the artwork, the ending and Nir's corrections. Do this before offering it or spending money on a performance. After a take exists, listen for lost words and misplaced stresses. Text review alone cannot verify a performance.
+
 ## Composer's bench
 
 Design study, not an episode deliverable. The anthem needs a fragment a listener can remember when it returns without words under a scene. Give it one physical origin: the interval between two taps on a dark window. Start with a single source on one side of the room. A second source answers from farther away, a little late. By the refrain, the listener should recognize the two taps as the beginning of a tune. The increase in scale is in the number of distinct sources, not just a louder master.
 
 Working melodic exercise: 4/4, 96 beats per minute. Eight bars occupy twenty seconds. In D minor play D4 for one beat, leave one empty, F4 for one, A4 for one. Next bar hold G4 two beats, F4 one, E4 one. On the repeat let a distant voice answer D4 where the rest used to be. Leave the first resolution unfinished; give the answering instrument the low D. Transpose to the chosen voice. The shape and rest matter more than the key. A text music tool may not reproduce notes. When a take has the right human quality but misses the motif, record the motif as a separate original instrumental stem rather than claiming seed control. Label the actual keeper, including the tool and take. Use the selected recording, not a new generation, to cut the recurring ident.
 
-### Lyric development exercise
+### Lyric development exercise — paired rhymes
 
     [verse]
-    The last bus folded up its doors.
-    The harbor put its cranes to bed.
-    I tapped a nail against the glass
-    to hear a voice outside my head.
+    The harbour put its cranes to bed.
+    One kitchen window still burned red.
+    I tapped the glass to mark the beat.
+    A spoon replied across the street.
 
     [answer]
     Two taps back.
 
     [refrain]
-    Leave one light on across the water.
-    I'll know which window's yours.
-    A little square of kitchen gold,
-    then two, then whole floors.
+    Leave one light on. I'll know it's you.
+    I lift my spoon. Now there are two.
+    By dawn the baker knows the tune.
+    He plays it on a wooden spoon.
 
-This is an original meter test, not the official song, a claim about Nir's evening or an approved side-dish answer. Stress TAP, GLASS, BACK. Try singing “then two” into a full bar of space. If the singer rushes, remove syllables before slowing the entire track. The lyric should work without the words cloud, future, destiny or revolution. A kitchen light can carry more meaning than all four.
+This is a meter exercise, not the official song or an account of Nir's evening. Stress TAPPED, GLASS, BEAT. Try leaving a bar of space for the answering spoon. Let the listener hear cooperation before anyone names it.
 
 ### Three takes with a real question each
 

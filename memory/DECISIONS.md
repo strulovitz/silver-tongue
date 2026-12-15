@@ -1,5 +1,7 @@
 # DECISIONS
 
+16 December 2026 — Permanent: Nir expects creative invention and careful revision throughout Silver Tongue, equal to engineering. Songs need audible neighbouring rhymes, singable rhythm, character truth and meaningful development across refrains. Approved example: “As Long as She Likes”, 940a9dd. See the whole-project craft amendment and new_testament/03-sound.md. The rhyme must serve the person, never reverse who he is.
+
 15 December 2026 — Nir: the human story leads every artistic medium. The Last Alaskans, Alone and 14 Peaks are the references. Public support could change the outcome. Moodle shows how the work is made, like How Do They Do It? See the binding human-story amendment. Two Sentences rejected; retain the approved domino words.
 
 Deviations from the Bible approved by Nir, with the reason.

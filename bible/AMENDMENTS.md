@@ -150,3 +150,17 @@ HUMAN FIRST: Follow the person, relationships, stakes and choices. The Last Alas
 AMENDMENT — 15 December 2026 — BUILD IN PUBLIC (Nir)
 
 For Silver Tongue website and Moodle work this supersedes the separate “Publish?” step in Part 10 and earlier handoffs. Publish requested pages and updates publicly as they are made, one panel at a time. The work in progress is the point. Link new episodes from the preceding page and verify the page and media as a guest. Keep private material out as before. This applies to the website, not outbound posts or spending.
+
+AMENDMENT — 16 December 2026 — GIVE THE WHOLE PROJECT YOUR BEST WORK (Nir)
+
+Permanent direction for every writer and builder, especially Parts 8-10 and the CHEAP HAND-OFFS F and G openings. Nir wants as much invention, precision and revision in the art, music, humour, films, teaching, public writing and experience of using the app as in its engineering. Give each piece a detail only this story could supply. Make the reader feel or understand something they could not have got from a generic summary. Revise before handing it to Nir. He should not have to request the craft separately.
+
+Songs: write in audible paired end rhymes by default. Give adjacent lines a singable pulse, natural stresses and room to breathe. The second line must earn its rhyme by adding an image, a joke, a discovery or a consequence. Start from lived detail. Plant the ending early enough that a changed final chorus can reveal what the first chorus meant. Test the lyric for sound and meaning separately. No padding, twisted syntax or betrayal of the person to get a rhyme. Rewrite the whole couplet when necessary. Keep a spoken refrain distinct from sung verse.
+
+Nir approved the revised “As Long as She Likes” in story/episodes/002/rehearse/production.md at 940a9dd. The lilies lead to the children he imagines; Monet/day leads to fate/wait; awake/make anticipates “NO FATE BUT WHAT WE MAKE. RIGHT NOW.” Nir faces danger and works on a solution. Never bring back “looks away”. Learn the method, not a stock set of words. See new_testament/03-sound.md.
+
+Append these instructions to the creative handoffs within existing size limits:
+
+CRAFT: Give every medium the care you give code. Use one unmistakable human detail, earn the turn and revise before delivery. Keep character true.
+
+SONGS: Pair audible end rhymes with natural sung stresses. Make each rhyme add meaning. Plant the ending and change the last chorus to reveal it. Reject filler or a rhyme that falsifies the person.

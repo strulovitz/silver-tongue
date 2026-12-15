@@ -13,6 +13,14 @@ HUMAN = (
     "14 Peaks: people watching may change what happens. If tomorrow's AI fixes the bug, why would "
     "a stranger still care? Put how it works in Moodle (How Do They Do It?)."
 )
+CRAFT = (
+    "CRAFT: Give every medium the care you give code. Use one unmistakable human detail, "
+    "earn the turn and revise before delivery. Keep character true."
+)
+SONGS = (
+    "SONGS: Pair audible end rhymes with natural sung stresses. Make each rhyme add meaning. "
+    "Plant the ending and change the last chorus to reveal it. Reject filler or a rhyme that falsifies the person."
+)
 TONE = (
     "TONE: the cast teases Nir without mercy and he gives it back. Two things are never a joke: "
     "the extinction of mankind and the Hive. Big AI is named Satan in Nir's voice. Nir is never "
@@ -102,7 +110,7 @@ def build_comic(pages=1, episode=2, station=2, log_path=None):
     )
     count = read("story/apostles/count.txt")
     parts = [
-        read("story/book/brief.md"), TONE + " " + HUMAN, read("story/book/style.md"), cards, WORLD,
+        read("story/book/brief.md"), " ".join((TONE, HUMAN, CRAFT)), read("story/book/style.md"), cards, WORLD,
         f"Station: {station}. Episode: {episode}. Apostles: {count} of 12.",
         "THE STORY SO FAR\n" + read("story/so-far.md"),
         "THE SCRIPT OF THE LAST EPISODE\n" + last_script(),
@@ -115,7 +123,7 @@ def build_comic(pages=1, episode=2, station=2, log_path=None):
 
 def build_sidedish(requested="DEVLOG", notes="No earlier episode in this station"):
     text = (
-        f"FOLLOW-UP, SIDE DISH. Build on the episode you just wrote. {HUMAN} Notes from earlier episodes of this "
+        f"FOLLOW-UP, SIDE DISH. Build on the episode you just wrote. {HUMAN} {CRAFT} {SONGS} Notes from earlier episodes of this "
         f"station: {notes}. Write only these sections: {requested}. The tools and the input each one expects: "
         "No external tool is needed for the requested Devlog. Sections available: === SONG === (title, style "
         "line, lyrics with [verse] [chorus] [bridge]) ; === FILM === (numbered shots: source panel or full "
