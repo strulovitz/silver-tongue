@@ -2,9 +2,9 @@
 
 Revised arc for Nir's decision. Each heading is for the reader. Each picture gets two lines: what you see and what makes the next invention necessary. The longer notes underneath are for the writer, not more lettering on the pictures.
 
-## 1. Two Tickets
+## 1. The Power of Love
 
-On the gallery bench, Nir is looking at her. She's looking at Monet's Water Lilies. In the pond's reflection we glimpse a temple in Japan, a Formula One bend and, beside two adult pairs of shoes, a tiny third pair.<br>
+His girlfriend takes the joystick. The anniversary present Nir made for her unfolds into a world she can fly through. Beyond the cockpit, a dream: the two of them on a gallery bench. She's looking at Monet's Water Lilies. He's looking at her.<br>
 He wants to marry her, earn a living wherever they open their laptops and raise a little family on the road. He wants enough time for her to stand in front of that painting as long as she likes.
 
 ## 2. Some People Live a Lifetime in a Minute
@@ -50,25 +50,33 @@ Nir can sit at home and forecast the news in 32 countries. It takes him an hour 
 ## 10. What Do People Really Want?
 
 This time the back of the monitor faces us. Nir shuts up and listens. In the glass: a table of friends laughing, a boss considering a promotion, somebody on a first date hoping there'll be a second.<br>
-His father's answer: people want to impress the people around them. Get the job. Get the raise. Get the girl. And in every one of those rooms, the future depends on what somebody says next.
+His father explains what the audience wants: to impress the people around them. Get the job. Get the raise. Get the girl. Nir has spent years asking people to think about the future of humanity. Dad shows him which five minutes of their own future they would give anything to rehearse.
 
 ## 11. James Bond Has an Earpiece. You Have Silver Tongue.
 
 An agent in a tuxedo listens to his earpiece. Pull back: it's an ordinary young man imagining himself on a mission. His date has just asked, “So why did you swipe right?” Under the table, Q4 is running mission control from a laptop bag.<br>
 Crystal Balls asked what the world might do next. Silver Tongue lets you rehearse three ways tomorrow's date might go. Then, when the question comes, four lines on your phone and the choice is yours.
 
-## 12. I Built an App to Help You Ask for What You Want. Now It's My Turn.
+## 12. Come With Me If You Want to Live
 
-December 14. Four possible replies on a phone, twelve unoccupied chairs. Nir turns the phone face down and looks at the reader. In the silver surface of the first domino we see the two people on the gallery bench again.<br>
-He needs twelve strangers to help test Silver Tongue. He wants a life with the woman he loves. Dad has just described his son. A machine can rehearse the question all night. Only the person reading this can answer it.
+Last train out of Haifa. From the platform we see Nir and the woman he loves through a carriage window, on the very same bench as picture 1. One door is still open. In its glass the reader sees their own reflection. The departure board reads NOW.<br>
+The reader knows what Nir wants time to live for. What do they want time for? Silver Tongue offers them a say in tomorrow's conversation. The Hive is his bid to make sure they have a tomorrow. The last door is closing.
 
-## The appeal comes before the last two lines
+## The offer, in Nir's voice, before the dominoes
 
-Suggested address to the reader: **Will you be one of my twelve?**
+> If you want this app on Google Play, testing it is a favour you do yourself. You're the one going into that interview. You're the one going on that date. And when you go home, I want the machine that did the thinking to go home with you.
+>
+> I showed you what I want to live for. You know what yours is. Get on.
+
+At the door, the phone catches the light and becomes the first silver domino. The reader's hand is already reaching for it. Keep the original closing narration:
 
 > I don't have to be strong enough to knock down the last domino. I only have to be strong enough to tip the first one.
 
 ## Writing record — keep the argument, not just the headlines
+
+**The Power of Love.** [Nir's Peak Together account](https://peaktogether.me/about/) supplies the chain: conversations about Ramanujan and David Bohm suggested a romantic activity for couples. She loved flying through the anniversary demo. He reused its controls for the harmonic series. Looking for a way to play with the Basel problem led to Descent QED. When she couldn't tell who the mountain-themed site was for or what to do there, he put the games first. Her curiosity, pleasure and candour changed the design. Later his father will change the design of another invention by pointing out what people enjoy. Let us notice the family resemblance between those moments ourselves.
+
+Suggested opening exchange: **Q4: “HAVE YOU EVER CONSIDERED FLOWERS?” / NIR: “SHE LIKES WATER LILIES.”** Now reveal the entire gallery. Under the picture: “Some people give the woman they love flowers. I give her inventions. Without her, none of these inventions would exist. And if I ever get her in front of those paintings, I know exactly which way I'll be looking.” In the pond's reflection keep the eaves of a Japanese temple, the curve of a Formula One circuit, the rings and the little pair of shoes beside two adult pairs.
 
 **1–3.** Picture 1 is the life he imagines, not a claim the trip happened. Nir now explicitly allows his girlfriend to be drawn. Both have green eyes; she has long wavy brunette hair. Keep her an individual looking at the painting she loves. No invented speech or private call. Nir's green eyes are a continuity addition to his existing card. Keep the rings, digital nomad work, Japan, F1 and family. The trip isn't a prize for saving the world. It precedes the inventions. The minute from Scent of a Woman gives the chapter its title; the picture is the strawberry parable, not a film still. Let us see how sweet it is. The date is December 14, not the end of 2026.
 
@@ -96,4 +104,6 @@ For Second Opinion, let readers trace two possible paths to the same symptom. Bl
 
 **11–12.** The date is an imagined use case. The reader should recognise the spy fantasy before the reveal. Silver Tongue's extra trick is the rehearsal BEFORE the whisper. A simulation plays several sides; a coach compares paths. The planned phone display offers four lines. The human chooses, including silence. Use a date, a raise and the peer group; do not promise a romantic outcome. First show how a person could benefit, then return to the fight against concentrated power. Keep fighting fire with fire, the atheist on a mission from God, and the silver bullet and vampire in Nir's voice. The real tests that evening were components, not a finished live demonstration. Google consumed the morning, verification was pending, and the new request arrived December 15. Preserve GitHub/APK first and zero of twelve at the December 14 checkpoint.
 
-What the old title was trying to say: the computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. Say it in the story. The actual ending is the audience's decision. As in the part of 14 Peaks that moved Nir, viewers can affect an unfinished undertaking. The phone goes face down. He cannot make the reader say yes.
+The computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. Testing helps make the app available on the market its users want. A machine working for the user can also become a worker in a voluntary Hive. Show the five steps in the glass: phone, home AI, one Hive, cooperating Hives, concentrated power falling. Nir regards this as the greatest favour he can offer the reader. He does not need their approval. He is going ahead either way.
+
+The title of picture 12 is also the title Nir gave his earlier Greya the Grey album, a deliberate echo of the Terminator line. A small album sleeve with a blonde wig on the luggage rack can carry the reference without interrupting the ending. The train is the reader's own life, not a ride to a product launch. It is already leaving. The last open door is the opportunity to act, not a plea for volunteers. Keep the audience's ability to shape events as in 14 Peaks. Give the final word to Nir's domino lines.
