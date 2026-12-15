@@ -34,7 +34,7 @@ Let the last bus leave without us.
 We can walk tonight.
 Give me a minute in that room,
 Just a minute of my life.
-I'll watch her watch the water
+I'll watch her watch the lilies
 For as long as she likes.
 
 [Verse 2]
@@ -54,7 +54,7 @@ Let the last bus leave without us.
 We can walk tonight.
 Give me a minute in that room,
 Just a minute of my life.
-I'll watch her watch the water
+I'll watch her watch the lilies
 For as long as she likes.
 
 [Bridge]
@@ -78,7 +78,7 @@ The water's full of lilies.
 They're opening the doors.
 
 [Outro]
-She'll be looking at the water.
+She'll be looking at the lilies.
 I'll be looking at her.
 ```
 
