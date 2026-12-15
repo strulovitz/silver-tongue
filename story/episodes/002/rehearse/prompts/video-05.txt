@@ -1,0 +1,7 @@
+Create one six-second 16:9 comic shot at 24 fps. A single continuous view. Use the following art direction for the setting, then animate ONLY the detail specified in MOTION. No lettering except visible shirt print, no dialogue, borders, balloons, cuts or face changes.
+
+Full-colour Franco-Belgian adventure album, fine clean black outlines of even weight, flat bright colours on the characters, expressive faces, natural adult proportions. Detailed painted anime environments, layered depth, cinematic light. No caricature or oversized heads. Follow the scene’s actual location. Keep any supplied character references consistent, but never copy an earlier layout.
+
+Three clearly distinct moments. In the first, an elephant and calf cross a protected stretch of land. In the second, two ordinary adult men holding hands walk into a polling place with their neighbours. In the largest, a human hand slips a dry piece of paper under a fly stranded in a sink. Beyond the sink, two different luminous machine intelligences are looking at one another. The smallest creature occupies the brightest spot. Quiet, dignified, no visual joke or animal-human morphing.
+
+MOTION: Animate only the hand, the wet sink and the fly. Paper slips underneath the insect and lifts. Pause. The fly leaves the frame. No other action.

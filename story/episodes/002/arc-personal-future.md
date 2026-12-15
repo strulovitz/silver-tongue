@@ -1,6 +1,6 @@
 # Silver Tongue 002 | What If You Could Rehearse Tomorrow?
 
-Revised arc for Nir's decision. Each heading is for the reader. Each picture gets two lines: what you see and what makes the next invention necessary. The longer notes underneath are for the writer, not more lettering on the pictures.
+Arc accepted by Nir. [Current illustrated script and production prompts](rehearse/README.md). Each picture gets two lines: what you see and what makes the next invention necessary. The longer notes underneath are for the writer, not more lettering on the pictures.
 
 ## 1. The Power of Love
 
