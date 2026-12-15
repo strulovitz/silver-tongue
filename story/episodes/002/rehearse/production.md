@@ -24,16 +24,18 @@ I've walked from our hotel to there
 A hundred times from this old chair.
 And every night at half past three,
 When sleep has had enough of me,
-I take the flight I can afford.
-I close my eyes. We climb aboard.
+I book the cheapest flight of all:
+We fly straight through the bedroom wall.
 
 [Chorus]
 She finds a lily, palest pink,
 And leans so close I almost think
 That if she leaned an inch or two,
 She'd leave a ripple in the blue.
-A thousand miles to see Monet,
-And I'm the one who looks away.
+She sees the lilies of Monet.
+I see our children here one day.
+Some close their eyes and call it fate.
+I face it now. I will not wait.
 
 [Spoken, a childlike question, then his answer]
 How long can she stay?
@@ -54,8 +56,10 @@ She finds a lily, palest pink,
 And leans so close I almost think
 That if she leaned an inch or two,
 She'd leave a ripple in the blue.
-A thousand miles to see Monet,
-And I'm the one who looks away.
+She sees the lilies of Monet.
+I see our children here one day.
+Some close their eyes and call it fate.
+I face it now. I will not wait.
 
 [Spoken]
 How long can she stay?
@@ -74,15 +78,17 @@ She finds a lily, palest pink,
 And leans so close I almost think
 That if she leaned an inch or two,
 She'd leave a ripple in the blue.
-A thousand miles to see Monet,
-And I'm the one who looks away.
+She sees the lilies of Monet.
+I see our children here one day.
+And that's what keeps me wide awake:
+There's no fate but the one we make.
 
 [Outro, spoken after the last chord]
 How long can she stay?
 As long as she likes.
 ```
 
-Let the sung couplets land in pairs. Pronounce Monet “mo-NAY” against “away”. The title is a spoken exchange between Q4 and Nir, outside the metre. Leave a beat after “drawn” before the answer “dawn”. The flight, gallery and street are imagined. Three takes for Nir: A as written, B voice and guitar only, C acoustic trio with accordion answering each verse instead of the piano. Save the three performances separately. Keep the end of the film spoken, no lyric competing with it.
+Let the sung couplets land in pairs. Carry the same long vowel through Monet, day, fate and wait. In the final chorus, hold the beat after “awake” and bring in a second voice on “we”. The title is a spoken exchange between Q4 and Nir, outside the metre. Leave a beat after “drawn” before the answer “dawn”. The flight, gallery, children and street are imagined. Three takes for Nir: A as written, B voice and guitar only, C acoustic trio with accordion answering each verse instead of the piano. Save the three performances separately. Keep the end of the film spoken, no lyric competing with it.
 
 ## Voice direction
 
