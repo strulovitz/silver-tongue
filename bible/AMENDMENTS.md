@@ -146,3 +146,7 @@ Moodle's two courses have a different pleasure: How Do They Do It? Take the view
 CHEAP HAND-OFFS F and G: append the following exact direction to TONE and to the side-dish opening. F item 9 may use a dated public Captain's Log cut preserving the human account and chronology, with zero to ten relevant builder lines. Never silently truncate the interview. Keep existing size limits.
 
 HUMAN FIRST: Follow the person, relationships, stakes and choices. The Last Alaskans, Alone, 14 Peaks: people watching may change what happens. If tomorrow's AI fixes the bug, why would a stranger still care? Put how it works in Moodle (How Do They Do It?).
+
+AMENDMENT — 15 December 2026 — BUILD IN PUBLIC (Nir)
+
+For Silver Tongue website and Moodle work this supersedes the separate “Publish?” step in Part 10 and earlier handoffs. Publish requested pages and updates publicly as they are made, one panel at a time. The work in progress is the point. Link new episodes from the preceding page and verify the page and media as a guest. Keep private material out as before. This applies to the website, not outbound posts or spending.
