@@ -268,3 +268,8 @@
 - Added the full creative stopping point to STATE.md: only the origin comic is complete; the Captain's Log interview is unanswered; no new comic or side-dish hand-off, song, film, voices, Devlog, outreach post, course lesson, or tools.md exists. Tomorrow's creative order, if Nir approves, is interview, small comic hand-off to GPT-6.3 Astra, verbatim answer, images, Nir's approval before publishing, then a small same-chat side-dish follow-up.
 - Created memory/RESTART-2026-12-15.md: a self-contained instruction file telling the new architect and builder exactly what to read, the current Engine failure, every unfinished creative task, the Google status, and the first short message to give Nir.
 - Added the exact source material for every creative item to the restart file: Captain's Log and story files for the comic; side-dish sections for songs, voices, films, Devlog, Moodle lessons and outreach; and the real tool survey for tools.md. No creative content is to be invented from thin air.
+
+## 2026-12-15 — Astra reading and restart
+- New Testament sources at d84b933: 16 chapters, 51 paired exercises and 19 passing offline checks. The GitHub reading edition and machine-readable deck are under new_testament/editions/edition-01/.
+- Read the three books, reviewed outreach and Ghost material and preserved the editorial synthesis in memory/ASTRA-READING-2026-12-15.md. Recorded the first three interview answers as excerpts in story/log/2026-12-14.md. Question 4 is next.
+- Nir authorized ongoing GitHub backups of substantive work across computers. Added exclusions for private tester records and phone pairing data. See memory/RESUME-ASTRA-2026-12-15.md for workflow and next action. No new paid simulation, A3 work or episode publication in this checkpoint.

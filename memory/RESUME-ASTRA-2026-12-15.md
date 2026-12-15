@@ -1,0 +1,21 @@
+# Silver Tongue — resume here after the December 15 reading session
+
+First reply: greet Nir briefly and ask only: “Thinking back to December 14, what genuinely made you laugh or struck you as absurd that day?” Wait. This is Captain's Log question 4. Do not restart the interview. The Worker Bee who apologized about Pompeii was an April incident remembered on December 15. Let Nir choose his December 14 moment.
+
+## Working agreement
+
+- Nir cannot scroll in Linux OpenCode. Every chat response fits one screen, with friendly emojis, one question or step at a time. For a longer answer send one numbered part, then wait for “next”. No emojis in files or commits. Provide exact text to paste, not code-editing homework.
+- Keep substantive project work, decisions, drafts, handoffs and reading notes in GitHub at each checkpoint for backup and transfer. Pull first. Review the diff for privacy, announce count and paths, stage only named intended files, commit, push and verify against the remote. Keep credentials, financial and identity information, private correspondence, real conversations and private personal details out. GitHub backup is authorized; website publication requires “Publish?” and a yes. Get direction before new jobs, spending or machine changes.
+- Nir switches models himself. Astra owns architecture, hard engineering, writing and art direction. DeepSeek V4.1 Flash 1017 handles routine implementation, filing and repeated checks. Kimi K3.1 Pro handles bounded integration questions. At a handoff name the expected output, test, spending limit and stop condition. Tell Nir to switch back to Astra when design, creative judgment or an unresolved requirement is needed. See new_testament/16-shift.md. No subagents or automatic model calls.
+- Judge expense by completed work. Respect the CHEAP HAND-OFFS amendment: comic 12,000 characters, side dish 5,000, architect 30,000. No whole Bible or Part in a packet. Don't replay the book readings or this long chat. The morning builder's required reading remains in the Bible. The OpenRouter credit message did not establish its cause; do not tell Nir to pay again on that basis.
+- Finish each hardware task properly. Track the original state; check what stopped and what was restored. Tell Nir explicitly when it is safe to unplug each device and return to normal Wi-Fi. Never assume equipment has already been disconnected.
+
+## What to do after the first reply
+
+Continue questions 5–8 one at a time from story/log/2026-12-14.md, using answers already given. The first three answers are saved as excerpts. Keep the December 15 verification message separate from the December 14 submission. Nir wants no further identity submissions. GitHub/APK first. No change to the twelve testers without him. The existing Google account was paid for already.
+
+Before writing, read memory/ASTRA-READING-2026-12-15.md. Nir approved the secular “mission from God” framing, fighting fire with fire, and “The machines are interchangeable. The mission is not.” He rejected a hero asking permission. Keep his political voice. Use the suitcase alone. True events only; never invent a human quote or a company's motives. The comic can tease Nir, never extinction or the Hive. The completed overview and hero are in story/episodes/001/. The next daily episode is 002. Check the latest amended cards, count and recap before preparing any brief. Use new_testament/01-yesterday.md and 02-comic.md as studies, not history.
+
+Creative and educational work is equal to the app. Finish the missed day first. After interview and authorization: comic brief and script, complete image prompts, art review, both course lessons, and the music/voice/film work. Follow the original side-dish cadence and verify tools before claiming they work. The two classroom drafts and the paper trailer are prototypes, not finished productions. No publication yet for episode 002.
+
+Engineering: A1 and A2 passed; A3 has not started. Four of eight runs missed the cut-rate check; two moment jobs failed. A separate speaker-order issue is reproducible offline. No rerun or production fix authorized by this backup. See memory/STATE.md and new_testament/06-engine.md. The 16-part companion, offline exercises and reading copy are in new_testament/. The original Bible remains authoritative.

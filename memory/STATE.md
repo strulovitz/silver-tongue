@@ -1,10 +1,10 @@
 # STATE
 
-READ memory/RESTART-2026-12-15.md FIRST tomorrow. It is the self-contained instruction file for GPT-6.3 Astra and DeepSeek V4.1 Flash.
+CURRENT: Read memory/RESUME-ASTRA-2026-12-15.md first. Resume the December 14 interview at question 4. This supersedes the earlier morning restart.
 
-2026-12-14 night: STOPPED FOR THE NIGHT. Nothing is running and no paid calls are active. Tomorrow Nir will use GPT-6.3 Astra as architect instead of Claude Fable, and DeepSeek V4.1 Flash as builder instead of Kimi K3.1 Pro. This is recorded in bible/AMENDMENTS.md and memory/DECISIONS.md. The Engine's model allocation does not change.
+2026-12-15: Astra completed the 16-part New Testament companion (d84b933), 19 offline checks, and the book readings. See memory/ASTRA-READING-2026-12-15.md. Nir switches manually: Astra for design and writing, DeepSeek for routine building, Kimi for bounded integration. Back up project work to GitHub at each checkpoint. See DECISIONS.md.
 
-Google Play: the existing personal developer account is active. National-ID verification is still under Google review. Non-trader status and Android-device verification are complete. Contact-phone verification remains blocked until identity approval. Do not create another account or pay again.
+Google Play: account already paid for. Submission under review on December 14; another verification request arrived December 15. Outcome unknown. Nir declines further ID submissions. Proceed via GitHub/APK first.
 
 A1 is complete: battery, lid, Rode microphone, phone-hotspot networking, full JDK, Android command-line tools and authorized Samsung adb detection all passed. The 20-minute bag test averaged about 49 tokens/second on battery versus 85 on mains, used 65 battery percentage points, and reached 55 C maximum.
 
@@ -16,8 +16,8 @@ REMAINING FAILURE: the cut-rate test fails in 4 of 8 runs: r1_v2 Priya 1/2, r1_v
 
 Hand-offs: Fable's CHEAP HAND-OFFS amendment is active. No hand-off may contain the Bible or a whole Part. Size caps are enforced in story/handoff.py. The unwanted large report-back was deleted. A 4,633-character detailed short report is at memory/handoffs/2026-12-14-detailed-short-report.txt, but nothing needs to be sent to an architect tonight.
 
-Story and creative work: the twelve-panel origin comic is complete and live. story/log/2026-12-14.md is only a draft with known facts; Nir has not answered any Captain's Log interview question. No new comic hand-off, comic script, image prompt, generated image, or new episode exists after that origin comic. No side-dish hand-off or creative answer exists: no song, film, character voices, Devlog, outreach post, or course lesson has been made. story/book/tools.md has not been written, so the required tool survey for the side dish is not done.
+Story: the twelve-panel overview is live. Questions 1–3 are recorded in story/log/2026-12-14.md. Question 4 is next. New Testament teaching and media studies are drafts. Episode 002, finished lessons and media, and the tested tool survey are still outstanding.
 
-Creative order tomorrow, only if Nir approves: first finish the Captain's Log interview, one short question at a time. Then build a comic hand-off under 12,000 characters for GPT-6.3 Astra in a new chat. Save Astra's answer verbatim, create the images, ask Nir "Publish?" before anything goes out, and only then publish. On a side-dish day, use one follow-up in that same chat, capped at 5,000 characters, and save the answer verbatim before making art or lessons. Every hand-off stays under Fable's CHEAP HAND-OFFS limits.
+Creative order: follow memory/RESUME-ASTRA-2026-12-15.md. Finish the interview before preparing a comic packet. Keep the website publication gate separate from GitHub backups.
 
 A3 has NOT started. live/ still contains only .gitkeep. The next builder must read the whole Bible, all amendments and the three memory files, then give Nir a short plain status. Do not start A3, a creative hand-off, or another paid run unless Nir explicitly approves.

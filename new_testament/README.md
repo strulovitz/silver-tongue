@@ -40,7 +40,9 @@ For the unfinished day, begin with 01. For the next builder read 16, then the ch
 
 16. Shift. Instructions for DeepSeek, Kimi and Astra, decision checkpoints and exact studio packet commands. Companion: `studio.py`.
 
-## Run locally
+## Reading copy and offline checks
+
+The GitHub backup includes [the complete reading copy](editions/edition-01/book.html) and [all 51 exercises](editions/edition-01/cases.json). Download the HTML and open it in a browser. To archive a later edition use `python3 -B -m new_testament.workbook edition-02 --archive` with a new label.
 
 From `/home/nir/silver-tongue` with Python 3 and Pillow available:
 
@@ -56,4 +58,4 @@ These commands do not need a model, credentials, internet, a microphone or a pho
 
 The manuscript is grounded in the local copy matching GitHub revision `63b59c7`, the original thirteen parts and amendments, the project memory, dated draft, saved tuning report and sheet, the overview hero, all twelve overview images and the website comic text. Numbers from that day describe that day. New dialogue, trial cases, timing examples, paper exercises and musical fragments are labeled studies. A future edition must record the first incompatible fixture rather than silently changing an answer key.
 
-Do not paste the whole construction edition into a paid chat. Send a short authorized task and the path to the smallest useful section. Keep this local reading copy out of website exports and out of a public episode. Publishing the continuation, implementing a production change, running paid simulations and launching creative work are distinct owner decisions.
+Do not paste the whole construction edition into a paid chat. Send a short authorized task and the path to the smallest useful section. GitHub backup, website publication, implementing a production change, running paid simulations and launching creative work are distinct actions.

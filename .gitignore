@@ -1,6 +1,8 @@
 # git-ignore for Silver Tongue. Rule 12: privacy by construction.
 
 config/settings.env
+config/paired.json
+story/apostles/private/
 logs/
 __pycache__/
 *.pyc

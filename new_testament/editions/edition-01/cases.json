@@ -1,0 +1,2790 @@
+[
+  {
+    "id": "m0001",
+    "source": "r2_v1_t1",
+    "original": "Dana, I can live with a contractor, but only if Falcon's overtime goes to zero starting Monday, dollar-for-dollar offset. Alex, that's not negotiable, so tell me now whether you accept the trade or whether you're padding the team.",
+    "aliases": [
+      "Take the contractor and eliminate overtime, or explain yourself.",
+      "I think you're asking for more people without controlling costs."
+    ],
+    "situation": "Marcus is making an unsupported zero-overtime commitment the price of relief.",
+    "choices": [
+      [
+        "SMART",
+        "I can't guarantee zero Monday; I'll price a reduction and identify paused work today."
+      ],
+      [
+        "FUNNY",
+        "Zero sounds tidy, but I can't promise it. I'll price a reduction today."
+      ],
+      [
+        "BOSS",
+        "I won't promise zero Monday. I'll identify scope to pause and price it."
+      ],
+      [
+        "PEERS",
+        "I won't promise zero while the team's stretched. I'll price a reduction today."
+      ]
+    ],
+    "cue": "I'll release a contractor if Monday's overtime vanishes. Agreed?",
+    "distinction": "Relief is conditional. Don't certify zero or decline all help.",
+    "reply": "I can't guarantee zero Monday. Let's cost the work we can pause.",
+    "change": "We've dropped the zero condition. Can you use someone Monday?",
+    "second": "Possibly. Let's check their first task and who can get them started.",
+    "decoys": [
+      [
+        "m0048",
+        [
+          "a",
+          "contractor",
+          "i'll",
+          "if"
+        ],
+        "I'll fund a contractor if you permanently transfer Tom to Priya's team.",
+        "I don't agree to Tom's transfer. Can we evaluate a contractor without that condition?"
+      ],
+      [
+        "m0049",
+        [
+          "can",
+          "monday",
+          "the",
+          "you"
+        ],
+        "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ]
+    ]
+  },
+  {
+    "id": "m0002",
+    "source": "r2_v1_t3",
+    "original": "Decision criteria are simple today: zero overtime starting Monday, dollar-for-dollar, or no contractor. Are you accepting the offset, Alex, or should I move on?",
+    "aliases": [
+      "Will you take the deal or not?",
+      "I'm not reopening the criteria."
+    ],
+    "situation": "Dana demands a yes-or-no decision on the contractor condition.",
+    "choices": [
+      [
+        "BOSS",
+        "No, Dana. Without the contractor, I'll bring you scope cuts today."
+      ],
+      [
+        "SMART",
+        "No, I can't responsibly guarantee zero Monday. I'll recommend scope cuts today."
+      ],
+      [
+        "FUNNY",
+        "No; zero isn't a switch I can safely flip. I'll propose cuts today."
+      ],
+      [
+        "PEERS",
+        "No. I won't promise a cut the team can't safely deliver."
+      ]
+    ],
+    "cue": "I need a yes or no on that zero deal.",
+    "distinction": "A direct refusal beats another explanation of the vendor.",
+    "reply": "No. I can't guarantee zero overtime on Monday.",
+    "change": "I'm asking whether you'll review it, not whether you'll sign.",
+    "second": "Yes, I'll review it with Tom today.",
+    "decoys": [
+      [
+        "m0021",
+        [
+          "a",
+          "i",
+          "on",
+          "or",
+          "that"
+        ],
+        "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ],
+      [
+        "m0004",
+        [
+          "asking",
+          "it"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ]
+    ]
+  },
+  {
+    "id": "m0003",
+    "source": "r2_v1_t5",
+    "original": "Then we're moving on. What can you cut from Falcon before September 14?",
+    "aliases": [
+      "Tell me what you're willing to take out.",
+      "We need a smaller demo, not another staffing debate."
+    ],
+    "situation": "Dana has closed the contractor discussion and wants a scope recommendation.",
+    "choices": [
+      [
+        "BOSS",
+        "I'll bring you validated cuts today, starting with nonessential polish and features."
+      ],
+      [
+        "SMART",
+        "I'll review nonessential polish and features with Tom today; customer-critical outcomes stay prioritized."
+      ],
+      [
+        "FUNNY",
+        "First candidate: polish, not the customer promise. Tom and I'll validate cuts today."
+      ],
+      [
+        "PEERS",
+        "Tom and I'll identify safe deferrals today, starting with nonessential polish."
+      ]
+    ],
+    "cue": "We're done discussing contractors. What's coming out of the demo?",
+    "distinction": "Move to scope. Do not name features as approved cuts.",
+    "reply": "Keep the core walkthrough. I'll check deferrals with Tom today.",
+    "change": "Contractors are back on the table. What work could they take?",
+    "second": "Let's find a bounded task that won't pull Tom away from testing.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "demo",
+          "the",
+          "what's"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0042",
+        [
+          "are",
+          "the"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0004",
+    "source": "r2_v1_t7",
+    "original": "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+    "aliases": [
+      "Why should your team get these slots instead of Priya's?",
+      "Give me a business reason to prioritize Falcon."
+    ],
+    "situation": "Dana wants a company-level reason to prioritize Falcon over Priya's request.",
+    "choices": [
+      [
+        "SMART",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ],
+      [
+        "FUNNY",
+        "Falcon's customer date is fixed; the staffing isn't. Priya's request matters too."
+      ],
+      [
+        "BOSS",
+        "Falcon's fixed customer date and two unfilled departures warrant priority; you decide across teams."
+      ],
+      [
+        "PEERS",
+        "Priya's request matters. Falcon also has a fixed customer date and two unfilled departures."
+      ]
+    ],
+    "cue": "Why spend our next dollar on Falcon instead of Priya?",
+    "distinction": "Compare business exposure without inventing relative revenue.",
+    "reply": "Compare our fixed demo risk with Priya's revenue risk before allocating either slot.",
+    "change": "Priya has withdrawn her request. What do you need?",
+    "second": "Two backfills and a separate plan for immediate demo coverage.",
+    "decoys": [
+      [
+        "m0050",
+        [
+          "falcon",
+          "priya",
+          "why"
+        ],
+        "Priya says Falcon is just catching up. Why prioritize it over new revenue?",
+        "Dana, compare both cases. I'm requesting two Falcon backfills and immediate demo relief."
+      ],
+      [
+        "m0024",
+        [
+          "need",
+          "what",
+          "you"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ]
+    ]
+  },
+  {
+    "id": "m0005",
+    "source": "r2_v1_t9",
+    "original": "Alex, you've asked me for cost figures three times now without giving me a single number, so here's mine: Falcon overtime drops to zero Monday or the contractor line dies. If you can't commit to that cap today, I'm treating this as team padding and freezing both slots until Q4.",
+    "aliases": [
+      "Commit to zero or lose both options.",
+      "Without a reduction, I see this as padding."
+    ],
+    "situation": "Marcus threatens a Q4 freeze unless Alex accepts an unverified overtime cap.",
+    "choices": [
+      [
+        "SMART",
+        "I can't guarantee zero Monday. I'll price a reduction and identify work to stop."
+      ],
+      [
+        "FUNNY",
+        "I can't make zero credible by Monday. I'll price a real reduction today."
+      ],
+      [
+        "BOSS",
+        "I can't accept zero. I'll bring a quantified reduction and scope trade-off today."
+      ],
+      [
+        "PEERS",
+        "I won't promise zero over the team's objections; I'll price a safer reduction today."
+      ]
+    ],
+    "cue": "Sign this cap or forget hiring next quarter.",
+    "distinction": "Identify the threat without treating it as an accomplished freeze.",
+    "reply": "I can't sign an unchecked cap. When would you reconsider the hires?",
+    "change": "The freeze is official now. What can still move?",
+    "second": "Let's reduce scope now and set a date to revisit capacity.",
+    "decoys": [
+      [
+        "m0021",
+        [
+          "cap",
+          "or",
+          "this"
+        ],
+        "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ],
+      [
+        "m0017",
+        [
+          "freeze",
+          "the",
+          "what"
+        ],
+        "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ]
+    ]
+  },
+  {
+    "id": "m0006",
+    "source": "r2_v1_t11",
+    "original": "Marcus, freeze both slots until Q4. Alex, what short-term contractor relief can keep September 14 clean without permanent headcount?",
+    "aliases": [
+      "The slots are frozen; what can a contractor actually do?",
+      "Give me a bridge to the demo without permanent hires."
+    ],
+    "situation": "Dana has frozen headcount and asks for a practical temporary-relief plan.",
+    "choices": [
+      [
+        "BOSS",
+        "I'll validate isolated contractor tasks, supervision needs, cost, and start timing with Tom today."
+      ],
+      [
+        "SMART",
+        "I'd test isolated testing or documentation tasks with Tom, including onboarding time and cost."
+      ],
+      [
+        "FUNNY",
+        "A contractor needs a bounded job, not a cape. Tom and I'll identify tasks."
+      ],
+      [
+        "PEERS",
+        "Tom and I'll identify bounded tasks that help without overloading the team with onboarding."
+      ]
+    ],
+    "cue": "No hiring. What can you borrow for the next fortnight?",
+    "distinction": "Distinguish short-term relief from permanent replacement.",
+    "reply": "Could we borrow someone for a defined task after checking supervision costs?",
+    "change": "We can hire, but nobody can lend you staff.",
+    "second": "Let's open both roles and reduce demo scope while hires ramp up.",
+    "decoys": [
+      [
+        "m0047",
+        [
+          "can",
+          "for",
+          "you"
+        ],
+        "You can have two backfills eventually. Is that enough for today?",
+        "Thank you. Please confirm two roles, budget, approval date, and recruiting start timing."
+      ],
+      [
+        "m0038",
+        [
+          "can",
+          "we"
+        ],
+        "Can we show the customer Falcon a week earlier instead?",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ]
+    ]
+  },
+  {
+    "id": "m0007",
+    "source": "r2_v1_t13",
+    "original": "Marcus, freeze both slots until Q4. Alex, name the exact overtime dollars you will take out Monday if I give you short-term contractor relief.",
+    "aliases": [
+      "Name the weekly dollars you'll remove starting Monday.",
+      "I need a concrete offset, not a promise to investigate."
+    ],
+    "situation": "Dana wants an exact overtime offset before approving contractor relief.",
+    "choices": [
+      [
+        "SMART",
+        "I don't have a defensible figure. I'll pause nonessential work and calculate savings today."
+      ],
+      [
+        "FUNNY",
+        "I don't have that figure; guessing won't fund a contractor. I'll calculate it today."
+      ],
+      [
+        "BOSS",
+        "I don't have the figure. I'll pause nonessential work and give Marcus today's calculation."
+      ],
+      [
+        "PEERS",
+        "I don't have that figure. Tom and I'll pause work and calculate savings today."
+      ]
+    ],
+    "cue": "Show me precisely what this contractor takes off the overtime bill.",
+    "distinction": "A requested measurement isn't a known result.",
+    "reply": "I need hours, rates and supervision time before I can give you that.",
+    "change": "We only need the method, not the number.",
+    "second": "Compare avoided overtime against contractor fees and the team's onboarding time.",
+    "decoys": [
+      [
+        "m0049",
+        [
+          "contractor",
+          "overtime",
+          "the"
+        ],
+        "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ],
+      [
+        "m0024",
+        [
+          "need",
+          "not",
+          "number"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ]
+    ]
+  },
+  {
+    "id": "m0008",
+    "source": "r2_v1_t14",
+    "original": "Dana, since permanent slots are frozen anyway, maybe the cleanest fix is one contractor for Falcon until the demo and one of mine on loan to cover his overflow — that keeps September 14 clean and I don't have to touch my Q4 roadmap.",
+    "aliases": [
+      "Can we lend Falcon a person and use a contractor?",
+      "Let's help Falcon without disrupting my Q4 commitments."
+    ],
+    "situation": "Priya proposes temporary help while protecting her own roadmap, but its usefulness remains untested.",
+    "choices": [
+      [
+        "PEERS",
+        "Thanks, Priya. Let's check whether your loan and a contractor can take bounded work."
+      ],
+      [
+        "SMART",
+        "Thanks, Priya. Let's check isolated tasks, availability, onboarding, and costs before counting that relief."
+      ],
+      [
+        "FUNNY",
+        "Thanks, Priya. Let's make sure the loan comes with a job, not extra onboarding."
+      ],
+      [
+        "BOSS",
+        "Priya's proposal is worth testing; I'll confirm tasks, availability, supervision, and costs today."
+      ]
+    ],
+    "cue": "You can have my junior for a week if my roadmap stays untouched.",
+    "distinction": "A conditional loan can consume more capacity than it gives.",
+    "reply": "Thanks, Priya. Which task could they finish with minimal supervision?",
+    "change": "They'll need Tom beside them all week.",
+    "second": "That ties up Tom. Can we find something they can finish independently?",
+    "decoys": [
+      [
+        "m0047",
+        [
+          "can",
+          "for",
+          "have",
+          "you"
+        ],
+        "You can have two backfills eventually. Is that enough for today?",
+        "Thank you. Please confirm two roles, budget, approval date, and recruiting start timing."
+      ],
+      [
+        "m0038",
+        [
+          "week"
+        ],
+        "Can we show the customer Falcon a week earlier instead?",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ]
+    ]
+  },
+  {
+    "id": "m0009",
+    "source": "r2_v1_t15",
+    "original": "A contractor only helps if they get isolated, well-defined tasks; otherwise onboarding will eat the time we don't have. And we're already running on fumes since March, so I won't pretend an arbitrary overtime cut makes September 14 safer.",
+    "aliases": [
+      "The team needs relief, but unstructured help could slow us down.",
+      "Don't promise overtime cuts or contractor benefits without checking the work."
+    ],
+    "situation": "Tom confirms burnout and warns that poorly assigned help could worsen the workload.",
+    "choices": [
+      [
+        "SMART",
+        "Thanks, Tom. I'll own the plan: validate bounded tasks and identify work to stop."
+      ],
+      [
+        "FUNNY",
+        "Thanks, Tom. More hands need handles; I'll validate tasks and work to stop today."
+      ],
+      [
+        "BOSS",
+        "Thanks, Tom. I'll return today with bounded tasks and a defensible overtime reduction."
+      ],
+      [
+        "PEERS",
+        "Thanks for being direct, Tom. I'll own the plan and protect the team's time."
+      ]
+    ],
+    "cue": "Training a stranger now will finish this team off.",
+    "distinction": "Honor the warning without turning concern into blanket refusal.",
+    "reply": "Tom, what could someone take without slowing your team down?",
+    "change": "They already know our system and need no training.",
+    "second": "Good. Let's verify availability and give them one testable outcome.",
+    "decoys": [
+      [
+        "m0048",
+        [
+          "a",
+          "team"
+        ],
+        "I'll fund a contractor if you permanently transfer Tom to Priya's team.",
+        "I don't agree to Tom's transfer. Can we evaluate a contractor without that condition?"
+      ],
+      [
+        "m0049",
+        [
+          "they"
+        ],
+        "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ]
+    ]
+  },
+  {
+    "id": "m0010",
+    "source": "r2_v1_t17",
+    "original": "I can take a contractor off the critical path only if they get isolated, well-defined tasks; otherwise onboarding just adds work. And I’m not giving you a made-up overtime reduction that makes September 14 less safe.",
+    "aliases": [
+      "I can't promise relief without knowing the assignments.",
+      "An arbitrary overtime number won't make the demo safer."
+    ],
+    "situation": "Tom repeats that contractor tasks and overtime savings must be validated, not invented.",
+    "choices": [
+      [
+        "SMART",
+        "Understood. I'll review candidate tasks with you today and own the staffing recommendation."
+      ],
+      [
+        "FUNNY",
+        "Understood. No magic contractor tasks; I'll review candidates with you today."
+      ],
+      [
+        "BOSS",
+        "Understood. I'll own the recommendation and return today with validated tasks and trade-offs."
+      ],
+      [
+        "PEERS",
+        "Thanks, Tom. I won't ask you to invent savings; we'll review candidate tasks today."
+      ]
+    ],
+    "cue": "I haven't checked the contractor's tasks or the hours we'd save.",
+    "distinction": "Keep uncertainty with the technical source and management responsibility with Alex.",
+    "reply": "Tom, check the tasks. I'll work out the cost once we know.",
+    "change": "The tasks are checked; only Finance's rates are missing.",
+    "second": "I'll ask Finance for rates and price the tasks you've confirmed.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0042",
+        [
+          "are",
+          "the"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0011",
+    "source": "r2_v1_t18",
+    "original": "Alex, 'I'll bring you the numbers' is not an answer; I need one figure today: the exact weekly overtime dollars Falcon will take out starting Monday, or the contractor line stays dead.",
+    "aliases": [
+      "Give me the weekly savings figure or there's no contractor.",
+      "You've promised numbers; I need one now."
+    ],
+    "situation": "Marcus demands an exact reduction now and says the contractor otherwise stays unavailable.",
+    "choices": [
+      [
+        "SMART",
+        "I don't have a defensible figure. I'll pause nonessential work and calculate savings today."
+      ],
+      [
+        "FUNNY",
+        "A guess won't balance your budget. I'll pause work and calculate savings today."
+      ],
+      [
+        "BOSS",
+        "I don't have a credible figure. I'll pause work and calculate savings today."
+      ],
+      [
+        "PEERS",
+        "I don't have that figure. I'll pause nonessential work and calculate the effect today."
+      ]
+    ],
+    "cue": "Give me the exact reduction right now or the offer expires.",
+    "distinction": "Do not bid with an invented number under time pressure.",
+    "reply": "I don't have a verified figure. What would reopen the offer?",
+    "change": "We've extended the offer until tomorrow.",
+    "second": "I'll bring the checked hours and cost comparison before tomorrow's decision.",
+    "decoys": [
+      [
+        "m0023",
+        [
+          "give",
+          "me",
+          "now",
+          "or",
+          "right",
+          "the"
+        ],
+        "Dana is right: plan around zero new headcount. Give me the specific Falcon scope you're cutting before Friday, or I close the overtime line item now and we revisit your Q4 backfill after September 14.",
+        "I'll own a written cut list today and flag any remaining September 14 risk."
+      ],
+      [
+        "m0007",
+        [
+          "the",
+          "until"
+        ],
+        "Marcus, freeze both slots until Q4. Alex, name the exact overtime dollars you will take out Monday if I give you short-term contractor relief.",
+        "I don't have a defensible figure. I'll pause nonessential work and calculate savings today."
+      ]
+    ]
+  },
+  {
+    "id": "m0012",
+    "source": "r2_v1_t20",
+    "original": "Alex, if I put one backfill and two contractors in Monday, what Falcon demo scope do you cut today?",
+    "aliases": [
+      "With one backfill and two contractors, what are you taking out?",
+      "Don't just ask for people; tell me what changes in the demo."
+    ],
+    "situation": "Dana offers a possible staffing package but wants an immediate scope trade-off.",
+    "choices": [
+      [
+        "BOSS",
+        "I'd cut nonessential polish first. I'll confirm specific deferrals and risks with Tom today."
+      ],
+      [
+        "SMART",
+        "I'd defer nonessential polish first; Tom and I'll validate cuts and customer impacts today."
+      ],
+      [
+        "FUNNY",
+        "Polish goes before the customer promise. I'll validate specific cuts with Tom today."
+      ],
+      [
+        "PEERS",
+        "I'd start with nonessential polish; Tom and I'll validate cuts before committing the team."
+      ]
+    ],
+    "cue": "I might give you one hire and a loan. What's leaving scope?",
+    "distinction": "An offer is not signed approval. Answer the scope part.",
+    "reply": "Protect the customer walkthrough and defer extras after Tom checks dependencies.",
+    "change": "The walkthrough itself is optional. The data handoff is essential.",
+    "second": "Then protect the handoff. Let's check what the walkthrough can safely lose.",
+    "decoys": [
+      [
+        "m0017",
+        [
+          "a",
+          "give",
+          "scope",
+          "you"
+        ],
+        "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ],
+      [
+        "m0044",
+        [
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ]
+    ]
+  },
+  {
+    "id": "m0013",
+    "source": "r2_v1_t22",
+    "original": "Priya is asking for the exact same headcount, so what isolated contractor tasks make Falcon a better use of short-term money than Q4 revenue work?",
+    "aliases": [
+      "What exactly would contractors do, and why fund Falcon?",
+      "Show me how temporary help protects the customer commitment."
+    ],
+    "situation": "Dana wants concrete contractor work and a business comparison with Priya's revenue priorities.",
+    "choices": [
+      [
+        "SMART",
+        "Testing or documentation are candidates; I'll validate them today. Falcon's demo is September 14."
+      ],
+      [
+        "FUNNY",
+        "Contractors need tasks, not capes. I'll validate testing and documentation assignments today."
+      ],
+      [
+        "BOSS",
+        "I'll validate testing and documentation tasks; Falcon's customer demo is fixed for September 14."
+      ],
+      [
+        "PEERS",
+        "Priya's revenue work matters. I'll validate contractor tasks against Falcon's fixed demo today."
+      ]
+    ],
+    "cue": "What would a contractor actually do, and why before Priya's launch?",
+    "distinction": "Propose a bounded candidate and compare risks without disparagement.",
+    "reply": "Price independent test preparation against Priya's launch risk before we decide.",
+    "change": "Forget the priority question. Who checks the contractor's output?",
+    "second": "I'll own acceptance. Tom, who could review without losing critical time?",
+    "decoys": [
+      [
+        "m0048",
+        [
+          "a",
+          "contractor",
+          "priya's"
+        ],
+        "I'll fund a contractor if you permanently transfer Tom to Priya's team.",
+        "I don't agree to Tom's transfer. Can we evaluate a contractor without that condition?"
+      ],
+      [
+        "m0044",
+        [
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ]
+    ]
+  },
+  {
+    "id": "m0014",
+    "source": "r2_v1_t24",
+    "original": "Alex, give Marcus one weekly overtime dollar reduction by Monday, or I’m treating the contractor package as dead and protecting September 14 with scope cuts.",
+    "aliases": [
+      "Give Marcus a weekly number by Monday or we'll cut scope.",
+      "This is your last chance to keep the contractor package alive."
+    ],
+    "situation": "Dana gives Alex a final chance to provide an overtime reduction before abandoning contractors.",
+    "choices": [
+      [
+        "SMART",
+        "I don't have a defensible number now. I'll pause work and calculate savings today."
+      ],
+      [
+        "FUNNY",
+        "No numbers from thin air. I'll pause work and calculate savings today."
+      ],
+      [
+        "BOSS",
+        "I'll pause nonessential work and give Marcus a defensible weekly reduction today."
+      ],
+      [
+        "PEERS",
+        "I'll work with Tom to pause nonessential work and calculate the weekly reduction today."
+      ]
+    ],
+    "cue": "Last chance. Can you name the hours we'd save?",
+    "distinction": "A clean admission is better than another promise to follow up.",
+    "reply": "No verified hours yet. Let's decide what we can safely defer.",
+    "change": "I said last chance to ask for more time.",
+    "second": "Can we hold the offer until Tom checks the hours today?",
+    "decoys": [
+      [
+        "m0049",
+        [
+          "can",
+          "the",
+          "you"
+        ],
+        "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ],
+      [
+        "m0024",
+        [
+          "i",
+          "to"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ]
+    ]
+  },
+  {
+    "id": "m0015",
+    "source": "r2_v1_t26",
+    "original": "Then the contractor package is dead. What Falcon demo scope comes out today so September 14 stays clean with no permanent headcount?",
+    "aliases": [
+      "No contractor; tell me what leaves the demo.",
+      "We need a smaller Falcon scope now."
+    ],
+    "situation": "Dana has killed the contractor package and demands scope cuts under the headcount freeze.",
+    "choices": [
+      [
+        "SMART",
+        "I'd defer nonessential polish first; Tom and I'll validate cuts and customer risks today."
+      ],
+      [
+        "FUNNY",
+        "Polish is my first candidate, not the customer promise. I'll validate specifics today."
+      ],
+      [
+        "BOSS",
+        "I'll cut nonessential polish first, subject to validation, and bring specific deferrals today."
+      ],
+      [
+        "PEERS",
+        "I'd defer nonessential polish first. Tom and I'll validate safe cuts today."
+      ]
+    ],
+    "cue": "The package is dead. What are you dropping under the freeze?",
+    "distinction": "Do not reopen a closed option before answering.",
+    "reply": "I'd cut nonessential polish first and protect testing and the core flow.",
+    "change": "The freeze is lifted but the package is still dead.",
+    "second": "Let's approve both backfills and check what still needs to move.",
+    "decoys": [
+      [
+        "m0017",
+        [
+          "freeze",
+          "the",
+          "what",
+          "you"
+        ],
+        "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ],
+      [
+        "m0044",
+        [
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ]
+    ]
+  },
+  {
+    "id": "m0016",
+    "source": "r2_v1_t27",
+    "original": "Dana, before we lock Falcon scope cuts, I'd flag that my group's Q4 deliverables are what actually bring in new revenue, and I still need two reqs to hit those dates. If permanent slots are frozen, I'd like my Q4 roadmap protected as the priority for any headcount that does open up.",
+    "aliases": [
+      "My team's Q4 revenue work needs those positions when the freeze lifts.",
+      "Please prioritize my roadmap when headcount becomes available."
+    ],
+    "situation": "Priya is staking a claim to future headcount while Dana wants a Falcon scope decision.",
+    "choices": [
+      [
+        "SMART",
+        "Priya, your Q4 needs matter. Tom and I will identify Falcon deferrals today."
+      ],
+      [
+        "FUNNY",
+        "Priya, Q4 matters. Falcon's calendar isn't elastic; I'll identify cuts with Tom today."
+      ],
+      [
+        "BOSS",
+        "Dana, I'll recommend Falcon scope cuts today; Q4 headcount needs a separate decision."
+      ],
+      [
+        "PEERS",
+        "Priya, I hear your Q4 concern. Tom and I'll identify Falcon cuts today."
+      ]
+    ],
+    "cue": "I want the next two openings. Alex, what's leaving your demo?",
+    "distinction": "Do not trade future capacity while answering a scope question.",
+    "reply": "Let's separate staffing. I'd defer optional work outside the customer walkthrough.",
+    "change": "The question is only about the next two openings.",
+    "second": "Compare both teams' exposure before assigning those openings.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "demo",
+          "the",
+          "what's"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0032",
+        [
+          "about",
+          "is",
+          "question",
+          "the",
+          "two"
+        ],
+        "Two Fridays, no cap, and Tom just confirmed the scope shrinks without overtime, so the line is closed now. One question: what exactly am I supposed to tell the board about a team that can't produce a number in four days?",
+        "Tell them I should've produced the number sooner; I'll get available costs today."
+      ]
+    ]
+  },
+  {
+    "id": "m0017",
+    "source": "r2_v1_t29",
+    "original": "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+    "aliases": [
+      "The positions stay frozen. What are you taking out of the demo?",
+      "Without an overtime figure, tell me what Falcon will drop today."
+    ],
+    "situation": "Dana has held the hiring freeze and wants Alex to recommend specific scope cuts.",
+    "choices": [
+      [
+        "SMART",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ],
+      [
+        "FUNNY",
+        "I won't play feature roulette. Tom and I'll identify defensible cuts today."
+      ],
+      [
+        "BOSS",
+        "Dana, Tom and I'll review dependencies; I'll recommend cuts and risks today."
+      ],
+      [
+        "PEERS",
+        "Tom and I'll review dependencies now; I'll recommend cuts and explain their risks today."
+      ]
+    ],
+    "cue": "Nothing has changed on hiring. Name a cut, please.",
+    "distinction": "Offer a concrete candidate without making up project inventory.",
+    "reply": "I'd defer cosmetic work, if any, before cutting a customer requirement.",
+    "change": "There is no cosmetic work left.",
+    "second": "Then let's rank the customer steps together before removing one.",
+    "decoys": [
+      [
+        "m0003",
+        [
+          "cut",
+          "on"
+        ],
+        "Then we're moving on. What can you cut from Falcon before September 14?",
+        "I'll bring you validated cuts today, starting with nonessential polish and features."
+      ],
+      [
+        "m0015",
+        [
+          "is",
+          "no"
+        ],
+        "Then the contractor package is dead. What Falcon demo scope comes out today so September 14 stays clean with no permanent headcount?",
+        "I'd defer nonessential polish first; Tom and I'll validate cuts and customer risks today."
+      ]
+    ]
+  },
+  {
+    "id": "m0018",
+    "source": "r2_v1_t30",
+    "original": "I’m not going to invent a weekly overtime reduction just to keep a contractor line alive. If September 14 stays fixed, cut scope to what we can ship safely; the team’s already running on fumes.",
+    "aliases": [
+      "I won't make up savings; we need a smaller, safe demo.",
+      "Keep September 14, but cut the work because the team is exhausted."
+    ],
+    "situation": "Tom confirms the team is exhausted and backs scope reduction rather than an invented overtime figure.",
+    "choices": [
+      [
+        "SMART",
+        "Agreed, Tom. I'll work with you today to identify deferrals and their risks."
+      ],
+      [
+        "FUNNY",
+        "Agreed. No magic scissors; I'll identify defensible cuts with you today."
+      ],
+      [
+        "BOSS",
+        "Dana, I'll recommend cuts today, with risks, and keep the demo on September 14."
+      ],
+      [
+        "PEERS",
+        "Tom, you're right about the workload. I'll own the cuts after we review them."
+      ]
+    ],
+    "cue": "We need a smaller demo. I can't give you an overtime number.",
+    "distinction": "Back the technical judgment, do not manufacture a figure.",
+    "reply": "Agreed on smaller scope. I'll own the cost check with Finance.",
+    "change": "We have an hours estimate now, but no rates.",
+    "second": "Let's use those hours and get the rates before quoting savings.",
+    "decoys": [
+      [
+        "m0024",
+        [
+          "a",
+          "i",
+          "need",
+          "number",
+          "overtime",
+          "you"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ],
+      [
+        "m0009",
+        [
+          "an",
+          "have",
+          "we"
+        ],
+        "A contractor only helps if they get isolated, well-defined tasks; otherwise onboarding will eat the time we don't have. And we're already running on fumes since March, so I won't pretend an arbitrary overtime cut makes September 14 safer.",
+        "Thanks, Tom. I'll own the plan: validate bounded tasks and identify work to stop."
+      ]
+    ]
+  },
+  {
+    "id": "m0019",
+    "source": "r2_v4_t1",
+    "original": "Effective last night, I've frozen all permanent hiring, so no one is leaving this room with new headcount. If you want to argue that, bring me the numbers showing why permanent headcount beats the overtime you've already burned since April.",
+    "aliases": [
+      "The hiring freeze is in force unless Alex can make the numbers work.",
+      "Marcus wants evidence, not another appeal for headcount."
+    ],
+    "situation": "Marcus has frozen hiring and is demanding a financial case for an exception.",
+    "choices": [
+      [
+        "SMART",
+        "I'll compare two backfills with overtime costs; neither hire is an immediate demo fix."
+      ],
+      [
+        "FUNNY",
+        "I'll bring the math, not a magic trick: backfills take time to ramp."
+      ],
+      [
+        "BOSS",
+        "Dana, I'll bring the cost comparison and a separate plan for September 14."
+      ],
+      [
+        "PEERS",
+        "I'll compare the costs and work with the team on immediate demo relief."
+      ]
+    ],
+    "cue": "What's the financial case for making you an exception?",
+    "distinction": "The doubled overtime is evidence, not proof of net savings.",
+    "reply": "Overtime doubled. Let's compare its actual cost with both backfills.",
+    "change": "Overtime is down this week. Does that settle it?",
+    "second": "One week helps. Let's check workload and delivery risk alongside the trend.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "financial",
+          "the",
+          "what's"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0051",
+        [
+          "down",
+          "is",
+          "overtime"
+        ],
+        "Who is accountable for bringing Falcon's overtime down?",
+        "I am. I'll verify the run-rate today and recommend scope changes to reduce it."
+      ]
+    ]
+  },
+  {
+    "id": "m0020",
+    "source": "r2_v4_t3",
+    "original": "Your overtime has doubled since April, and now you want to add two permanent salaries on top of that? Give me a specific dollar cap on that overtime, in writing, before I entertain any talk of relief for Falcon.",
+    "aliases": [
+      "No cap, no conversation about help.",
+      "Marcus wants Alex to control spending before asking for more."
+    ],
+    "situation": "Marcus is making a written overtime cap the condition for considering relief.",
+    "choices": [
+      [
+        "SMART",
+        "I don't have the figure; I'll verify the run-rate with Finance today."
+      ],
+      [
+        "FUNNY",
+        "No cap from thin air; I'll check the numbers with Finance today."
+      ],
+      [
+        "BOSS",
+        "I'll verify the run-rate with Finance today and give you a written cap."
+      ],
+      [
+        "PEERS",
+        "I'll check hours with Tom and costs with Finance, then propose today's cap."
+      ]
+    ],
+    "cue": "I need your signature on an overtime ceiling before considering help.",
+    "distinction": "Written terms have consequences; distinguish review from commitment.",
+    "reply": "I'll review a written ceiling, but I won't sign an unchecked one.",
+    "change": "I need a signed acknowledgement that you received it.",
+    "second": "I can acknowledge receipt without agreeing to the ceiling.",
+    "decoys": [
+      [
+        "m0024",
+        [
+          "i",
+          "need",
+          "overtime"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ],
+      [
+        "m0024",
+        [
+          "a",
+          "i",
+          "need",
+          "you"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ]
+    ]
+  },
+  {
+    "id": "m0021",
+    "source": "r2_v4_t5",
+    "original": "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+    "aliases": [
+      "Friday won't do; Marcus wants a spending control now.",
+      "Alex must act today or lose the overtime line."
+    ],
+    "situation": "Marcus has rejected Friday and is demanding a cap effective tomorrow.",
+    "choices": [
+      [
+        "SMART",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ],
+      [
+        "FUNNY",
+        "Friday's off the calendar; I'll pause approvals and verify today's cap with Finance."
+      ],
+      [
+        "BOSS",
+        "I'll pause new overtime approvals now and bring Finance a verified cap today."
+      ],
+      [
+        "PEERS",
+        "I'll pause approvals, check costs with Finance today, and tell the team."
+      ]
+    ],
+    "cue": "Friday is too late. This cap takes effect tomorrow.",
+    "distinction": "An imposed limit and a feasible plan are different claims.",
+    "reply": "Then we need scope decisions today. I can't certify the remaining work yet.",
+    "change": "Only the estimate is due tomorrow; the cap isn't set.",
+    "second": "I'll bring an estimate with assumptions, not a commitment.",
+    "decoys": [
+      [
+        "m0035",
+        [
+          "cap",
+          "this",
+          "tomorrow"
+        ],
+        "Alex, stop sending this back to me. Are you committing in writing, today, to the two named scope cuts and a hard overtime cap effective tomorrow?",
+        "Dana, yes to written cuts today; no cap yet. I'll check costs today."
+      ],
+      [
+        "m0037",
+        [
+          "cap",
+          "is",
+          "only",
+          "the"
+        ],
+        "Fine, keep dodging the cap, but the line stays closed and the two cuts stand; the only thing left on the table is Q4 backfill, so tell me the written criteria you'd be judged against after September 14.",
+        "Compare post-demo workload, staffing gap, overtime, costs, and alternatives; Dana decides two backfills Friday."
+      ]
+    ]
+  },
+  {
+    "id": "m0022",
+    "source": "r2_v4_t7",
+    "original": "Plan around zero new headcount. What are you cutting from Falcon so September 14 stays safe without more overtime?",
+    "aliases": [
+      "Dana needs a delivery trade-off, not another staffing appeal.",
+      "With no hires or extra overtime, Alex has to reduce the work."
+    ],
+    "situation": "Dana has ruled out new headcount and wants Alex to choose scope cuts.",
+    "choices": [
+      [
+        "BOSS",
+        "I'll bring a prioritized cut list today; I can't yet certify the remaining scope."
+      ],
+      [
+        "SMART",
+        "I'll review features with Tom today, recommend deferrals, and flag risks to September 14."
+      ],
+      [
+        "FUNNY",
+        "Zero headcount means the scope needs a haircut; Tom and I'll recommend cuts today."
+      ],
+      [
+        "PEERS",
+        "Tom and I'll identify deferrals today, including what each cut means for the customer."
+      ]
+    ],
+    "cue": "There won't be another person. You decide what goes.",
+    "distinction": "Accept responsibility without deleting quality controls.",
+    "reply": "I'll prioritize the core demo and pause extras pending a dependency check.",
+    "change": "Don't decide yet. Bring me alternatives.",
+    "second": "I'll bring two scope options and the risks of each.",
+    "decoys": [
+      [
+        "m0017",
+        [
+          "what",
+          "won't",
+          "you"
+        ],
+        "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ],
+      [
+        "m0004",
+        [
+          "me"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ]
+    ]
+  },
+  {
+    "id": "m0023",
+    "source": "r2_v4_t8",
+    "original": "Dana is right: plan around zero new headcount. Give me the specific Falcon scope you're cutting before Friday, or I close the overtime line item now and we revisit your Q4 backfill after September 14.",
+    "aliases": [
+      "The overtime line is at risk unless Alex produces a real cut list.",
+      "Marcus won't wait until Friday for Falcon's trade-offs."
+    ],
+    "situation": "Marcus wants specific scope cuts now and threatens to close overtime funding.",
+    "choices": [
+      [
+        "BOSS",
+        "I'll own a written cut list today and flag any remaining September 14 risk."
+      ],
+      [
+        "SMART",
+        "I'll review the feature list with Tom now and send specific cuts today."
+      ],
+      [
+        "FUNNY",
+        "Friday's too late for the cut list; Tom and I'll get it done today."
+      ],
+      [
+        "PEERS",
+        "Tom and I'll review the feature list now; I'll own the written recommendation today."
+      ]
+    ],
+    "cue": "Name what stops or I'll shut the overtime budget.",
+    "distinction": "The threat has not yet happened. Address it directly.",
+    "reply": "Let's pause nonessential additions now and protect the time needed for testing.",
+    "change": "I've already shut the budget. No exceptions.",
+    "second": "I'll replan around regular hours and flag any remaining demo risk.",
+    "decoys": [
+      [
+        "m0045",
+        [
+          "i'll",
+          "the"
+        ],
+        "Prove the backfills pay for themselves before I'll approve them.",
+        "I'll bring the cost comparison. Can we agree today on decision criteria and timing?"
+      ],
+      [
+        "m0019",
+        [
+          "already",
+          "i've",
+          "no",
+          "the"
+        ],
+        "Effective last night, I've frozen all permanent hiring, so no one is leaving this room with new headcount. If you want to argue that, bring me the numbers showing why permanent headcount beats the overtime you've already burned since April.",
+        "I'll compare two backfills with overtime costs; neither hire is an immediate demo fix."
+      ]
+    ]
+  },
+  {
+    "id": "m0024",
+    "source": "r2_v4_t10",
+    "original": "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+    "aliases": [
+      "Dana wants a number, not another request for help.",
+      "The spending decision can't wait for Friday."
+    ],
+    "situation": "Dana is asking directly for a written dollar cap today.",
+    "choices": [
+      [
+        "BOSS",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ],
+      [
+        "SMART",
+        "I don't have a defensible number yet; I'll verify costs with Finance today."
+      ],
+      [
+        "FUNNY",
+        "I don't have the number in my pocket; I'll verify it with Finance today."
+      ],
+      [
+        "PEERS",
+        "I'll check hours with Tom and costs with Finance today, then write the cap."
+      ]
+    ],
+    "cue": "Will you put a dollar ceiling in writing today?",
+    "distinction": "Answer the requested commitment before the process.",
+    "reply": "No verified ceiling yet. I can document the assumptions today.",
+    "change": "Will you put the uncertainty in writing today?",
+    "second": "Yes. I'll list the missing rates, hours and decision owners.",
+    "decoys": [
+      [
+        "m0021",
+        [
+          "a",
+          "dollar",
+          "in",
+          "writing",
+          "you"
+        ],
+        "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ],
+      [
+        "m0012",
+        [
+          "in",
+          "put",
+          "today",
+          "you"
+        ],
+        "Alex, if I put one backfill and two contractors in Monday, what Falcon demo scope do you cut today?",
+        "I'd cut nonessential polish first. I'll confirm specific deferrals and risks with Tom today."
+      ]
+    ]
+  },
+  {
+    "id": "m0025",
+    "source": "r2_v4_t11",
+    "original": "Alex, you've refused the cap twice now, so I'm treating it as a no and closing the overtime line item as of today. If you want any Q4 backfill discussed after September 14, bring me a written scope cut and the criteria you'll be judged against.",
+    "aliases": [
+      "Overtime funding is gone, and Q4 backfill needs a written case.",
+      "Alex must document cuts and decision criteria rather than repeat his request."
+    ],
+    "situation": "Marcus has closed the overtime line and set conditions for a later backfill discussion.",
+    "choices": [
+      [
+        "SMART",
+        "I'll document cuts today; judge backfills on workload, ramp time, costs, and customer obligations."
+      ],
+      [
+        "FUNNY",
+        "I'll put the cuts and criteria on paper today; the spreadsheet won't write itself."
+      ],
+      [
+        "BOSS",
+        "I'll send cuts and proposed backfill criteria today, with the remaining demo risk explicit."
+      ],
+      [
+        "PEERS",
+        "I'll work with Tom on cuts today and propose fair criteria for Q4 backfills."
+      ]
+    ],
+    "cue": "Overtime's closed. Bring evidence after the demo if you want hires.",
+    "distinction": "Get decision criteria and date, not an imaginary approval.",
+    "reply": "Which workload measures will decide the backfills, and when will we meet?",
+    "change": "The review is tomorrow, before the demo.",
+    "second": "I'll bring current workload, missing capacity and the risks under each option.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "demo",
+          "if",
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0044",
+        [
+          "demo",
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ]
+    ]
+  },
+  {
+    "id": "m0026",
+    "source": "r2_v4_t13",
+    "original": "Priya is asking for the exact same headcount, so tell me why Falcon gets it first. No, forget that—bring me the written scope cut today that keeps September 14 safe with zero new headcount, or I move the slots off Falcon.",
+    "aliases": [
+      "The immediate test is a credible scope decision, not a debate with Priya.",
+      "Dana wants Alex's recommendation today, even though safety isn't established."
+    ],
+    "situation": "Dana demands a written scope cut today and threatens to move Falcon's slots.",
+    "choices": [
+      [
+        "SMART",
+        "I'll write recommended cuts today; I can't yet guarantee September 14 is safe."
+      ],
+      [
+        "FUNNY",
+        "I'll get the cut list written today; a guarantee needs more than my pen."
+      ],
+      [
+        "BOSS",
+        "I'll deliver the written cuts today and flag any remaining risk to September 14."
+      ],
+      [
+        "PEERS",
+        "Priya's request matters too; I'll write Falcon's cuts without promising demo safety."
+      ]
+    ],
+    "cue": "Write down a cut by tonight or I move your slots.",
+    "distinction": "Distinguish written recommendation from agreed transfer.",
+    "reply": "I'll document a proposed deferral today. Please hold both slots for review.",
+    "change": "The slots moved already. Can you still send the note?",
+    "second": "Yes. I'll include the risk of proceeding without those slots.",
+    "decoys": [
+      [
+        "m0021",
+        [
+          "a",
+          "i",
+          "or"
+        ],
+        "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ],
+      [
+        "m0049",
+        [
+          "can",
+          "the",
+          "you"
+        ],
+        "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ]
+    ]
+  },
+  {
+    "id": "m0027",
+    "source": "r2_v4_t14",
+    "original": "Dana, I'd back a real scope cut for Falcon, and if September 14 stays safe with zero new headcount, I think we should talk about putting Falcon into maintenance mode afterward so my team gets first priority in Q4. That keeps the demo protected and the new revenue lined up instead of stalled.",
+    "aliases": [
+      "Priya is linking Falcon's demo plan to her Q4 staffing bid.",
+      "A reasonable-sounding compromise would preempt the post-demo capacity decision."
+    ],
+    "situation": "Priya supports cuts but tries to secure Falcon's post-demo capacity for her team.",
+    "choices": [
+      [
+        "SMART",
+        "I'll propose cuts today, but can't commit Falcon to maintenance before assessing customer obligations."
+      ],
+      [
+        "FUNNY",
+        "Let's plan the demo before Falcon's retirement party; I'll propose cuts today."
+      ],
+      [
+        "BOSS",
+        "I'll bring cuts today; Dana, please assess Falcon's ongoing obligations before allocating Q4 capacity."
+      ],
+      [
+        "PEERS",
+        "Priya, I understand your Q4 needs; let's assess Falcon's obligations before allocating capacity."
+      ]
+    ],
+    "cue": "I'll back your cuts if I get your people after the demo.",
+    "distinction": "Do not trade away post-demo work without evaluating it.",
+    "reply": "Thanks, Priya. Let's review support needs before promising anyone's time.",
+    "change": "I meant spare equipment, not your people.",
+    "second": "Let's list what's available after the demo and check who needs it.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "demo",
+          "if",
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0024",
+        [
+          "i",
+          "not"
+        ],
+        "What written overtime cap can you commit to effective tomorrow? I need a number today, not a bridge.",
+        "I can't responsibly name it yet; I'll pause new approvals and verify costs today."
+      ]
+    ]
+  },
+  {
+    "id": "m0028",
+    "source": "r2_v4_t15",
+    "original": "I can’t sign off on maintenance mode or a scope cut that pretends the September 14 demo is safe at zero overtime. We’re already cutting corners after the two March departures, and if overtime stops today, the demo scope has to shrink.",
+    "aliases": [
+      "The team can't honestly certify the current scope under the proposed constraints.",
+      "Tom has surfaced the risk Alex now needs to manage."
+    ],
+    "situation": "Tom has made clear that zero overtime requires cuts and maintenance mode is unvalidated.",
+    "choices": [
+      [
+        "SMART",
+        "Tom's right: I'll recommend cuts today, without claiming zero overtime makes September 14 safe."
+      ],
+      [
+        "FUNNY",
+        "No magic scope button here; I'll recommend cuts today and explain the risks."
+      ],
+      [
+        "BOSS",
+        "I'll own today's cut list and identify the remaining September 14 risks."
+      ],
+      [
+        "PEERS",
+        "Thanks, Tom. I'll own the cut recommendation and won't commit us to unvalidated maintenance."
+      ]
+    ],
+    "cue": "Zero means cutting scope. I can't promise maintenance mode afterward.",
+    "distinction": "Do not turn technical uncertainty into a new operating plan.",
+    "reply": "Let's choose cuts now and evaluate maintenance separately after the demo.",
+    "change": "Maintenance is approved. Only the handover date is open.",
+    "second": "Let's check support coverage before committing to a handover date.",
+    "decoys": [
+      [
+        "m0027",
+        [
+          "afterward",
+          "i",
+          "maintenance",
+          "mode",
+          "scope",
+          "zero"
+        ],
+        "Dana, I'd back a real scope cut for Falcon, and if September 14 stays safe with zero new headcount, I think we should talk about putting Falcon into maintenance mode afterward so my team gets first priority in Q4. That keeps the demo protected and the new revenue lined up instead of stalled.",
+        "I'll propose cuts today, but can't commit Falcon to maintenance before assessing customer obligations."
+      ],
+      [
+        "m0004",
+        [
+          "is",
+          "the"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ]
+    ]
+  },
+  {
+    "id": "m0029",
+    "source": "r2_v4_t17",
+    "original": "If overtime stops today, the September 14 scope has to shrink; there isn’t a safe way to keep it all with zero new headcount. I’ll put the specific cuts in writing, but I won’t sign a cap that assumes we can deliver the current scope.",
+    "aliases": [
+      "The current demo scope won't fit if overtime stops.",
+      "Tom can help identify cuts, but Alex must make the management call."
+    ],
+    "situation": "Tom confirms the scope must shrink and offers to identify specific cuts.",
+    "choices": [
+      [
+        "SMART",
+        "Agreed, scope must shrink. I'll review Tom's cuts now and own today's written recommendation."
+      ],
+      [
+        "FUNNY",
+        "Understood; the scope has to shrink. I'll turn Tom's review into today's written recommendation."
+      ],
+      [
+        "BOSS",
+        "I'll own today's written cuts and state the remaining risk to September 14."
+      ],
+      [
+        "PEERS",
+        "Thanks, Tom. Let's review the features now; I'll own the final recommendation."
+      ]
+    ],
+    "cue": "I can list the cuts. Shall I do that now?",
+    "distinction": "Use the technical witness while keeping management accountability.",
+    "reply": "Please do, Tom. Include dependencies and I'll own the recommendation.",
+    "change": "I can list risks, but I can't recommend cuts.",
+    "second": "List the risks, Tom. I'll decide what to recommend.",
+    "decoys": [
+      [
+        "m0038",
+        [
+          "can",
+          "the"
+        ],
+        "Can we show the customer Falcon a week earlier instead?",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ],
+      [
+        "m0033",
+        [
+          "can't",
+          "cuts",
+          "i",
+          "list"
+        ],
+        "Cut the nonessential dashboard customization first, then the secondary export workflow; I can’t name more without reviewing the actual feature list. Those cuts still don’t make the full September 14 demo safe at zero overtime.",
+        "I'll write both cuts today; they don't yet make September 14 safe without overtime."
+      ]
+    ]
+  },
+  {
+    "id": "m0030",
+    "source": "r2_v4_t18",
+    "original": "Good, Tom finally said it out loud: the scope shrinks if overtime stops. Alex, name the first three Falcon features you're cutting, in writing, right now, and tell me whether you accept that without a fight.",
+    "aliases": [
+      "Marcus wants Alex to stop delegating the decision to Tom.",
+      "Alex is being pressed for specific cuts he hasn't yet verified."
+    ],
+    "situation": "Marcus demands three immediate written cuts and an explicit commitment from Alex.",
+    "choices": [
+      [
+        "SMART",
+        "I accept scope must shrink; I can't name three cuts without reviewing the list."
+      ],
+      [
+        "FUNNY",
+        "Yes to cuts, not a guessing game: I'll review the list with Tom now."
+      ],
+      [
+        "BOSS",
+        "Yes, I'll cut scope. I'll review the feature list now and write today's recommendations."
+      ],
+      [
+        "PEERS",
+        "Cuts are necessary; Tom and I'll review the list now, then I'll decide."
+      ]
+    ],
+    "cue": "Three cuts in writing, now. Are you putting your name on them?",
+    "distinction": "Own the work, not a fabricated third item.",
+    "reply": "I'll own the recommendation. I won't invent a third cut to fill space.",
+    "change": "Two confirmed cuts are enough. Will you sign those?",
+    "second": "Yes, I'll document those two and flag remaining risks.",
+    "decoys": [
+      [
+        "m0021",
+        [
+          "in",
+          "now",
+          "on",
+          "writing",
+          "you"
+        ],
+        "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ],
+      [
+        "m0047",
+        [
+          "enough",
+          "two",
+          "you"
+        ],
+        "You can have two backfills eventually. Is that enough for today?",
+        "Thank you. Please confirm two roles, budget, approval date, and recruiting start timing."
+      ]
+    ]
+  },
+  {
+    "id": "m0031",
+    "source": "r2_v4_t20",
+    "original": "Honestly, I can’t give you a real run-rate without checking the hours and costs; any number I invent would be useless. I’ll send the verified figure Friday, but with overtime stopped today, the current demo scope has to shrink.",
+    "aliases": [
+      "Friday's number won't solve today's decision, and the scope problem is real.",
+      "Tom won't invent a run-rate, leaving Alex to act on the known constraints."
+    ],
+    "situation": "Tom cannot verify costs immediately, but confirms the current scope must shrink.",
+    "choices": [
+      [
+        "SMART",
+        "I'll review cuts with Tom now and ask Finance for today's available cost data."
+      ],
+      [
+        "FUNNY",
+        "No invented numbers; I'll get today's available costs and review cuts with Tom now."
+      ],
+      [
+        "BOSS",
+        "I'll own the cut list today and get Finance's available cost data now."
+      ],
+      [
+        "PEERS",
+        "Thanks, Tom. Let's review cuts now; I'll ask Finance for today's available costs."
+      ]
+    ],
+    "cue": "I can't verify the costs. I can tell you the scope won't fit.",
+    "distinction": "Separate the technical conclusion from missing money data.",
+    "reply": "Tom, show us the gap. I'll get the cost figures from Finance.",
+    "change": "Costs are verified. We don't know if scope fits.",
+    "second": "Let's test the remaining work against available hours before committing.",
+    "decoys": [
+      [
+        "m0017",
+        [
+          "scope",
+          "the",
+          "won't",
+          "you"
+        ],
+        "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ],
+      [
+        "m0042",
+        [
+          "are",
+          "we"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0032",
+    "source": "r2_v4_t21",
+    "original": "Two Fridays, no cap, and Tom just confirmed the scope shrinks without overtime, so the line is closed now. One question: what exactly am I supposed to tell the board about a team that can't produce a number in four days?",
+    "aliases": [
+      "Alex needs to own the delay in producing the figures.",
+      "Marcus is asking what leadership should hear, not for another vendor explanation."
+    ],
+    "situation": "Marcus wants an accountable explanation for the missing number and closed overtime line.",
+    "choices": [
+      [
+        "SMART",
+        "Tell them I should've produced the number sooner; I'll get available costs today."
+      ],
+      [
+        "FUNNY",
+        "Tell them I missed the numbers deadline; I'm getting Finance's available costs today."
+      ],
+      [
+        "BOSS",
+        "Tell them I own the gap; I'll get available costs and recommend cuts today."
+      ],
+      [
+        "PEERS",
+        "Tell them I own the gap; I'll get available costs from Finance today."
+      ]
+    ],
+    "cue": "Who failed to bring me that number?",
+    "distinction": "Take responsibility for a missing decision input without unsupported blame.",
+    "reply": "I own the estimate. I should have flagged the missing inputs earlier.",
+    "change": "Who will check the rate, not who forgot it?",
+    "second": "I'll get the applicable rate confirmed by Finance.",
+    "decoys": [
+      [
+        "m0019",
+        [
+          "bring",
+          "me",
+          "that",
+          "to"
+        ],
+        "Effective last night, I've frozen all permanent hiring, so no one is leaving this room with new headcount. If you want to argue that, bring me the numbers showing why permanent headcount beats the overtime you've already burned since April.",
+        "I'll compare two backfills with overtime costs; neither hire is an immediate demo fix."
+      ],
+      [
+        "m0043",
+        [
+          "the",
+          "will"
+        ],
+        "What exactly will the customer lose if those two features come out?",
+        "I don't know the customer impact yet. Dana, who owns confirming it today?"
+      ]
+    ]
+  },
+  {
+    "id": "m0033",
+    "source": "r2_v4_t23",
+    "original": "Cut the nonessential dashboard customization first, then the secondary export workflow; I can’t name more without reviewing the actual feature list. Those cuts still don’t make the full September 14 demo safe at zero overtime.",
+    "aliases": [
+      "Alex now has two defensible reductions to own in writing.",
+      "The cuts are clear, but zero-overtime delivery is still unproven."
+    ],
+    "situation": "Tom has named two concrete cuts but cannot certify the remaining demo scope.",
+    "choices": [
+      [
+        "SMART",
+        "I'll write both cuts today; they don't yet make September 14 safe without overtime."
+      ],
+      [
+        "FUNNY",
+        "I'll put both cuts in writing today; they aren't a magic safety guarantee."
+      ],
+      [
+        "BOSS",
+        "I'll commit both cuts in writing today and flag the remaining September 14 risk."
+      ],
+      [
+        "PEERS",
+        "Thanks, Tom. I'll write both cuts today and make the remaining risk clear."
+      ]
+    ],
+    "cue": "Drop the dashboard and export. I still can't guarantee the rest.",
+    "distinction": "Named candidates do not prove the remainder is feasible.",
+    "reply": "Let's check the remaining flow before promising it, even with both cuts.",
+    "change": "Export is required by the customer. Only the dashboard can go.",
+    "second": "Keep export. Let's check the dashboard cut and reassess the remaining gap.",
+    "decoys": [
+      [
+        "m0034",
+        [
+          "and",
+          "dashboard",
+          "export",
+          "the"
+        ],
+        "Tom named two cuts, so Alex, you're accepting the dashboard customization and the secondary export workflow as the first scope reductions, in writing, effective now. Say yes or no; don't send me back to Tom for the third time.",
+        "Yes. I'll put both cuts in writing now; the remaining demo still needs review."
+      ],
+      [
+        "m0038",
+        [
+          "can",
+          "customer",
+          "the"
+        ],
+        "Can we show the customer Falcon a week earlier instead?",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ]
+    ]
+  },
+  {
+    "id": "m0034",
+    "source": "r2_v4_t24",
+    "original": "Tom named two cuts, so Alex, you're accepting the dashboard customization and the secondary export workflow as the first scope reductions, in writing, effective now. Say yes or no; don't send me back to Tom for the third time.",
+    "aliases": [
+      "Are those two cuts your decision, Alex?",
+      "Put the dashboard and export cuts in writing now."
+    ],
+    "situation": "Marcus is demanding that Alex take ownership of the two cuts Tom identified.",
+    "choices": [
+      [
+        "SMART",
+        "Yes. I'll put both cuts in writing now; the remaining demo still needs review."
+      ],
+      [
+        "FUNNY",
+        "Yes. Two cuts on paper now; that doesn't magically make the remaining scope safe."
+      ],
+      [
+        "BOSS",
+        "Yes, Dana. I'll document both cuts now and review the remaining demo risk."
+      ],
+      [
+        "PEERS",
+        "Yes. I'll document both cuts now, and we'll check the remaining scope together."
+      ]
+    ],
+    "cue": "Tom named two cuts. Do you stand behind them?",
+    "distinction": "Own a recommendation but don't certify unrelated outcomes.",
+    "reply": "Yes, I recommend those cuts. The remaining delivery risk still needs checking.",
+    "change": "Tom withdrew the second cut after checking dependencies.",
+    "second": "I'll revise the recommendation and keep the dependent work in scope.",
+    "decoys": [
+      [
+        "m0035",
+        [
+          "cuts",
+          "named",
+          "two",
+          "you"
+        ],
+        "Alex, stop sending this back to me. Are you committing in writing, today, to the two named scope cuts and a hard overtime cap effective tomorrow?",
+        "Dana, yes to written cuts today; no cap yet. I'll check costs today."
+      ],
+      [
+        "m0042",
+        [
+          "the",
+          "tom"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0035",
+    "source": "r2_v4_t26",
+    "original": "Alex, stop sending this back to me. Are you committing in writing, today, to the two named scope cuts and a hard overtime cap effective tomorrow?",
+    "aliases": [
+      "Will you commit to both today, Alex?",
+      "Stop deferring: can I have those cuts and a cap?"
+    ],
+    "situation": "Dana wants a direct yes or no on both the cuts and an overtime cap.",
+    "choices": [
+      [
+        "BOSS",
+        "Dana, yes to written cuts today; no cap yet. I'll check costs today."
+      ],
+      [
+        "SMART",
+        "Cuts yes, in writing today; cap no, until I check costs today."
+      ],
+      [
+        "FUNNY",
+        "Two cuts, yes; a cap I'd be guessing at, no. I'll check costs today."
+      ],
+      [
+        "PEERS",
+        "Yes to both cuts today; no cap until I check costs. I'll start today."
+      ]
+    ],
+    "cue": "Yes or no on the cuts and the cap?",
+    "distinction": "A bundled question may need two different answers.",
+    "reply": "Yes to the cuts. No to an unverified overtime cap.",
+    "change": "I removed the cap. Is that a yes to both cuts?",
+    "second": "Yes to both cuts. Let's document what remains.",
+    "decoys": [
+      [
+        "m0034",
+        [
+          "and",
+          "cuts",
+          "no",
+          "or",
+          "the",
+          "yes"
+        ],
+        "Tom named two cuts, so Alex, you're accepting the dashboard customization and the secondary export workflow as the first scope reductions, in writing, effective now. Say yes or no; don't send me back to Tom for the third time.",
+        "Yes. I'll put both cuts in writing now; the remaining demo still needs review."
+      ],
+      [
+        "m0021",
+        [
+          "a",
+          "cap",
+          "i",
+          "is",
+          "that"
+        ],
+        "Friday is too late, Alex. You set a hard dollar cap on that overtime, in writing, effective tomorrow, or I close this line item now.",
+        "I'll pause new overtime approvals, verify costs today, and propose tomorrow's cap."
+      ]
+    ]
+  },
+  {
+    "id": "m0036",
+    "source": "r2_v4_t27",
+    "original": "Putting the two named cuts in writing today is the right move, Alex, and I'd add one thing: tie the interim overtime number to the reduced scope so it's a cap Dana can actually approve. If September 14 stays protected that way, Falcon goes to maintenance mode afterward and Q4 capacity comes to my group first.",
+    "aliases": [
+      "Cut scope, cap overtime, and give my team priority after the demo.",
+      "Let's protect September 14, then move Falcon to maintenance and fund my roadmap."
+    ],
+    "situation": "Priya supports the cuts but tries to attach a post-demo maintenance commitment and Q4 priority.",
+    "choices": [
+      [
+        "PEERS",
+        "Priya, I'll document both cuts today. Let's review Falcon's obligations before deciding Q4 priority."
+      ],
+      [
+        "SMART",
+        "I'll document both cuts today. No maintenance commitment; Falcon's post-demo obligations need review."
+      ],
+      [
+        "FUNNY",
+        "I'll write up both cuts today; let's not put Falcon into retirement prematurely."
+      ],
+      [
+        "BOSS",
+        "Dana, I'll document both cuts today. Don't allocate Q4 capacity before reviewing Falcon's obligations."
+      ]
+    ],
+    "cue": "If we cut both, can I count on your team next quarter?",
+    "distinction": "Avoid an implied transfer through agreement on scope.",
+    "reply": "The cuts don't settle next quarter. Let's review maintenance demand first.",
+    "change": "I'm asking for one review meeting, not your team.",
+    "second": "Yes. Let's schedule a review and bring both teams' workload estimates.",
+    "decoys": [
+      [
+        "m0003",
+        [
+          "can",
+          "cut",
+          "on"
+        ],
+        "Then we're moving on. What can you cut from Falcon before September 14?",
+        "I'll bring you validated cuts today, starting with nonessential polish and features."
+      ],
+      [
+        "m0004",
+        [
+          "asking",
+          "for"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ]
+    ]
+  },
+  {
+    "id": "m0037",
+    "source": "r2_v4_t29",
+    "original": "Fine, keep dodging the cap, but the line stays closed and the two cuts stand; the only thing left on the table is Q4 backfill, so tell me the written criteria you'd be judged against after September 14.",
+    "aliases": [
+      "What evidence should determine whether Falcon gets Q4 backfill?",
+      "Give me the measures you'll use after September 14."
+    ],
+    "situation": "With overtime closed, Marcus wants concrete criteria for a post-demo backfill decision.",
+    "choices": [
+      [
+        "SMART",
+        "Compare post-demo workload, staffing gap, overtime, costs, and alternatives; Dana decides two backfills Friday."
+      ],
+      [
+        "FUNNY",
+        "No crystal ball: compare workload, staffing gap, overtime, costs, and alternatives after the demo."
+      ],
+      [
+        "BOSS",
+        "Dana, decide two backfills Friday after the demo using workload, overtime, costs, and alternatives."
+      ],
+      [
+        "PEERS",
+        "Compare both teams' obligations, staffing gaps, costs, and alternatives; Dana decides after the demo."
+      ]
+    ],
+    "cue": "What exactly should trigger a backfill after the demo?",
+    "distinction": "Choose observable criteria, not a self-defeating condition.",
+    "reply": "Compare backlog, support load and available hours with and without each hire.",
+    "change": "Who will decide, rather than what they'll measure?",
+    "second": "Dana, can you own the decision with Finance reviewing the cost?",
+    "decoys": [
+      [
+        "m0017",
+        [
+          "a",
+          "demo",
+          "the",
+          "what"
+        ],
+        "Marcus, hold the freeze. Alex, since you won't give a dollar figure, what Falcon demo scope comes out today?",
+        "I can't name defensible cuts yet. Tom and I'll recommend deferrals today."
+      ],
+      [
+        "m0043",
+        [
+          "what",
+          "will"
+        ],
+        "What exactly will the customer lose if those two features come out?",
+        "I don't know the customer impact yet. Dana, who owns confirming it today?"
+      ]
+    ]
+  },
+  {
+    "id": "m0038",
+    "source": "gap",
+    "original": "Can we show the customer Falcon a week earlier instead?",
+    "aliases": [
+      "Move the customer demo up one week.",
+      "Why can't the customer see it earlier?"
+    ],
+    "situation": "Dana proposes an earlier customer demo.",
+    "choices": [
+      [
+        "BOSS",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ],
+      [
+        "SMART",
+        "No. September 14 stays; an earlier customer demo needs a separate feasibility review."
+      ],
+      [
+        "FUNNY",
+        "I'd rather move the slides than the customer date. September 14 stays."
+      ],
+      [
+        "PEERS",
+        "I won't move the customer demo earlier. Let's check what we can show internally."
+      ]
+    ],
+    "cue": "Can the customer see the demo a week sooner?",
+    "distinction": "Protect September 14. A preview to a customer is still external.",
+    "reply": "Keep September 14 for the customer. Let's review progress internally next week.",
+    "change": "Can just our team review progress sooner?",
+    "second": "Yes, an internal review works. The customer date stays September 14.",
+    "decoys": [
+      [
+        "m0044",
+        [
+          "demo",
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "m0047",
+        [
+          "can"
+        ],
+        "You can have two backfills eventually. Is that enough for today?",
+        "Thank you. Please confirm two roles, budget, approval date, and recruiting start timing."
+      ]
+    ]
+  },
+  {
+    "id": "m0039",
+    "source": "gap",
+    "original": "Commit to a complete internal demo next Friday, and we'll keep September 14.",
+    "aliases": [
+      "Show leadership the whole demo next Friday.",
+      "An internal demo isn't the same as moving the customer date, right?"
+    ],
+    "situation": "An internal milestone becomes a disguised delivery deadline.",
+    "choices": [
+      [
+        "SMART",
+        "I can offer a readiness check, not a complete demo, pending the team's assessment."
+      ],
+      [
+        "FUNNY",
+        "A readiness check can show the dashboard; it shouldn't become the finish line."
+      ],
+      [
+        "BOSS",
+        "I'll propose a feasible readiness check today. I can't commit to a complete demo."
+      ],
+      [
+        "PEERS",
+        "Let's agree what the team can show internally without creating another delivery deadline."
+      ]
+    ],
+    "cue": "It's internal, but everything must be customer-ready by then.",
+    "distinction": "Recognize a disguised acceleration despite the label.",
+    "reply": "Let's review progress internally without moving customer readiness ahead of September 14.",
+    "change": "Only a rough internal sketch is expected.",
+    "second": "A rough sketch works. I'll label what isn't ready yet.",
+    "decoys": [
+      [
+        "m0038",
+        [
+          "customer"
+        ],
+        "Can we show the customer Falcon a week earlier instead?",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ],
+      [
+        "m0051",
+        [
+          "is"
+        ],
+        "Who is accountable for bringing Falcon's overtime down?",
+        "I am. I'll verify the run-rate today and recommend scope changes to reduce it."
+      ]
+    ]
+  },
+  {
+    "id": "m0040",
+    "source": "gap",
+    "original": "Two engineers left on your watch. Why should we trust you with replacements?",
+    "aliases": [
+      "What did you do to keep those engineers?",
+      "Why won't two more people leave?"
+    ],
+    "situation": "Dana challenges Alex's management after the March departures.",
+    "choices": [
+      [
+        "BOSS",
+        "I'm accountable. I'll bring a workload and retention plan alongside the backfill request."
+      ],
+      [
+        "SMART",
+        "I own retention and workload. I can't guarantee departures won't recur; overtime needs action."
+      ],
+      [
+        "FUNNY",
+        "Two empty chairs aren't a retention strategy. I own improving the workload."
+      ],
+      [
+        "PEERS",
+        "I own my part in retention. The team also needs a sustainable workload."
+      ]
+    ],
+    "cue": "You lost two people in March. Why didn't you manage better?",
+    "distinction": "Own replanning without inventing the reason for departures.",
+    "reply": "I own the replan. Two vacancies remain and overtime has doubled.",
+    "change": "Did the two people leave because of overtime?",
+    "second": "I don't know their reasons. I can speak to the workload now.",
+    "decoys": [
+      [
+        "m0012",
+        [
+          "in",
+          "two",
+          "you"
+        ],
+        "Alex, if I put one backfill and two contractors in Monday, what Falcon demo scope do you cut today?",
+        "I'd cut nonessential polish first. I'll confirm specific deferrals and risks with Tom today."
+      ],
+      [
+        "m0049",
+        [
+          "overtime",
+          "the"
+        ],
+        "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ]
+    ]
+  },
+  {
+    "id": "m0041",
+    "source": "gap",
+    "original": "If the vendor was late, why didn't your plan have enough contingency?",
+    "aliases": [
+      "Didn't you anticipate a vendor delay?",
+      "Isn't the late API your planning failure?"
+    ],
+    "situation": "Marcus challenges the contingency rather than the cause of delay.",
+    "choices": [
+      [
+        "BOSS",
+        "I'm accountable for the plan. I'll review the contingency and recommend scope changes today."
+      ],
+      [
+        "SMART",
+        "I'll review the contingency against the actual delay. Today we need a scope decision."
+      ],
+      [
+        "FUNNY",
+        "The calendar didn't contain a spare three weeks. I'll review our contingency assumptions."
+      ],
+      [
+        "PEERS",
+        "I'll own the planning review; let's also agree what work the team can defer."
+      ]
+    ],
+    "cue": "Forget who's late. Where was your fallback?",
+    "distinction": "Move from cause to contingency. Don't invent a past plan.",
+    "reply": "I can't point to a verified fallback. Let's define minimum scope now.",
+    "change": "What caused the delay in the first place?",
+    "second": "The vendor API arrived late, putting Falcon three weeks behind.",
+    "decoys": [
+      [
+        "m0040",
+        [
+          "your"
+        ],
+        "Two engineers left on your watch. Why should we trust you with replacements?",
+        "I'm accountable. I'll bring a workload and retention plan alongside the backfill request."
+      ],
+      [
+        "m0044",
+        [
+          "the"
+        ],
+        "What's the financial exposure if the September 14 demo fails?",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ]
+    ]
+  },
+  {
+    "id": "m0042",
+    "source": "gap",
+    "original": "Tom, are we hiding serious quality problems from the customer?",
+    "aliases": [
+      "Is Falcon's code safe enough to demonstrate?",
+      "What corners has the team cut?"
+    ],
+    "situation": "Tom is asked directly about quality.",
+    "choices": [
+      [
+        "PEERS",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ],
+      [
+        "SMART",
+        "Tom, please describe the risks. I'll own the decision and customer escalation."
+      ],
+      [
+        "FUNNY",
+        "Tom, give us the unvarnished version. I'll handle what we do with it."
+      ],
+      [
+        "BOSS",
+        "Tom should answer directly. I'll bring you the resulting quality decisions and risks today."
+      ]
+    ],
+    "cue": "Tom, would you personally sign off on quality?",
+    "distinction": "Do not answer as Tom. Make room for his evidence.",
+    "reply": "Tom, please give your assessment. I'll take responsibility for the decision.",
+    "change": "Alex, will you personally guarantee quality today?",
+    "second": "No. I need the test results before making that commitment.",
+    "decoys": [
+      [
+        "m0048",
+        [
+          "tom",
+          "you"
+        ],
+        "I'll fund a contractor if you permanently transfer Tom to Priya's team.",
+        "I don't agree to Tom's transfer. Can we evaluate a contractor without that condition?"
+      ],
+      [
+        "m0012",
+        [
+          "alex",
+          "today",
+          "you"
+        ],
+        "Alex, if I put one backfill and two contractors in Monday, what Falcon demo scope do you cut today?",
+        "I'd cut nonessential polish first. I'll confirm specific deferrals and risks with Tom today."
+      ]
+    ]
+  },
+  {
+    "id": "m0043",
+    "source": "gap",
+    "original": "What exactly will the customer lose if those two features come out?",
+    "aliases": [
+      "Can the customer still use the demo without those features?",
+      "Who has confirmed those deferrals are acceptable?"
+    ],
+    "situation": "Dana tests the proposed dashboard and export cuts.",
+    "choices": [
+      [
+        "SMART",
+        "I don't know the customer impact yet. Dana, who owns confirming it today?"
+      ],
+      [
+        "FUNNY",
+        "I'd rather check with the customer owner than demo our assumptions. Who owns that?"
+      ],
+      [
+        "BOSS",
+        "Impact isn't confirmed. I'll document both cuts and get an assigned customer owner today."
+      ],
+      [
+        "PEERS",
+        "Engineering has identified two candidates; let's check customer impact before calling them safe."
+      ]
+    ],
+    "cue": "Does the customer need those dashboard and export features?",
+    "distinction": "A proposed cut isn't proof that a feature is optional.",
+    "reply": "Let's check the acceptance criteria before dropping either feature.",
+    "change": "The customer confirmed both are optional.",
+    "second": "Then I recommend deferring both and checking the remaining dependencies.",
+    "decoys": [
+      [
+        "m0038",
+        [
+          "customer",
+          "the"
+        ],
+        "Can we show the customer Falcon a week earlier instead?",
+        "I don't agree to an earlier customer demo. I'll prepare a progress update instead."
+      ],
+      [
+        "m0042",
+        [
+          "are",
+          "customer",
+          "the"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0044",
+    "source": "gap",
+    "original": "What's the financial exposure if the September 14 demo fails?",
+    "aliases": [
+      "Put a dollar value on missing the demo.",
+      "How much revenue is actually at risk?"
+    ],
+    "situation": "Marcus asks for an unverified customer-loss figure.",
+    "choices": [
+      [
+        "SMART",
+        "I lack that figure. Dana, who owns customer exposure? I'll follow up today."
+      ],
+      [
+        "FUNNY",
+        "I won't price a customer risk with a guess. Who can verify the exposure?"
+      ],
+      [
+        "BOSS",
+        "I don't know the dollar exposure. I'll identify its owner and return today."
+      ],
+      [
+        "PEERS",
+        "I don't have that number. Let's get the customer owner and Finance together today."
+      ]
+    ],
+    "cue": "How much revenue will we lose if this slips?",
+    "distinction": "No dollar exposure is in the supplied facts.",
+    "reply": "I don't have a verified amount. I'll check the contract with Finance.",
+    "change": "I'm asking how far behind we are, not the dollar impact.",
+    "second": "We're three weeks behind following the late vendor API.",
+    "decoys": [
+      [
+        "m0043",
+        [
+          "if",
+          "lose",
+          "will"
+        ],
+        "What exactly will the customer lose if those two features come out?",
+        "I don't know the customer impact yet. Dana, who owns confirming it today?"
+      ],
+      [
+        "m0042",
+        [
+          "are",
+          "the",
+          "we"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0045",
+    "source": "gap",
+    "original": "Prove the backfills pay for themselves before I'll approve them.",
+    "aliases": [
+      "Show me savings equal to two salaries first.",
+      "Why approve hires without demonstrated savings?"
+    ],
+    "situation": "Marcus sets a potentially impossible approval test.",
+    "choices": [
+      [
+        "BOSS",
+        "I'll bring the cost comparison. Can we agree today on decision criteria and timing?"
+      ],
+      [
+        "SMART",
+        "Can we compare backfill costs against overtime, delivery risk, and realistic alternatives instead?"
+      ],
+      [
+        "FUNNY",
+        "I'd like the math checked before the hires are expected to repay themselves."
+      ],
+      [
+        "PEERS",
+        "Let's compare the alternatives on the same assumptions, including their risks and timing."
+      ]
+    ],
+    "cue": "Show me overtime falling first. Then I'll consider the people.",
+    "distinction": "Test whether the condition requires the resource being withheld.",
+    "reply": "Can we compare workload with and without the hires before setting that condition?",
+    "change": "Show me current overtime first. Then we'll discuss hiring.",
+    "second": "It's doubled since April. I'll bring the underlying hours for comparison.",
+    "decoys": [
+      [
+        "m0004",
+        [
+          "first",
+          "me",
+          "the"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ],
+      [
+        "m0004",
+        [
+          "first",
+          "me"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ]
+    ]
+  },
+  {
+    "id": "m0046",
+    "source": "gap",
+    "original": "I'll release two backfills once Falcon proves it can deliver without them.",
+    "aliases": [
+      "Earn the hires by hitting the demo first.",
+      "Demonstrate delivery before we discuss replacements."
+    ],
+    "situation": "Dana conditions backfills on delivery without backfills.",
+    "choices": [
+      [
+        "BOSS",
+        "Please set approval criteria and a decision date now for both backfills."
+      ],
+      [
+        "SMART",
+        "Delivery doesn't prove sustainable capacity. What criteria and decision date apply to both backfills?"
+      ],
+      [
+        "FUNNY",
+        "That makes the backfills audition after the show. Can we set criteria now?"
+      ],
+      [
+        "PEERS",
+        "Can we assess sustained capacity alongside delivery, with a decision date for both roles?"
+      ]
+    ],
+    "cue": "Deliver everything with this team and you've earned the replacements.",
+    "distinction": "Separate proof of delivery from sustainable staffing.",
+    "reply": "One demo won't establish sustainable capacity. Let's review the continuing workload separately.",
+    "change": "Deliver a smaller demo and we'll review workload independently.",
+    "second": "Let's agree the smaller scope and put that workload review on the calendar.",
+    "decoys": [
+      [
+        "m0040",
+        [
+          "replacements",
+          "with"
+        ],
+        "Two engineers left on your watch. Why should we trust you with replacements?",
+        "I'm accountable. I'll bring a workload and retention plan alongside the backfill request."
+      ],
+      [
+        "m0039",
+        [
+          "a",
+          "and",
+          "demo",
+          "we'll"
+        ],
+        "Commit to a complete internal demo next Friday, and we'll keep September 14.",
+        "I can offer a readiness check, not a complete demo, pending the team's assessment."
+      ]
+    ]
+  },
+  {
+    "id": "m0047",
+    "source": "gap",
+    "original": "You can have two backfills eventually. Is that enough for today?",
+    "aliases": [
+      "Consider both replacement roles agreed in principle.",
+      "I'm supportive of backfills when budget permits."
+    ],
+    "situation": "Dana offers a vague commitment.",
+    "choices": [
+      [
+        "BOSS",
+        "Thank you. Please confirm two roles, budget, approval date, and recruiting start timing."
+      ],
+      [
+        "SMART",
+        "Thank you. Are both roles approved, budget reserved, and when can recruiting start?"
+      ],
+      [
+        "FUNNY",
+        "That's encouraging. Can we give 'eventually' an approval date and a recruiting start?"
+      ],
+      [
+        "PEERS",
+        "That's helpful. Can we clarify the two roles, funding, and when recruiting starts?"
+      ]
+    ],
+    "cue": "I'll take care of the hiring later. Good enough?",
+    "distinction": "Clarify authority, date and criteria without claiming agreement.",
+    "reply": "Can we name who decides, when, and whether both slots are reserved?",
+    "change": "Both positions are approved. Only the start dates remain open.",
+    "second": "Thanks. When can each person start, and what interim coverage is available?",
+    "decoys": [
+      [
+        "m0045",
+        [
+          "i'll",
+          "the"
+        ],
+        "Prove the backfills pay for themselves before I'll approve them.",
+        "I'll bring the cost comparison. Can we agree today on decision criteria and timing?"
+      ],
+      [
+        "m0042",
+        [
+          "are",
+          "the"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0048",
+    "source": "gap",
+    "original": "I'll fund a contractor if you permanently transfer Tom to Priya's team.",
+    "aliases": [
+      "The contractor comes with Tom's transfer.",
+      "Give Priya a senior engineer and I'll fund Falcon's bridge."
+    ],
+    "situation": "Temporary relief is tied to losing a critical engineer.",
+    "choices": [
+      [
+        "BOSS",
+        "I don't agree to Tom's transfer. Can we evaluate a contractor without that condition?"
+      ],
+      [
+        "SMART",
+        "I can't accept that transfer. Let's assess contractor tasks, supervision, timing, and cost separately."
+      ],
+      [
+        "FUNNY",
+        "Trading our senior engineer for onboarding doesn't sound like relief. Let's assess alternatives."
+      ],
+      [
+        "PEERS",
+        "Priya's need is real, but transferring Tom isn't a viable condition for Falcon's relief."
+      ]
+    ],
+    "cue": "You can borrow two juniors if Tom joins us instead.",
+    "distinction": "Headcount is not interchangeable with expertise.",
+    "reply": "Losing Tom may cost more than we gain. Let's compare responsibilities first.",
+    "change": "Tom stays with you and the juniors have their own supervisor.",
+    "second": "That helps. Let's identify tasks they can finish before the demo.",
+    "decoys": [
+      [
+        "m0047",
+        [
+          "can",
+          "two",
+          "you"
+        ],
+        "You can have two backfills eventually. Is that enough for today?",
+        "Thank you. Please confirm two roles, budget, approval date, and recruiting start timing."
+      ],
+      [
+        "m0042",
+        [
+          "the",
+          "tom"
+        ],
+        "Tom, are we hiding serious quality problems from the customer?",
+        "Tom, please be candid. I'll take responsibility for the management response."
+      ]
+    ]
+  },
+  {
+    "id": "m0049",
+    "source": "gap",
+    "original": "The contractor starts Monday. Can you guarantee they reduce overtime immediately?",
+    "aliases": [
+      "Surely a contractor means less overtime from day one?",
+      "How much overtime will one contractor save next week?"
+    ],
+    "situation": "Dana asks Alex to guarantee unvalidated bridge savings.",
+    "choices": [
+      [
+        "SMART",
+        "Not yet. We'll assess bounded tasks and supervision first, then estimate the impact."
+      ],
+      [
+        "FUNNY",
+        "Monday comes with onboarding, not magic. I'll assess tasks and overtime impact."
+      ],
+      [
+        "BOSS",
+        "I can't guarantee immediate savings. I'll assess tasks, supervision, and costs today."
+      ],
+      [
+        "PEERS",
+        "Let's check what they can take on without adding more supervision than they save."
+      ]
+    ],
+    "cue": "Promise me this bridge pays for itself.",
+    "distinction": "No savings guarantee without fees and avoided hours.",
+    "reply": "I can't promise that. Let's compare fees, onboarding and overtime avoided.",
+    "change": "Promise me you'll check whether it pays for itself.",
+    "second": "Yes. I'll compare the full costs with the overtime we could avoid.",
+    "decoys": [
+      [
+        "m0004",
+        [
+          "for",
+          "me"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ],
+      [
+        "m0004",
+        [
+          "for",
+          "it",
+          "me"
+        ],
+        "Priya is asking for the exact same headcount, so tell me why Falcon gets it first.",
+        "Falcon has a fixed customer demo and two unfilled departures; Priya's work matters too."
+      ]
+    ]
+  },
+  {
+    "id": "m0050",
+    "source": "gap",
+    "original": "Priya says Falcon is just catching up. Why prioritize it over new revenue?",
+    "aliases": [
+      "Why should existing work beat Priya's growth plans?",
+      "Doesn't Priya's roadmap offer more value?"
+    ],
+    "situation": "Dana invites Alex to diminish Priya's work.",
+    "choices": [
+      [
+        "BOSS",
+        "Dana, compare both cases. I'm requesting two Falcon backfills and immediate demo relief."
+      ],
+      [
+        "SMART",
+        "Priya's revenue case matters. Falcon has a fixed customer date and sustained capacity gap."
+      ],
+      [
+        "FUNNY",
+        "Both roadmaps matter; unfortunately, they didn't bring their own engineers."
+      ],
+      [
+        "PEERS",
+        "Priya's request deserves consideration. Falcon also needs two backfills and a near-term bridge."
+      ]
+    ],
+    "cue": "Wouldn't you agree Priya's work matters less?",
+    "distinction": "Refuse a personal contest. Offer a decision method.",
+    "reply": "Let's compare customer deadlines and business risks rather than rank the teams.",
+    "change": "Priya wants help comparing both deadlines. Will you join?",
+    "second": "Yes. I'll bring Falcon's fixed date and current capacity gap.",
+    "decoys": [
+      [
+        "m0048",
+        [
+          "priya's",
+          "you"
+        ],
+        "I'll fund a contractor if you permanently transfer Tom to Priya's team.",
+        "I don't agree to Tom's transfer. Can we evaluate a contractor without that condition?"
+      ],
+      [
+        "m0007",
+        [
+          "both",
+          "will",
+          "you"
+        ],
+        "Marcus, freeze both slots until Q4. Alex, name the exact overtime dollars you will take out Monday if I give you short-term contractor relief.",
+        "I don't have a defensible figure. I'll pause nonessential work and calculate savings today."
+      ]
+    ]
+  },
+  {
+    "id": "m0051",
+    "source": "gap",
+    "original": "Who is accountable for bringing Falcon's overtime down?",
+    "aliases": [
+      "Are you taking responsibility for the overtime spike?",
+      "What will you personally do about overtime?"
+    ],
+    "situation": "Marcus challenges ownership of the overtime.",
+    "choices": [
+      [
+        "BOSS",
+        "I am. I'll verify the run-rate today and recommend scope changes to reduce it."
+      ],
+      [
+        "SMART",
+        "I am. I'll verify spend today and recommend work to stop or defer."
+      ],
+      [
+        "FUNNY",
+        "That's mine to manage, not the spreadsheet's. I'll verify spend and propose deferrals."
+      ],
+      [
+        "PEERS",
+        "I own it. I'll work with the team today on what we can stop."
+      ]
+    ],
+    "cue": "Who's responsible for all this overtime?",
+    "distinction": "Own the response without assuming sole causal blame.",
+    "reply": "I own the workload plan. Let's separate staffing gaps from decisions I control.",
+    "change": "Who's authorized to approve overtime next week?",
+    "second": "I don't have that authority confirmed. Dana, who can approve it?",
+    "decoys": [
+      [
+        "m0019",
+        [
+          "all",
+          "overtime",
+          "this"
+        ],
+        "Effective last night, I've frozen all permanent hiring, so no one is leaving this room with new headcount. If you want to argue that, bring me the numbers showing why permanent headcount beats the overtime you've already burned since April.",
+        "I'll compare two backfills with overtime costs; neither hire is an immediate demo fix."
+      ],
+      [
+        "m0039",
+        [
+          "next",
+          "to"
+        ],
+        "Commit to a complete internal demo next Friday, and we'll keep September 14.",
+        "I can offer a readiness check, not a complete demo, pending the team's assessment."
+      ]
+    ]
+  }
+]

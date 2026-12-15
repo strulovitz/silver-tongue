@@ -2,7 +2,9 @@
 
 Deviations from the Bible approved by Nir, with the reason.
 
-None yet.
+2026-12-15: Standing instruction from Nir: back up all substantive Silver Tongue work to GitHub at each checkpoint, including reading notes, restart documents, drafts and generated editions. This is explicit standing permission to commit and push intended project files by name. Exclude credentials, private personal details, financial and identity records, real events, tester details and other confidential material. Do not upload raw logs or caches as substitutes for reviewed records. Website publication is a separate decision.
+
+2026-12-15: Keep chat replies within one screen and pause after each long-answer part. Nir manually selects Astra for architecture and creative work, DeepSeek for routine work, Kimi for intermediate integration. Always close out hardware tasks with clear restoration and unplugging instructions. App, creative and teaching work must be planned together. Nir wants GitHub/APK first and declines further ID submissions.
 
 2026-12-14: Nir approved trying practical prompt or retry-instruction changes directly, without an architect hand-off, when he explicitly requests the change. The builder must explain any genuine catastrophic risk instead of silently refusing. This does not authorize autonomous prompt rewrites without Nir's direction. First requested change: when a model exceeds a word limit, retry with a safety margin (13 words for a 14-word limit) instead of merely repeating the maximum.
 
