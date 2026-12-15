@@ -1,0 +1,13 @@
+Create a single six-second 16:9 animated comic shot, 24 fps. Use the supplied clean illustration as frame one if available. Keep the important action in the central area for a separate vertical edit.
+
+STYLE: a full-color comic page. The characters are drawn in classic Franco-Belgian bande dessinée style: clean black outlines of even weight, flat bright colors, simple expressive cartoon faces, slightly exaggerated proportions. The backgrounds are painted in detailed anime cyberpunk style: a night city on a mountainside above a sea port, rain-wet streets, glowing neon signs, deep layered perspective, cinematic light. Panels are separated by clean white gutters. Speech balloons are white with black outlines and clear capital lettering.
+
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks.
+
+Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+
+A visual calculation, not a real flight. A vacant enormous cream first-class seat occupies the right half of a luxurious cabin. Its silver tray carries a ridiculously tiny unbranded packet of peanuts. On the left the cabin window becomes a round portal onto a tabletop map with a thread linking ports around the world. Tiny Nir puts two miniature economy seats on the map. Q4 points a magnifying glass at one peanut. The magnifying glass reveals a honeycomb of ordinary rooms, each PC working on a different leaf of one book, the leaves rejoining at the spine. Make the peanut the pivot, never a joke about the work. A warm farce with precise scale.
+
+For film, adapt the page as one continuous composition. Remove all title strips, page numbers, captions, balloons, gutters and text except the IDF shirt print. No added people, face changes, mouth movements, lip sync or new props. Preserve graphic outlines and painterly lighting.
+
+Begin on the vacant seat. Shift focus to the tray as Q4 slides the magnifier over a single peanut. Inside the glass the little rooms illuminate in succession and their pages align. End on one white page filling the lens.
