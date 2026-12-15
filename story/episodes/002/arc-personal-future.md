@@ -59,8 +59,8 @@ Crystal Balls asked what the world might do next. Silver Tongue lets you rehears
 
 ## 12. Come With Me If You Want to Live
 
-At a crossroads, Nir sits on a 1991 Harley-Davidson FLSTF Fat Boy, dark sunglasses on, his girlfriend hugging him from behind. The couple who dreamed of travelling in picture 1 are finally on the road together. He looks straight at the reader.<br>
-Close-up across the bottom: the same street reflected in both lenses. On the left, the last window goes dark beneath the Cloud. On the right, one amber window lights another until the whole street glows in a honeycomb. One ordinary kitchen window is recognisably the same in both futures.
+One wide, eye-level picture. Nir sits on a stationary 1991 Harley-Davidson FLSTF Fat Boy in a black leather jacket and plain dark sunglasses. His girlfriend sits behind him, her arms wrapped around him, her cheek against his shoulder. Show the whole motorcycle and both faces at natural adult proportions.<br>
+He looks straight at the reader. His expression is calm. In picture 1 we saw the life he wants with her. Now we see exactly who he stands to lose.
 
 **Nir:** “HASTA LA VISTA OR NO PROBLEMO?”
 
@@ -68,11 +68,15 @@ Close-up across the bottom: the same street reflected in both lenses. On the lef
 
 ### Under the picture — Nir's closing argument
 
-> See that kitchen window? It's yours.
+> See the woman holding on to me? You've got somebody you love, too.
 >
-> I believe this is our last chance. Leave the future of AI to a handful of giants and we all die. Put that power in our own homes, work together, and we can all live.
+> I believe we have months. If I'm right about where Big AI is taking us and we do nothing, we all die. That includes the two of us on this motorcycle. I have no Plan B.
 >
-> Start with a conversation you want to get right. When testing opens, try Silver Tongue. That's how an app you want gets closer to Google Play. The computer that rehearses with you can also do a share of a bigger job, if you choose to join the Hive. Now imagine a million kitchens like yours.
+> When testing opens, try Silver Tongue if you want it on Google Play. Run AI on your own computer. Join that computer to others in the Hive. That's how we can take the power to decide our future out of the hands of a few companies.
+>
+> I'm doing this for the woman I love. Do it for the people you love.
+>
+> **NO FATE BUT WHAT WE MAKE. RIGHT NOW.**
 
 Keep the approved domino words as the transition out of picture 11, so the reader's choice gets the last word in 12: “I don't have to be strong enough to knock down the last domino. I only have to be strong enough to tip the first one.”
 
@@ -108,8 +112,8 @@ For Second Opinion, let readers trace two possible paths to the same symptom. Bl
 
 **11–12.** The date is an imagined use case. The reader should recognise the spy fantasy before the reveal. Silver Tongue's extra trick is the rehearsal BEFORE the whisper. A simulation plays several sides; a coach compares paths. The planned phone display offers four lines. The human chooses, including silence. Use a date, a raise and the peer group; do not promise a romantic outcome. First show how a person could benefit, then return to the fight against concentrated power. Keep fighting fire with fire, the atheist on a mission from God, and the silver bullet and vampire in Nir's voice. The real tests that evening were components, not a finished live demonstration. Google consumed the morning, verification was pending, and the new request arrived December 15. Preserve GitHub/APK first and zero of twelve at the December 14 checkpoint.
 
-The computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. In picture 11 recall the five steps: phone, home AI, one Hive, cooperating Hives, concentrated power falling. Let picture 12 show just the choice. Nir regards this as the greatest favour he can offer the reader. He does not need their approval. He is going ahead either way.
+The computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. In picture 11 recall the five steps: phone, home AI, one Hive, cooperating Hives, concentrated power falling. In 12 the couple shares everyone's fate. Nir stays calm because his instinct is to face a problem and look for a solution. This is the solution he has. His urgency and timeline are his stated conviction, not a verified forecast. He isn't asking for approval or a personal favour.
 
-Picture 12 is an original still comic tribute to Terminator 2. Keep Nir recognisable as himself. Dark glasses, leather jacket over his olive shirt, chrome, a short shotgun as a background movie prop, open country, no identifiable city. Her embrace is the emotional centre. No album reference or inside joke. No threat directed at the viewer: both people on the motorcycle share the reader's fate. Place “Hasta la vista” over the dark reflection and “No problemo?” over the lit one in a single balloon. Preserve the reader's ability to shape events as in 14 Peaks.
+Picture 12 is an original still comic tribute to Terminator 2. Keep Nir recognisable as himself. Dark glasses, leather jacket over his olive shirt, chrome, a short shotgun as a background movie prop, open country, no identifiable city. Her embrace is the emotional centre. No lens imagery, inset, caricature, enlarged heads, album reference or inside joke. Both balloons belong to Nir. The final line beneath the picture ends on RIGHT NOW.
 
 Throughout the album, use Haifa where the location tells us something. In every other picture choose the setting that makes the human question or invention obvious to a stranger. No automatic skyline or recurring tourist landmarks in the art prompts.
