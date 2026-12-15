@@ -1,6 +1,6 @@
 # Silver Tongue — resume here after the December 15 reading session
 
-December 14 interview complete. Read story/log/2026-12-14.md. Nir adopted the exact domino closing line in answer 8. Next: ask for permission to prepare the episode 002 comic brief unless already granted. Do not restart the interview.
+December 14 interview complete. Read story/log/2026-12-14.md. Nir adopted the exact domino closing line in answer 8. Episode 002 creative brief drafted at story/episodes/002/creative-brief.md. Next: get Nir's direction on the brief before writing the panel script. Do not restart the interview.
 
 ## Working agreement
 
