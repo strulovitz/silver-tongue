@@ -59,18 +59,22 @@ Crystal Balls asked what the world might do next. Silver Tongue lets you rehears
 
 ## 12. Come With Me If You Want to Live
 
-Last train out of Haifa. From the platform we see Nir and the woman he loves through a carriage window, on the very same bench as picture 1. One door is still open. In its glass the reader sees their own reflection. The departure board reads NOW.<br>
-The reader knows what Nir wants time to live for. What do they want time for? Silver Tongue offers them a say in tomorrow's conversation. The Hive is his bid to make sure they have a tomorrow. The last door is closing.
+At a crossroads, Nir sits on a 1991 Harley-Davidson FLSTF Fat Boy, dark sunglasses on, his girlfriend hugging him from behind. The couple who dreamed of travelling in picture 1 are finally on the road together. He looks straight at the reader.<br>
+Close-up across the bottom: the same street reflected in both lenses. On the left, the last window goes dark beneath the Cloud. On the right, one amber window lights another until the whole street glows in a honeycomb. One ordinary kitchen window is recognisably the same in both futures.
 
-## The offer, in Nir's voice, before the dominoes
+**Nir:** “HASTA LA VISTA OR NO PROBLEMO?”
 
-> If you want this app on Google Play, testing it is a favour you do yourself. You're the one going into that interview. You're the one going on that date. And when you go home, I want the machine that did the thinking to go home with you.
+**Nir:** “YOU CHOOSE. NOW.”
+
+### Under the picture — Nir's closing argument
+
+> See that kitchen window? It's yours.
 >
-> I showed you what I want to live for. You know what yours is. Get on.
+> I believe this is our last chance. Leave the future of AI to a handful of giants and we all die. Put that power in our own homes, work together, and we can all live.
+>
+> Start with a conversation you want to get right. When testing opens, try Silver Tongue. That's how an app you want gets closer to Google Play. The computer that rehearses with you can also do a share of a bigger job, if you choose to join the Hive. Now imagine a million kitchens like yours.
 
-At the door, the phone catches the light and becomes the first silver domino. The reader's hand is already reaching for it. Keep the original closing narration:
-
-> I don't have to be strong enough to knock down the last domino. I only have to be strong enough to tip the first one.
+Keep the approved domino words as the transition out of picture 11, so the reader's choice gets the last word in 12: “I don't have to be strong enough to knock down the last domino. I only have to be strong enough to tip the first one.”
 
 ## Writing record — keep the argument, not just the headlines
 
@@ -104,6 +108,8 @@ For Second Opinion, let readers trace two possible paths to the same symptom. Bl
 
 **11–12.** The date is an imagined use case. The reader should recognise the spy fantasy before the reveal. Silver Tongue's extra trick is the rehearsal BEFORE the whisper. A simulation plays several sides; a coach compares paths. The planned phone display offers four lines. The human chooses, including silence. Use a date, a raise and the peer group; do not promise a romantic outcome. First show how a person could benefit, then return to the fight against concentrated power. Keep fighting fire with fire, the atheist on a mission from God, and the silver bullet and vampire in Nir's voice. The real tests that evening were components, not a finished live demonstration. Google consumed the morning, verification was pending, and the new request arrived December 15. Preserve GitHub/APK first and zero of twelve at the December 14 checkpoint.
 
-The computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. Testing helps make the app available on the market its users want. A machine working for the user can also become a worker in a voluntary Hive. Show the five steps in the glass: phone, home AI, one Hive, cooperating Hives, concentrated power falling. Nir regards this as the greatest favour he can offer the reader. He does not need their approval. He is going ahead either way.
+The computer he wanted to earn money while he slept could spend the night rehearsing the very conversation keeping somebody awake. In picture 11 recall the five steps: phone, home AI, one Hive, cooperating Hives, concentrated power falling. Let picture 12 show just the choice. Nir regards this as the greatest favour he can offer the reader. He does not need their approval. He is going ahead either way.
 
-The title of picture 12 is also the title Nir gave his earlier Greya the Grey album, a deliberate echo of the Terminator line. A small album sleeve with a blonde wig on the luggage rack can carry the reference without interrupting the ending. The train is the reader's own life, not a ride to a product launch. It is already leaving. The last open door is the opportunity to act, not a plea for volunteers. Keep the audience's ability to shape events as in 14 Peaks. Give the final word to Nir's domino lines.
+Picture 12 is an original still comic tribute to Terminator 2. Keep Nir recognisable as himself. Dark glasses, leather jacket over his olive shirt, chrome, a short shotgun as a background movie prop, open country, no identifiable city. Her embrace is the emotional centre. No album reference or inside joke. No threat directed at the viewer: both people on the motorcycle share the reader's fate. Place “Hasta la vista” over the dark reflection and “No problemo?” over the lit one in a single balloon. Preserve the reader's ability to shape events as in 14 Peaks.
+
+Throughout the album, use Haifa where the location tells us something. In every other picture choose the setting that makes the human question or invention obvious to a stranger. No automatic skyline or recurring tourist landmarks in the art prompts.
