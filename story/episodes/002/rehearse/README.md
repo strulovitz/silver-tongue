@@ -264,7 +264,7 @@ That's the leap from Crystal Balls to Silver Tongue. If you can explore several 
 
 On December 14, Google got my morning. I went to my parents' place to photograph another document. By five or six I finally got to work. The laptop ran in the open bag, the microphone heard a recording from two metres away, and eight rehearsals finished. We hadn't tried the whole thing on a real date. By midnight I was fighting with my own machines to leave time for the comic and the free courses. If you only hear about it afterwards, how can you change what happens?
 
-For Google Play, twelve people have to stay in the test for fourteen days. That evening the count was zero. On December 15 Google wanted more verification. No more documents from me. GitHub and the Android installation file first. In *14 Peaks*, what stayed with me was that people watching could help change the outcome of the climb. That's why you're hearing this while the outcome is still open.
+For Google Play, twelve people have to stay in the test for fourteen days. That evening the count was zero. On December 15 Google wanted more verification. No more documents from me. GitHub and the Android installation file first. In the documentary film: *14 Peaks - Nothing Is Impossible*, what stayed with me was that public attention and social media followers directly saved the expedition from financial collapse and political roadblocks (securing emergency funding; overturning the Shishapangma closure; forcing global media recognition; driving momentum and accountability). That's why you're hearing this while the outcome is still open.
 
 Remember the computer I wanted to work while I slept? Now it can spend the night rehearsing the conversation that's keeping you awake.
 
