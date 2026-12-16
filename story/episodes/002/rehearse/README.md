@@ -186,17 +186,17 @@ So there I was, wide awake again. What could I give somebody who would never bui
 
 [Sunburst prompt](prompts/art-08.txt) · [Motion](prompts/video-08.txt)
 
-**Picture:** An ordinary bedside table. Two unbranded medicine boxes flank a small cloud representing a symptom. A blue path leads from the cloud through a disease hexagon to the second medicine. A yellow path comes from the first medicine through another hexagon to the same cloud. On a home screen a fingertip follows the yellow path back to an open scientific paper. The eye must be able to follow both paths. No patient likeness, invented study results, product labels or cure imagery.
+**Picture:** An ordinary bedside table. Two unbranded medicine boxes flank a small cloud representing a symptom. A blue path leads from the cloud through a disease hexagon to the second medicine. A yellow side-effect path comes from the first medicine through another hexagon to the same cloud. On a home screen a fingertip follows the yellow path back to an open scientific paper. The eye must be able to follow both paths. No patient likeness, invented study results, product labels or cure imagery.
 
-**Caption:** A NEW SYMPTOM. A SECOND PRESCRIPTION.
+**Caption:** A NEW SYMPTOM. A SIDE EFFECT. A SECOND PRESCRIPTION.
 
 **Nir:** WHAT IF THE FIRST DRUG CAUSED THE SYMPTOM?
 
 **Caption:** FOLLOW THE YELLOW ARROWS BACK.
 
-What happens if the second medicine gives you a third problem? How far down the line do you have to get before somebody goes back to the beginning?
+What happens if the first drug's side effect is treated with a second drug, and that gives you a third problem? How far down the line do you have to get before somebody goes back to the beginning?
 
-I took an idea from the Hive book and built Second Opinion at home on one PC. Follow the blue arrows from a symptom to a possible disease and its treatments. Follow the yellow ones from a medicine to a condition it can cause and that condition's symptoms. Two roads can lead to the same complaint. I want the person whose life is at stake to be able to see both roads and take the evidence to a doctor.
+I took an idea from the Hive book and built Second Opinion at home on one PC. Follow the blue arrows from a symptom to a possible disease and its treatments. Follow the yellow ones for side effects: from a medicine to a condition it can cause and that condition's symptoms. Two roads can lead to the same complaint. I want the person whose life is at stake to be able to see both roads and take the evidence to a doctor.
 
 Look at the opioid epidemic. Look at the revolving door between Big Pharma and the FDA. I'll put my name to this: the FDA is corrupt. I don't want an American AI deciding which questions I'm allowed to ask about the American medical establishment.
 
