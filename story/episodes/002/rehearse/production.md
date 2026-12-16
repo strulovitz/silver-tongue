@@ -2,7 +2,7 @@
 
 Use the [illustrated script](README.md) and its numbered prompts. This replaces the previous running order. Written assets only. Use only a gallery picture Nir approves as the couple reference for 12. The old billboard experiment remains a separate teaching example. Save new takes as `rehearse-01-01.png` (picture, take), `rehearse-01-02.png` and so on. Cover is 00. Keep every take. The album's image links are generation instructions, not generated pictures.
 
-Nir and his girlfriend love each other. In both cuts, let us see her reach for him and his answer. In the song, let the warmth come through on “our” and “we”. Sing the flight past the edge of the world with a smile: she surprises him, he delights in keeping up.
+Nir and his girlfriend love each other. In the imagined gallery she draws him close and he kisses her. On the stationary Harley she holds him, he cups her hand over his heart, and his gaze turns to the reader. The last question in the bridge is for that reader.
 
 ## Sound
 
@@ -34,6 +34,8 @@ She finds a lily, palest pink,
 And leans so close I almost think
 That if she leaned an inch or two,
 She'd leave a ripple in the blue.
+She pulls me close. I brush her hair
+Behind one ear and kiss her there.
 She sees the lilies of Monet.
 I see our children here one day.
 Some close their eyes and call it fate.
@@ -41,7 +43,7 @@ I face it now. I will not wait.
 
 [Spoken, a childlike question, then his answer]
 How long can she stay?
-As long as she likes.
+As long as she likes. We've got all day.
 
 [Verse 2]
 Some men send roses. I built a sky
@@ -58,6 +60,8 @@ She finds a lily, palest pink,
 And leans so close I almost think
 That if she leaned an inch or two,
 She'd leave a ripple in the blue.
+She pulls me close. I brush her hair
+Behind one ear and kiss her there.
 She sees the lilies of Monet.
 I see our children here one day.
 Some close their eyes and call it fate.
@@ -65,7 +69,7 @@ I face it now. I will not wait.
 
 [Spoken]
 How long can she stay?
-As long as she likes.
+As long as she likes. We've got all day.
 
 [Bridge]
 I know the price of every seat
@@ -82,15 +86,17 @@ That if she leaned an inch or two,
 She'd leave a ripple in the blue.
 She sees the lilies of Monet.
 I see our children here one day.
+Her arms around me. Now I see
+Your face where Monet used to be.
 And that's what keeps me wide awake:
 There's no fate but the one we make.
 
 [Outro, spoken after the last chord]
 How long can she stay?
-As long as she likes.
+As long as she likes. We've got all day.
 ```
 
-Let the sung couplets land in pairs. Carry the same long vowel through Monet, day, fate and wait. In the final chorus, hold the beat after “awake” and bring in a second voice on “we”. The title is a spoken exchange between Q4 and Nir, outside the metre. Leave a beat after “drawn” before the answer “dawn”. The flight, gallery, children and street are imagined. Three takes for Nir: A as written, B voice and guitar only, C acoustic trio with accordion answering each verse instead of the piano. Save the three performances separately. Keep the end of the film spoken, no lyric competing with it.
+Let the sung couplets land in pairs. Carry the same long vowel through Monet, day, fate and wait. On the final return, let the gallery give way to picture 12 on “Her arms around me”. Sing “Your face” straight to the listener. Hold the beat after “awake” and bring in a second voice on “we”. The title is a spoken exchange between Q4 and Nir, outside the metre. Pause after “likes”. “We've got all day” is the gift he is fighting for, not a prediction. Leave a beat after “drawn” before the answer “dawn”. The flight, gallery, children and street are imagined. Three takes for Nir: A as written, B voice and guitar only, C acoustic trio with accordion answering each verse instead of the piano. Save the three performances separately. Keep the end of the film spoken, no lyric competing with it.
 
 ## Voice direction
 

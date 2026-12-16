@@ -1,12 +1,12 @@
 # 03. A sound the reader can recognize with the screen off
 
-Nir and his girlfriend love each other. In songs about them, write from inside that relationship. Listen for her initiative and his answer, or the reverse. In “As Long as She Likes”, she flies past the edge of the world he made and he stays up building more. Sing it with the delight of knowing one another. Keep approved words and never invent her private speech.
+Nir and his girlfriend love each other. Read the lyric without music or pictures. She draws him closer and he kisses her. She flies beyond the world he drew and he stays up building the rest. Keep the artist, the gamer and their particular story in the song. Praise for a rhyme is not approval of a whole lyric.
 
-## The standard Nir approved: a rhyme that changes the story
+## A rhyme that changes the story
 
-Every song starts with a real question. Here it is: how long would he let her stand in front of her favourite painting? The title answers it: “As Long as She Likes.” The whole difficulty is whether they have that much time.
+How do you give someone time when you're afraid of running out of it yourself? The fare he cannot afford leads to the computer he wants working while he sleeps, the idea behind the Hive. The bridge changes the unit of account from the price of a café seat to the value of the last minute on Earth. It asks the listener to put someone they love in the picture.
 
-From the approved lyric in `story/episodes/002/rehearse/production.md`:
+From the [current draft](../story/episodes/002/rehearse/production.md):
 
     She finds a lily, palest pink,
     And leans so close I almost think
@@ -20,14 +20,16 @@ Sing the ends in pairs: pink/think, two/blue. Now cover the last line. What impo
     Some close their eyes and call it fate.
     I face it now. I will not wait.
 
-Monet/day and fate/wait are two pairs joined by the long vowel. On the same two beats, “She sees” becomes “I see”. She sees a painting; he sees a family they hope to have. The rejected rhyme with “looks away” sounded plausible and reversed his character. He faces a danger and goes to work. If a lyric fails that test, start the pair again.
+On the same two beats, “She sees” becomes “I see”. Monet/day opens the imagined future. Fate/wait tells us why he works tonight. Keep the danger in view. He faces it.
 
-On the final return, keep the first two lines. Replace the last two:
+On the final return, replace the fate/wait pair with the turn from picture 1 to picture 12. Her arms are around him on the Harley. His eyes are on the reader:
 
+    Her arms around me. Now I see
+    Your face where Monet used to be.
     And that's what keeps me wide awake:
     There's no fate but the one we make.
 
-The sleepless inventor returns. “I” becomes “we”. The last picture on the motorcycle now has a line the listener has already learned to sing. Keep the surprise of that return. Another song should find its own device.
+“I” becomes “we”. After the music stops, Q4 asks “How long can she stay?” Nir answers “As long as she likes. We've got all day.” The last rhyme is stay/day. He finally sounds like someone with time to spare.
 
 ### Before delivering a lyric
 

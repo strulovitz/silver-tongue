@@ -157,7 +157,7 @@ Permanent direction for every writer and builder, especially Parts 8-10 and the 
 
 Songs: write in audible paired end rhymes by default. Give adjacent lines a singable pulse, natural stresses and room to breathe. The second line must earn its rhyme by adding an image, a joke, a discovery or a consequence. Start from lived detail. Plant the ending early enough that a changed final chorus can reveal what the first chorus meant. Test the lyric for sound and meaning separately. No padding, twisted syntax or betrayal of the person to get a rhyme. Rewrite the whole couplet when necessary. Keep a spoken refrain distinct from sung verse.
 
-Nir approved the revised “As Long as She Likes” in story/episodes/002/rehearse/production.md at 940a9dd. The lilies lead to the children he imagines; Monet/day leads to fate/wait; awake/make anticipates “NO FATE BUT WHAT WE MAKE. RIGHT NOW.” Nir faces danger and works on a solution. Never bring back “looks away”. Learn the method, not a stock set of words. See new_testament/03-sound.md.
+Correction from Nir, 16 December: he welcomed the move to rhyme in “As Long as She Likes”. He had not read or approved the whole lyric. Praise for one feature never approves a whole work. Check every line yourself, including the last spoken rhyme. Let us hear both people love each other in the words alone, without the performance notes or pictures. In the current draft, Monet/day leads to the family he imagines; awake/make anticipates “NO FATE BUT WHAT WE MAKE. RIGHT NOW.” See new_testament/03-sound.md.
 
 Append these instructions to the creative handoffs within existing size limits:
 
@@ -166,6 +166,8 @@ CRAFT: Give every medium the care you give code. Use one unmistakable human deta
 SONGS: Pair audible end rhymes with natural sung stresses. Make each rhyme add meaning. Plant the ending and change the last chorus to reveal it. Reject filler or a rhyme that falsifies the person.
 
 ## NIR AND HIS GIRLFRIEND LOVE EACH OTHER — 16 December 2026
+
+Before revising, read the accepted story arc and compare against the original work. Preserve what each verse does for the episode. A request to show mutual affection calls for a precise edit within their story. Never replace their inventions, dreams, mission or foreshadowing with an unrelated romantic subplot.
 
 Nir's correction, binding across the series and every medium: Nir and his girlfriend love each other. Their love is mutual, present and familiar. The gallery visit is imagined; the love is real. Never frame it as a distant admiration, a courtship still to be won or a reward for success.
 

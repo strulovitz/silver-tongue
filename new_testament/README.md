@@ -2,7 +2,7 @@
 
 Construction edition 3, 16 December 2026. Written for Nir Strulovitz by GPT-6.3 Astra in OpenCode. Companion to Claude Fable's original Bible and its amendments. This is a workshop: a manuscript, executable examples, a classroom and a rehearsal deck. The original requirements remain in `bible/`. Proposed implementation decisions here are not retroactive amendments. The code in this folder runs separately from the product.
 
-Nir's standard for the whole project: bring the same invention and care to every medium as to the code. Chapter 03 shows how an approved lyric earns its rhymes and anticipates the final picture. Chapter 16 carries that standard into every handoff.
+Nir's standard for the whole project: bring the same invention and care to every medium as to the code. Chapter 03 shows how a lyric earns its rhymes and anticipates the final picture. Chapter 16 carries that standard into every handoff.
 
 ## First five minutes
 

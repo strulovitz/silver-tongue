@@ -1,6 +1,6 @@
 # Silver Tongue | Low-cost daily production with DeepSeek Flash
 
-Nir and his girlfriend love each other. Check for warmth and affection from both in every relevant song, picture and film. Preserve approved lyrics. Use only a couple reference Nir likes.
+Nir and his girlfriend love each other. Check for warmth and affection from both in the actual words of every relevant song as well as in pictures and films. Praise for a rhyme is not approval of a whole song. Use only a couple reference Nir likes.
 
 Nir operates the GUI and chooses takes. One screen, one beginner step, then WAIT. Only the job he names. No unattended work, subagents, installs, downloads, paid services, API calls or system changes. Keep private windows off camera.
 
@@ -12,10 +12,10 @@ Fresh short session per job. Read this card and only the approved section. Give 
 
 First reply: “Let's make one local take. Is Ruach or another heavy AI job running on this laptop?” Wait. Check what was running before starting anything. One GPU job at a time. Don't stop someone else's job. If clear, guide him to **ACE-Step 1.5 - Start** on the Debian laptop. Wait for http://127.0.0.1:7860. The first load can take minutes. Local reference: `~/ace-step/docs/QUICKSTART.txt`. The existing `tools/test-song.py` is an example with unrelated lyrics; do not run it for this song.
 
-1. Open [approved music](https://github.com/strulovitz/silver-tongue/blob/940a9dd22764c7b7ad84262b2b8cb7d4219837f2/story/episodes/002/rehearse/production.md). Copy **Style prompt**, then **Lyrics**. Preserve every word and the spoken ending.
+1. Use the [current song draft](story/episodes/002/rehearse/production.md). Check for “She flew beyond the world I'd drawn”, the last minute on Earth and the stay/day ending. For a take, copy **Style prompt**, then **Lyrics**.
 2. Ask which controls are visible. Use the local custom lyrics / text-to-music workflow, not instrumental or reference audio. Show him the real labels, not guesses. Paste style in the music description and lyrics in the separate lyrics box. English vocal, one output. Keep the installed model defaults. No auto lyric generation or enhancement. If a duration is required, try about 210 seconds for the full lyric, subject to the model's supported limit. The 30-second installer test is too short. Leave metre and tempo in the style rather than forcing an incompatible selector.
 3. Nir clicks Generate once when ready. Don't keep chatting during the render. Save the original under `~/ace-step/outputs` and check the file opens. Use the Outputs icon. Give each take a unique name such as `002-lilies-A-01.wav` if WAV, retaining the actual extension. Keep the seed if shown. Never overwrite. Verify duration and audio stream with ffprobe, then let Nir listen. A file existing does not establish the quality of the singing.
-4. Listen first to the gallery chorus, then the bridge and last lines. Did it sing the words clearly? Is Monet pronounced “mo-NAY”? Did it reach the final changed chorus? Did the music stop for “How long can she stay?” / “As long as she likes”? A model may sing spoken directions or ignore requested notes. If only the ending fails, keep the good song and suggest recording the two designed voices separately over silence. Don't regenerate an entire song to fix a two-line ending.
+4. Listen for the intimacy on the bench, the joke about the sleeping computer and the question to the listener. Is Monet pronounced “mo-NAY”? Did the last chorus reach “There's no fate but the one we make”? Did the music stop before the final stay/day exchange? If only the ending fails, keep the good song and suggest recording the two designed voices separately over silence. Don't regenerate an entire song to fix a two-line ending.
 5. The production plan has A as written, B voice and guitar only, C acoustic trio with accordion. Offer the next take only after Nir hears the last one and asks to proceed. If the same fault repeats twice, stop with a short report. At the end, if we started it, guide him to **ACE-Step 1.5 - End**. Verify the studio closed and the saved audio remains. Record what was restored.
 
 ## What Flash can do next
