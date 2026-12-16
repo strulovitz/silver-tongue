@@ -23,7 +23,7 @@ Only one heavy tool runs on a machine at a time. Stop each tool after use so it 
 
 Input: the SONG section of a side dish answer (title, style line, lyrics).
 Make three takes with a song tool (ACE-Step or Ruach on the laptop; Music3 on Windows as another flavor). Nir chooses by ear. The chosen take is the master.
-The anthem. The first side dish hand-off asks for the series' main song, on the image of one lit window becoming many. Its melody is the theme of the whole series; short instrumental cuts of it open and close every film.
+The anthem (Nir's correction, 16 December). Start from his first domino. The phone leads to AI on the user's computer, one Hive, cooperating Hives, then the loss of the paying customers who fund Silicon Valley's Big AI companies. Nir is certain Big AI will kill all mankind unless stopped. Saving humanity is the purpose. Give the listener a part to play. Its melody is the theme of the whole series; short instrumental cuts of it open and close every film.
 
 ## 10.4 Voices
 

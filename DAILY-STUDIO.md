@@ -10,6 +10,8 @@ Fresh short session per job. Read this card and only the approved section. Give 
 
 ## First music job: As Long as She Likes
 
+The [three-song plan](story/episodes/002/rehearse/production.md#sound) includes the love song below and the [Hive anthem and inventor's song](story/episodes/002/rehearse/music.md). A, B and C are arrangements of each song. Use the song Nir names, one take at a time.
+
 First reply: “Let's make one local take. Is Ruach or another heavy AI job running on this laptop?” Wait. Check what was running before starting anything. One GPU job at a time. Don't stop someone else's job. If clear, guide him to **ACE-Step 1.5 - Start** on the Debian laptop. Wait for http://127.0.0.1:7860. The first load can take minutes. Local reference: `~/ace-step/docs/QUICKSTART.txt`. The existing `tools/test-song.py` is an example with unrelated lyrics; do not run it for this song.
 
 1. Use the [current song draft](story/episodes/002/rehearse/production.md). Check for “She flew beyond the world I'd drawn”, the last minute on Earth and the stay/day ending. For a take, copy **Style prompt**, then **Lyrics**.

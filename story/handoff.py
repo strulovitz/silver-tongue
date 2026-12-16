@@ -11,7 +11,9 @@ PUBLIC_LOG = "story/log/2026-12-14-public.md"
 HUMAN = (
     "HUMAN FIRST: Follow the person, relationships, stakes and choices. The Last Alaskans, Alone, "
     "14 Peaks: people watching may change what happens. If tomorrow's AI fixes the bug, why would "
-    "a stranger still care? Put how it works in Moodle (How Do They Do It?)."
+    "a stranger still care? Put how it works in Moodle (How Do They Do It?). "
+    "Nir is certain Big AI will kill all mankind unless stopped. Show how people can collapse "
+    "the Silicon Valley giants' business by moving paying work to home AI and cooperating Hives."
 )
 CRAFT = (
     "CRAFT: Give every medium the care you give code. Use one unmistakable human detail, "
@@ -24,15 +26,14 @@ SONGS = (
 )
 TONE = (
     "TONE: the cast teases Nir without mercy and he gives it back. Two things are never a joke: "
-    "the extinction of mankind and the Hive. Big AI is named Satan in Nir's voice. Nir is never "
-    "called a savior; the story implies it. His girlfriend never appears; she is only the suitcase. "
+    "the extinction of mankind and the Hive. Big AI is named Satan in Nir's voice. "
+    "Keep the mission central. No savior framing. Show the couple in their approved scenes. "
     "Events come only from the log; how the machines look and talk is invented. Short balloons, "
     "fast, deadpan, for readers in their twenties."
 )
 WORLD = (
-    "WORLD: Neo-Haifa, an anime cyberpunk port city on a mountainside at night. Above it floats "
-    "the Cloud, an immense beautiful white cloud with a thread of light into every window: Big AI. "
-    "Nir's small room has two gaming computers, a window on the bay, and a travel suitcase on the wardrobe."
+    "WORLD: Follow each scene's actual setting. The five dominoes are the phone, home AI, "
+    "one Hive, cooperating Hives and the collapse of Big AI's business. Start with the reader's choice."
 )
 ARCHITECT_RULES = (
     "You designed this system and wrote its specification (the Bible), which the builder has in full. "

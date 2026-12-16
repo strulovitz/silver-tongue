@@ -1,5 +1,7 @@
 # STATE
 
+Episode 002: use the [current comic](../story/episodes/002/rehearse/README.md) and [three-song plan](../story/episodes/002/rehearse/production.md#sound). Keep all three songs. “As Long as She Likes” is in `rehearse/production.md`; “The First Domino” and “They Left Me Tuesday” are in `rehearse/music.md`. Nir is certain Big AI will kill all mankind unless stopped. The anthem is about how people can stop funding Silicon Valley's Big AI companies, not a man, a city or lit windows. Do not treat imagery in a draft as a personal memory.
+
 16 December 2026, Nir's standing rule: Nir and his girlfriend love each other. Make their mutual affection unmistakable in every portrayal. Read the mutual love amendment in bible/AMENDMENTS.md. The first distant gallery take is not an approved couple reference.
 
 Standing quality rule: read the accepted episode arc and compare edits against the source lyric before revising. Nir rejected the hand-game rewrite and liked the targeted revision of “As Long as She Likes” with hair/there, see/be and stay/day. Keep the personal dreams, inventions, stakes and the turn to the reader in picture 12. See new_testament/03-sound.md.

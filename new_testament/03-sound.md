@@ -41,35 +41,25 @@ On the final return, replace the fate/wait pair with the turn from picture 1 to 
 
 ## Composer's bench
 
-Design study, not an episode deliverable. The anthem needs a fragment a listener can remember when it returns without words under a scene. Give it one physical origin: the interval between two taps on a dark window. Start with a single source on one side of the room. A second source answers from farther away, a little late. By the refrain, the listener should recognize the two taps as the beginning of a tune. The increase in scale is in the number of distinct sources, not just a louder master.
+The anthem [The First Domino](../story/episodes/002/rehearse/music.md#the-first-domino) starts with a person who wants a second date. Nir's conviction is that Big AI will kill all of humanity unless stopped. The listener's first step is to use a machine they own instead of paying the companies funding that race. Let the click of a single domino start the song. One voice asks the question. Other voices join as computers join the Hive.
 
 Working melodic exercise: 4/4, 96 beats per minute. Eight bars occupy twenty seconds. In D minor play D4 for one beat, leave one empty, F4 for one, A4 for one. Next bar hold G4 two beats, F4 one, E4 one. On the repeat let a distant voice answer D4 where the rest used to be. Leave the first resolution unfinished; give the answering instrument the low D. Transpose to the chosen voice. The shape and rest matter more than the key. A text music tool may not reproduce notes. When a take has the right human quality but misses the motif, record the motif as a separate original instrumental stem rather than claiming seed control. Label the actual keeper, including the tool and take. Use the selected recording, not a new generation, to cut the recurring ident.
 
 ### Lyric development exercise — paired rhymes
 
-    [verse]
-    The harbour put its cranes to bed.
-    One kitchen window still burned red.
-    I tapped the glass to mark the beat.
-    A spoon replied across the street.
+    You didn't come to save mankind.
+    You had a second date in mind.
+    I want that second date for you.
+    I want our kids to have one too.
 
-    [answer]
-    Two taps back.
-
-    [refrain]
-    Leave one light on. I'll know it's you.
-    I lift my spoon. Now there are two.
-    By dawn the baker knows the tune.
-    He plays it on a wooden spoon.
-
-This is a meter exercise, not the official song or an account of Nir's evening. Stress TAPPED, GLASS, BEAT. Try leaving a bar of space for the answering spoon. Let the listener hear cooperation before anyone names it.
+The opening pair returns after the economic argument. At first the date is a reason to try Silver Tongue. Now a second date, even a generation from now, is what the listener stands to lose. Give “our kids” room to land.
 
 ### Three takes with a real question each
 
 Lock the lyric and approximate duration. Keep the following as direction, not pretend API parameters. Translate into the tested fields of the installed tool after the survey.
 
 1. Intimacy: close dry low lead, gentle picked strings, two knocks on wood, electric bass entering only on the answer. No massed voices until the last refrain. Question: does the silence feel like waiting for a person?
-2. Distance: same lead register, glassy short synth, harbor ambience disappearing under the first word, an answering voice with a different room sound. No drum fill over the two taps. Question: can we point to the answering window with our eyes shut?
+2. Distance: same lead register, a single domino click, an answering voice with a different room sound. Question: can we hear a second person take up the song?
 3. Community: same motif on alternating instruments, ordinary unison voices entering one by one, no virtuoso solo, instruments dropping away before the last answer. Question: will people remember their part after one hearing?
 
 Nir listens to the same passage and approximate playback level, without model labels. Keep the decision in words: time in, time out, what to keep, what distracts. Do not count votes from models. If no take works, identify whether the fault is diction, melodic contour, register or arrangement. Change only that variable. No unattended reroll loop.

@@ -1,8 +1,8 @@
-# Music book | A window and a weekday
+# Take One | Archived song drafts
 
-Two originals. The first belongs to the whole series. The second belongs to this particular Monday. Sing the joke like a man explaining arithmetic to a perfectly intelligent friend. Save the ache for the two seats.
+These are [superseded lyrics](https://github.com/strulovitz/silver-tongue/commit/1be7616). The ship was an invented metaphor, not part of Nir's account. Use the [new lyrics for both songs](../rehearse/music.md) and the [complete three-song plan](../rehearse/production.md#sound).
 
-## Series anthem — Leave One Light On
+## Unselected anthem draft — Leave One Light On
 
 Style input for ACE-Step, Ruach or Music3:
 
@@ -22,8 +22,6 @@ There's a ship going out with a town on her back,
 Every cabin a little square.
 She turns at the end of the breakwater,
 And my room goes sailing there.
-You kiss me as the lights come on.
-I kiss you back. The ship is gone.
 
 [Chorus]
 Leave one light on, leave one light on,
@@ -76,7 +74,7 @@ I used to see my window there.
 Now I can see you too.
 ```
 
-## Episode song — They Left Me Tuesday
+## Earlier payroll story draft — They Left Me Tuesday
 
 Style input:
 
@@ -130,8 +128,6 @@ When the last of the questions is over,
 And the last of the chairs put away,
 I want to get lost in a city with you
 And have nothing important to say.
-You close my laptop. I steal a kiss.
-I dreamed the Hive up just for this.
 
 [Verse 3]
 Eight hundred little invitations, none of them replied.
@@ -155,7 +151,7 @@ What are you doing Tuesday afternoon?
 
 ## Recording and edit sheet
 
-Tuesday is the imaginary day after a hire, not the date of an invention. The cases, plate and moments together are imagined. In the anthem give the couple two quiet lines alone at the window before the neighbours answer. In Tuesday let the laptop lid click on the beat. Sing “just for this” to her, then leave the bar of silence they finally have together.
+Tuesday is the imaginary day after a hire, not the date of an invention. The cases and plate are imagined.
 
 Take A: use each style exactly. Take B: same lyric, same pulse, one voice and guitar, no backing vocals. Take C: same lyric, small live room, accordion takes the responses and a second singer joins only on the last refrain. Listen blind to the bridge first. Nir chooses the performance, not the most expensive engine. Keep every take. Filename stems: `anthem-light-A`, `002-tuesday-A`, varying the final letter. No takes have been recorded here.
 

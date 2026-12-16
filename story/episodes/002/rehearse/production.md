@@ -6,7 +6,13 @@ Nir and his girlfriend love each other. In the imagined gallery she draws him cl
 
 ## Sound
 
-Keep the series anthem [Leave One Light On](../album/music.md) and the earlier song “They Left Me Tuesday” for the separate invention/payroll story. Here the question is how to give someone time. Return to the anthem's four notes D, F, A, G at the word “minute”. Let a ticking sound become the click of a joystick, a chess clock and a restaurant spoon. Stop the clock when he looks at her.
+Three songs, each with its own style and lyrics:
+
+1. [The First Domino](music.md#the-first-domino) — the series anthem. Someone wants a second date. A phone gives them a reason to use AI at home, link machines into Hives and stop paying the Silicon Valley companies racing to build Big AI. Nir is certain that unless stopped, Big AI will kill all humanity. The mission is to save mankind. Use the selected melody for the short opening and closing instrumentals.
+2. [They Left Me Tuesday](music.md#they-left-me-tuesday) — the inventor's song. The payroll argument leads through Ghost, Second Opinion and Crystal Balls to Dad's insight, Silver Tongue and the first domino. The bridge imagines the couple at the Japanese Grand Prix.
+3. [As Long as She Likes](#episode-song--as-long-as-she-likes) — the love song. How do you give her time when you fear the world is running out of it?
+
+In the film, let the tick become the click of her joystick, a chess clock and a restaurant spoon. Stop the clock when he looks at her. In the love song, bring back the anthem's D, F, A, G on “minute” as the price of a café seat gives way to the value of the last minute on Earth.
 
 ### Episode song — As Long as She Likes
 
@@ -211,7 +217,7 @@ Hold the wide shot as she hugs him closer and he squeezes her hand over his hear
 
 Nir: Hasta la vista or no problemo? You choose. Now.
 
-Nir: If I'm right, we've got months. I have no Plan B. I'm doing this for the woman I love. Do it for the people you love.
+Nir: Big AI will kill us all unless we stop it. I'm doing this for the woman I love. Do it for the people you love.
 
 Nir: No fate but what we make. Right now.
 

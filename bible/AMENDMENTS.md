@@ -1,5 +1,9 @@
 # AMENDMENTS
 
+## The mission comes first — 16 December 2026, Nir's correction to Part 10.3
+
+In Nir's voice this is a conviction: Big AI will kill all mankind unless stopped. His goal is to collapse the business of the Silicon Valley companies funding that race by making their customers independent of them. Show how an ordinary person tips the first domino. Never substitute a powerful man, the inventor's hometown or a celebration of the inventor for the mission. Retire the lit-window anthem idea. Keep all three songs.
+
 Corrections from the architect, appended verbatim. An amendment overrides the part it names.
 
 AMENDMENT TO PART 8, SECTION 8.4 (append verbatim to bible/AMENDMENTS.md, and replace the NIR card in story/book/characters.md). Nir has corrected his card once, as the Bible allowed. It is now frozen:

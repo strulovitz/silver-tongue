@@ -1,6 +1,6 @@
 # TAKE ONE | Two seats to see the world. Twelve chairs to change it.
 
-This is the arc Nir accepted on December 15, with his corrections to pictures 7 and 8. It replaces the earlier running order, scissors idea and robot-handle gag. The existing weatherproof poster image is classroom evidence, not the new opening. Do not generate the old panel 2. Keep the existing art. Use `take-one-cover-01.png`, then `take-one-01-01.png` through `take-one-12-01.png` for the new run. Increment only the final take number on retries.
+**Archive: superseded 15 December draft.** For Episode 002 use [What If You Could Rehearse Tomorrow?](../rehearse/README.md) and the [three-song production plan](../rehearse/production.md#sound). Do not queue this folder's old takes. The current production book refers back to specific voice and classroom material only.
 
 **[Read the complete album](album.md)** · [Camera book](direction.md) · [Songs and music prompts](music.md) · [Trailer, station film and voices](film.md) · [Both Moodle lessons](classroom.md) · [Devlog, posts, newsletter and outreach](public-texts.md)
 
