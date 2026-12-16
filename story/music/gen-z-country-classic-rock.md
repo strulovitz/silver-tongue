@@ -19,7 +19,7 @@ The Gen Z country and classic rock revival blends retro 1970s-1990s analog warmt
 ### 1. Detailed comma-separated tag style (best for Suno / Udio)
 
 ```text
-Modern heartland rock, alt-country, 1970s classic rock revival, warm analog tape production, raspy emotional male vocals, gritty overdriven electric guitar, crisp acoustic strumming, weeping pedal steel, Hammond organ, punchy live acoustic drums, driving mid-tempo groove, nostalgic road-trip vibe, anthemic sing-along chorus, raw indie-folk authenticity
+Modern heartland rock, alt-country, 1970s classic rock revival, warm analog tape production, raspy emotional vocals, gritty overdriven electric guitar, crisp acoustic strumming, weeping pedal steel, Hammond organ, punchy live acoustic drums, driving mid-tempo groove, nostalgic road-trip vibe, anthemic sing-along chorus, raw indie-folk authenticity
 ```
 
 ### 2. Natural language descriptive style (best for MusicGen / Stable Audio / ElevenLabs)

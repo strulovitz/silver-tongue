@@ -20,13 +20,13 @@ The style Generation Z favors in this space is Alternative R&B (also known as PB
 ### Dreamy and atmospheric (SZA / Kali Uchis vibe)
 
 ```text
-Alternative R&B, neo-soul, 75 BPM, breathy female vocals, lush analog synth pads, warm Rhodes chords, deep 808 bass, crisp rimshot, dreamy reverb, intimate bedroom pop texture, emotional late-night vibe
+Alternative R&B, neo-soul, 75 BPM, breathy vocals, lush analog synth pads, warm Rhodes chords, deep 808 bass, crisp rimshot, dreamy reverb, intimate bedroom pop texture, emotional late-night vibe
 ```
 
 ### Moody and minimalist (Frank Ocean / Brent Faiyaz vibe)
 
 ```text
-Indie R&B, alternative soul, 80 BPM, smooth male falsetto, melancholic electric guitar, minimalist percussion, warm sub-bass, tape saturation, atmospheric, raw emotional storytelling, late-night drive mood
+Indie R&B, alternative soul, 80 BPM, smooth falsetto vocals, melancholic electric guitar, minimalist percussion, warm sub-bass, tape saturation, atmospheric, raw emotional storytelling, late-night drive mood
 ```
 
 ### Warm and acoustic-leaning (Daniel Caesar / H.E.R. vibe)

@@ -14,7 +14,7 @@ Modern K-pop is defined by maximalist, hyper-polished production that shifts gea
 ### Sample AI prompt tags
 
 ```text
-Modern K-pop, glossy hyperpop synths, Jersey club drum pattern, heavy 808 bass, dynamic vocal switches, melodic female/male group vocals, rhythmic rap verse, catchy chanted chorus, crisp maximalist production, 128 BPM.
+Modern K-pop, glossy hyperpop synths, Jersey club drum pattern, heavy 808 bass, dynamic vocal switches, melodic group vocals, rhythmic rap verse, catchy chanted chorus, crisp maximalist production, 128 BPM.
 ```
 
 ## 2. J-pop (modern anime / Vocaloid-influenced pop)

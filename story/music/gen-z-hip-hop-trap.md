@@ -11,7 +11,7 @@ Modern Gen Z hip-hop and trap is defined by heavy sub-bass, intricate hi-hat rol
 ### Option 1: Melodic Trap (Moody and Atmospheric)
 
 ```text
-Modern melodic trap, 140 BPM, minor key, heavy distorted 808 sub-bass, crisp rapid-fire hi-hat rolls, punchy snare, atmospheric ambient synth pads, melancholic reversed piano loop, rhythmic autotuned male vocals, laid-back melodic rap flow, modern commercial mix, dark and introspective vibe.
+Modern melodic trap, 140 BPM, minor key, heavy distorted 808 sub-bass, crisp rapid-fire hi-hat rolls, punchy snare, atmospheric ambient synth pads, melancholic reversed piano loop, rhythmic autotuned vocals, laid-back melodic rap flow, modern commercial mix, dark and introspective vibe.
 ```
 
 ### Option 2: High-Energy Rage / Pluggnb (Experimental and Digital)

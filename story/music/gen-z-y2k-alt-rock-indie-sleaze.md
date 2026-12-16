@@ -30,7 +30,7 @@ The Gen Z Y2K alt-rock and indie sleaze revival blends raw 2000s nostalgia with 
 ### 2. Guitar-heavy (emo + nu-metal throwback)
 
 ```text
-Gen Z nu-metal and emo revival, detuned heavy chugging guitars, angst-ridden melodic male and female vocals, dynamic quiet-to-loud chorus, raw screamed accents, aggressive distorted bass, snappy acoustic snare mixed with modern trap percussion, dark Y2K nostalgia, high energy.
+Gen Z nu-metal and emo revival, detuned heavy chugging guitars, angst-ridden melodic vocals, dynamic quiet-to-loud chorus, raw screamed accents, aggressive distorted bass, snappy acoustic snare mixed with modern trap percussion, dark Y2K nostalgia, high energy.
 ```
 
 ### 3. Synth-forward (bloghouse + bedroom alt-rock)

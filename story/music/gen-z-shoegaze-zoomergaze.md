@@ -16,7 +16,7 @@ Massive, multi-layered wall of sound built on heavily distorted, fuzzed-out elec
 
 ## Vocals
 
-Ethereal, breathy, and detached vocals (female or high-register male) sitting low in the mix, blended directly into the guitar haze rather than sitting on top of it. Heavy use of lush plate reverb, subtle stereo delay, and soft double-tracking to create a dreamy, melancholic, and weightless delivery.
+Ethereal, breathy, and detached vocals sitting low in the mix, blended directly into the guitar haze rather than sitting on top of it. Heavy use of lush plate reverb, subtle stereo delay, and soft double-tracking to create a dreamy, melancholic, and weightless delivery.
 
 ## Production and atmosphere
 

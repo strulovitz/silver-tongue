@@ -26,7 +26,7 @@ Modern Afrobeats and Amapiano fusion, 112 BPM, infectious syncopated groove, dee
 ### Smooth pop-Amapiano (Tyla / Ayra Starr vibe)
 
 ```text
-Afropiano, 112 BPM, bouncy log drum bass, lush R&B chord progressions, crisp shakers, dreamy synth textures, smooth breathy female vocals, sensual, summery, radio-ready pop mix.
+Afropiano, 112 BPM, bouncy log drum bass, lush R&B chord progressions, crisp shakers, dreamy synth textures, smooth breathy vocals, sensual, summery, radio-ready pop mix.
 ```
 
 ### Deep Afrohouse (Keinemusik / Black Coffee vibe)
@@ -38,5 +38,5 @@ Melodic Afrohouse, 122 BPM, driving four-on-the-floor kick, intricate tribal per
 ### Upbeat Afrobeats (Rema / Burna Boy vibe)
 
 ```text
-Contemporary Afrobeats, 108 BPM, infectious dancehall-infused drum groove, bright guitar melodies, warm sub-bass, brass stabs, energetic melodic male vocals, vibrant, celebratory, crisp modern production.
+Contemporary Afrobeats, 108 BPM, infectious dancehall-infused drum groove, bright guitar melodies, warm sub-bass, brass stabs, energetic melodic vocals, vibrant, celebratory, crisp modern production.
 ```
