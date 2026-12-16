@@ -1,5 +1,7 @@
 # 03. A sound the reader can recognize with the screen off
 
+Nir and his girlfriend love each other. In songs about them, write from inside that relationship. Listen for her initiative and his answer, or the reverse. In “As Long as She Likes”, she flies past the edge of the world he made and he stays up building more. Sing it with the delight of knowing one another. Keep approved words and never invent her private speech.
+
 ## The standard Nir approved: a rhyme that changes the story
 
 Every song starts with a real question. Here it is: how long would he let her stand in front of her favourite painting? The title answers it: “As Long as She Likes.” The whole difficulty is whether they have that much time.

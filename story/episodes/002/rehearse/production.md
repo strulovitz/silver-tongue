@@ -1,6 +1,8 @@
 # What If You Could Rehearse Tomorrow? | Production book
 
-Use the [illustrated script](README.md) and its numbered prompts. This replaces the previous running order. Written assets only. On receiving the first gallery picture, use it as the couple reference for 12. The old billboard experiment remains a separate teaching example. Save new takes as `rehearse-01-01.png` (picture, take), `rehearse-01-02.png` and so on. Cover is 00. Keep every take. The album's image links are generation instructions, not generated pictures.
+Use the [illustrated script](README.md) and its numbered prompts. This replaces the previous running order. Written assets only. Use only a gallery picture Nir approves as the couple reference for 12. The old billboard experiment remains a separate teaching example. Save new takes as `rehearse-01-01.png` (picture, take), `rehearse-01-02.png` and so on. Cover is 00. Keep every take. The album's image links are generation instructions, not generated pictures.
+
+Nir and his girlfriend love each other. In both cuts, let us see her reach for him and his answer. In the song, let the warmth come through on “our” and “we”. Sing the flight past the edge of the world with a smile: she surprises him, he delights in keeping up.
 
 ## Sound
 
@@ -104,7 +106,7 @@ One six-second shot per row, no extra slate. Use the numbered video prompt, or a
 
 | In | Shot and sound | Words |
 |---|---|---|
-| 00:00 | 01, silent gallery, four guitar notes | Nir: She likes water lilies. I know which way I'll be looking. |
+| 00:00 | 01, she squeezes his hand, he squeezes back, four guitar notes | Nir: She likes water lilies. I know which way I'll be looking. |
 | 00:06 | 02, berry above the bed, clock | Nir: I want one minute in that room. How long have we got? |
 | 00:12 | 03, alarm clock turns, bag rustles | Nir: Why am I awake worrying about money while my computer sleeps? |
 | 00:18 | 04, page to window, chess clock | Nir: What if a million computers could work together while we slept? |
@@ -113,7 +115,7 @@ One six-second shot per row, no extra slate. Use the numbered video prompt, or a
 | 00:36 | 09, world turns, cut to the empty chair | Q4: Thirty-two countries. Who's left? / Nir: My father. |
 | 00:42 | 11, cut between her question and his face | Date: So why did you swipe right? / Q4: We rehearsed this. |
 | 00:48 | 12, wide, steady, score stops | Nir: I'm doing this for the woman I love. Do it for the people you love. |
-| 00:54 | Hold on her hand, then end card | Nir: No fate but what we make. Right now. |
+| 00:54 | Hold on their joined hands over his heart, then end card | Nir: No fate but what we make. Right now. |
 
 ## Station film | 4 minutes 30 seconds
 
@@ -121,7 +123,7 @@ Use each matching numbered keyframe for the establishing hold and details; use i
 
 ### 00:04–00:30 · 01 · The present
 
-Joystick click, Q4 holding the daisy, then a long quiet look down the bench.
+Joystick click, Q4 holding the daisy, then the couple nestled together on the bench. Keep their joined hands and both smiles in frame as she squeezes his hand and he answers.
 
 Q4: Have you ever considered flowers?
 
@@ -199,7 +201,7 @@ Nir: I don't have to be strong enough to knock down the last domino. I only have
 
 ### 04:06–04:30 · 12 · The embrace
 
-Hold the wide shot. No push into the sunglasses. Leave the last six seconds for the end card over the last held frame. No additional appeal spoken after the last line.
+Hold the wide shot as she hugs him closer and he squeezes her hand over his heart. No push into the sunglasses. Leave the last six seconds for the end card over the last held frame. No additional appeal spoken after the last line.
 
 Nir: Hasta la vista or no problemo? You choose. Now.
 

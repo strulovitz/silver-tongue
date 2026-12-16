@@ -34,7 +34,7 @@ placement = [
 ]
 motion = [
     'Follow the brass curve of the handle as his hand hesitates and finally opens the door. End on one water lily in a glass.',
-    'Animate only the imagined museum visit. Hold a three-quarter profile on both of them. She leans a little closer to the pond. His gaze leaves the canvas and settles on her. Her expression lights up. Stay on his answering smile for two seconds. No talking, no magical motion in the painting.',
+    'Gallery only, no inset. Start in the embrace. Still looking at the lily, she gives his hand a little squeeze and settles closer. He gently squeezes back, his eyes on her. Hold their smiles and joined hands for two seconds. No talking or movement in the painting.',
     'A patch of blue light moves across the bedroom ceiling. Ease towards the strawberry. The leaf trembles. Leave the fruit still in reach.',
     'Nir turns the alarm clock to face Q4. One amber eye opens a fraction. The robot pulls the bag one inch higher. Hold.',
     'A page glides towards one lit window, turns edge-on and reveals a chessboard. A Worker proudly lifts the knight. End on the Queen comparing the options.',
@@ -45,7 +45,7 @@ motion = [
     'The three transparent globes turn in lockstep. Slow to a stop with one country vertically aligned across all three. Rack focus onto the paper in Nir’s hand.',
     'As the older hand turns the monitor aside, Nir lowers his hands and listens. Behind him Q4 silently rolls up the enormous graph. Never reveal the father’s face.',
     'Start on the young man at the restaurant, no spy insert. His date raises one eyebrow. Tilt down to the open bag; the small robot looks up in alarm. Keep the four phone bars stable.',
-    'A single eye-level locked-off wide shot of the stationary motorcycle. Her scarf stirs in a breeze. Her arms tighten very slightly around him. He holds our gaze. Neither rides away. No inserts, lens imagery or new objects. End on two seconds of perfect stillness.'
+    'A single eye-level locked-off wide shot of the stationary motorcycle. Her scarf stirs in a breeze. Her arms tighten very slightly around him. He answers with a gentle squeeze of her hand over his heart, holding our gaze. Neither rides away. No inserts, lens imagery or new objects. End on two seconds of perfect stillness.'
 ]
 
 
@@ -77,6 +77,10 @@ def render():
         head = 'Draw ONE finished landscape comic illustration, 1536 by 1024, aspect ratio 3:2. Thin white gutters only between distinct views. Yellow title strip, legible black capitals, white speech balloons and yellow caption boxes.'
         yield f'art-{num}.txt', '\n\n'.join([head,style,*people,frame,placement[i], 'Exact lettering, in reading order. No other text, logos or signature.\n'+legend])
         clean = 'Create one six-second 16:9 comic shot at 24 fps. A single continuous view. Use the following art direction for the setting, then animate ONLY the detail specified in MOTION. No lettering except visible shirt print, no dialogue, borders, balloons, cuts or face changes.'
+        if i == 1:
+            gallery = frame.split('The big picture is the answer: ', 1)[1]
+            frame = gallery[0].upper() + gallery[1:]
+            people.remove(q4)
         yield f'video-{num}.txt', '\n\n'.join([clean,style,*people,frame,'MOTION: '+motion[i]])
 
 

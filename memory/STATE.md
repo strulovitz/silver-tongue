@@ -1,5 +1,7 @@
 # STATE
 
+16 December 2026, Nir's standing rule: Nir and his girlfriend love each other. Make their mutual affection unmistakable in every portrayal. Read the mutual love amendment in bible/AMENDMENTS.md. The first distant gallery take is not an approved couple reference.
+
 Standing quality rule: apply the Bible's GIVE THE WHOLE PROJECT YOUR BEST WORK amendment to every assignment. For lyrics read the worked example in new_testament/03-sound.md. Nir approved the Monet/day, fate/wait, awake/make chorus.
 
 15 December creative override: read THE HUMAN STORY COMES FIRST in bible/AMENDMENTS.md before any creative work. Episode 002's technical concept was rejected. Interview complete. See memory/RESUME-ASTRA-2026-12-15.md for the next step.

@@ -1,5 +1,7 @@
 # THE FROZEN CARDS
 
+Relationship direction, separate from the appearance cards: Nir and his girlfriend love each other. When both appear, put that fact and a concrete sign of affection from each into the standalone prompt. Preserve her individuality and their natural ease together.
+
 The quoted paragraph under each name is the card: copy it word for word into every image prompt that shows that character. The "Who he is" or "Who they are" line after it is the role, for the story only; do not put it into the image prompt.
 
 Both are copied from bible/PART-08.md section 8.4. The NIR card and his role are the latest corrected versions from bible/AMENDMENTS.md; the second correction replaces the earlier one and is now frozen.

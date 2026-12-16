@@ -1,5 +1,7 @@
 # TRUE MATERIAL ABOUT NIR
 
+- Nir and his girlfriend love each other. Their love is mutual. The imagined gallery visit illustrates it.
+
 From bible/PART-08.md section 8.6, plus the two facts added by the amendment of 2026-12-14.
 
 - He cannot code. Everything is built by AI at his direction.

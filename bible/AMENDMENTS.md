@@ -164,3 +164,11 @@ Append these instructions to the creative handoffs within existing size limits:
 CRAFT: Give every medium the care you give code. Use one unmistakable human detail, earn the turn and revise before delivery. Keep character true.
 
 SONGS: Pair audible end rhymes with natural sung stresses. Make each rhyme add meaning. Plant the ending and change the last chorus to reveal it. Reject filler or a rhyme that falsifies the person.
+
+## NIR AND HIS GIRLFRIEND LOVE EACH OTHER — 16 December 2026
+
+Nir's correction, binding across the series and every medium: Nir and his girlfriend love each other. Their love is mutual, present and familiar. The gallery visit is imagined; the love is real. Never frame it as a distant admiration, a courtship still to be won or a reward for success.
+
+In every relevant brief, comic, standalone image or motion prompt, film, song and lesson, give each person a way to express that love. Keep her own interests and initiative. She can be absorbed in Monet and still draw him closer. He can address the reader and still return her embrace. Show the response as carefully as the gesture. In music, listen for the ease of a shared life. Never invent private testimony, conversations or events.
+
+Before a paid take, cover the lettering or mute the scene. What does each of them do that tells us they love each other? If the only answer is the title or the narrator's declaration, revise the direction first. Carry this rule into every creative handoff.

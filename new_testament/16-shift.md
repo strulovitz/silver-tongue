@@ -1,5 +1,7 @@
 # 16. The foreman's book: finish a day and hand it over cheaply
 
+Every creative handoff must say: Nir and his girlfriend love each other. Name how each shows it in the scene. Check the standalone prompt too: the next artist may never see the script.
+
 Carry Nir's whole-project craft standard across shifts. Give the next writer the human detail, the intended effect, the correction that must survive, and the test for a good result. In a comic, cover the words and follow the eyes. In film, watch the cut muted. In a lesson, try the exercise without its answer. In an interface, try the decision with one glance. For songs use the paired-rhyme and meaning pass in 03 before recording. If the chosen detail could be replaced with anything and the piece would still work, look for a more revealing one.
 
 Every creative shift starts with the human-story amendment and the interview. Pass on what the person wanted, the choice they made and what remains uncertain. If a newer AI solving the bug would erase the whole story, stop and reconsider. Give the machinery its own close-up in Moodle.

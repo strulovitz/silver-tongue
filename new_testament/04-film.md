@@ -1,5 +1,7 @@
 # 04. Edit before spending frames
 
+Nir and his girlfriend love each other. Watch their scenes muted. Keep both the gesture and the answer in frame, even in a phone crop: she squeezes his hand and he squeezes back. A cut after only the first gesture can make mutual love look one-sided.
+
 ## Paper trailer made from the existing overview
 
 This is a timing exercise for a local editor. It is not a production assignment or an announcement that a release exists. Sources are the numbered wide panels in `story/episodes/001/`. Use still crops only for these lettered pictures. Never feed a balloon or lettering to an animation tool. Do not pay for a moving shot to settle a question a still edit can answer.

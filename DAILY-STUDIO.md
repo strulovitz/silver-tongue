@@ -1,5 +1,7 @@
 # Silver Tongue | Low-cost daily production with DeepSeek Flash
 
+Nir and his girlfriend love each other. Check for warmth and affection from both in every relevant song, picture and film. Preserve approved lyrics. Use only a couple reference Nir likes.
+
 Nir operates the GUI and chooses takes. One screen, one beginner step, then WAIT. Only the job he names. No unattended work, subagents, installs, downloads, paid services, API calls or system changes. Keep private windows off camera.
 
 ## Spend once on the idea

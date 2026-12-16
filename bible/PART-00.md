@@ -4,6 +4,8 @@ Written by the architect (Claude Fable) for Nir Strulovitz, 13 December 2026.
 
 ## 0.1 What we are building
 
+Standing story rule: Nir and his girlfriend love each other. Show that love in both directions. Read the 16 December 2026 mutual love amendment in [AMENDMENTS.md](AMENDMENTS.md) before creative work.
+
 Two things, on equal footing. Each feeds the other.
 
 THE APP. Silver Tongue prepares one person ("our guy") for one real conversation and then helps him during it.

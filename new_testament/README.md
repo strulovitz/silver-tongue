@@ -6,6 +6,8 @@ Nir's standard for the whole project: bring the same invention and care to every
 
 ## First five minutes
 
+Nir and his girlfriend love each other. This is a fact of the story across all media. Read the [mutual love amendment](../bible/AMENDMENTS.md) and carry it into every creative brief. Give each of them a gesture, choice or response that makes their affection unmistakable.
+
 Human story first. Read the 15 December human-story amendment in `bible/AMENDMENTS.md` and chapter 01 before choosing any creative subject. Follow the person through the day in the comic, music and film. Take the machines apart in the classroom. For the next builder read 16, then the chapter for the assigned boundary. For engineering exercises see case m0038 and the two-name example in 06.
 
 ## Map of the workshop

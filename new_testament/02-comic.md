@@ -1,5 +1,7 @@
 # 02. How a page earns the last frame
 
+Nir and his girlfriend love each other. Cover the title and balloons. Can you see how each loves the other? In the gallery she nestles into his shoulder, his arm holds her close, and their fingers interlace. Her eyes can stay on Monet. His can stay on her.
+
 Before layout, describe the human choice in plain language. Imagine the software problem disappeared overnight. Would someone still turn the page? Find an action, a relationship or an absence that makes them want to. Give the same human question to the songwriter, filmmaker and narrator. The technical voice exercises below are practice only.
 
 ## A visual sentence from the introduction

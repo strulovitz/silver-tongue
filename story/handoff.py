@@ -17,6 +17,7 @@ CRAFT = (
     "CRAFT: Give every medium the care you give code. Use one unmistakable human detail, "
     "earn the turn and revise before delivery. Keep character true."
 )
+LOVE = "Nir and his girlfriend love each other. Show affection from both in every portrayal, including standalone prompts."
 SONGS = (
     "SONGS: Pair audible end rhymes with natural sung stresses. Make each rhyme add meaning. "
     "Plant the ending and change the last chorus to reveal it. Reject filler or a rhyme that falsifies the person."
@@ -110,7 +111,7 @@ def build_comic(pages=1, episode=2, station=2, log_path=None):
     )
     count = read("story/apostles/count.txt")
     parts = [
-        read("story/book/brief.md"), " ".join((TONE, HUMAN, CRAFT)), read("story/book/style.md"), cards, WORLD,
+        read("story/book/brief.md"), " ".join((TONE, HUMAN, CRAFT, LOVE)), read("story/book/style.md"), cards, WORLD,
         f"Station: {station}. Episode: {episode}. Apostles: {count} of 12.",
         "THE STORY SO FAR\n" + read("story/so-far.md"),
         "THE SCRIPT OF THE LAST EPISODE\n" + last_script(),
@@ -123,7 +124,7 @@ def build_comic(pages=1, episode=2, station=2, log_path=None):
 
 def build_sidedish(requested="DEVLOG", notes="No earlier episode in this station"):
     text = (
-        f"FOLLOW-UP, SIDE DISH. Build on the episode you just wrote. {HUMAN} {CRAFT} {SONGS} Notes from earlier episodes of this "
+        f"FOLLOW-UP, SIDE DISH. Build on the episode you just wrote. {HUMAN} {CRAFT} {LOVE} {SONGS} Notes from earlier episodes of this "
         f"station: {notes}. Write only these sections: {requested}. The tools and the input each one expects: "
         "No external tool is needed for the requested Devlog. Sections available: === SONG === (title, style "
         "line, lyrics with [verse] [chorus] [bridge]) ; === FILM === (numbered shots: source panel or full "
@@ -165,7 +166,7 @@ def build_architect(question=None):
         )
     specification = bible_section(1, "1.13")
     parts = [
-        read("story/book/brief.md") + "\n\n" + ARCHITECT_RULES,
+        read("story/book/brief.md") + "\n\n" + LOVE + "\n\n" + ARCHITECT_RULES,
         "THE KIND OF REQUEST: ENGINE TUNING\n\nTHE QUESTION\n" + question,
         "THE RELEVANT SPECIFICATION\n" + specification,
         "THE TRIMMED MATERIAL\n" + trimmed_engine_report(),
