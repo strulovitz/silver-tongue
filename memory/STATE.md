@@ -2,6 +2,12 @@
 
 **Production: [DeepSeek studio handoff](../DAILY-STUDIO.md).** Interview complete. Episode 002 is Moodle page 62, linked from overview 61. Follow the handoff and the latest verified output, one item at a time.
 
+## 17 December 2026, 02:00 — Suno music experiments complete; continue tomorrow
+
+Nir tested the same lyrics, "As Long as She Likes", in Suno with 12 gender-neutral Gen Z styles in the research order. All 12 downloads were moved out of `~/Downloads` into `story/music/suno/` with per-take notes and grades. Summary and ranking: [story/music/suno/README.md](../story/music/suno/README.md). Grades: country/classic rock 9.5, Y2K alt-rock/indie sleaze 9.5, alt-pop 9, K-pop 9, alt-R&B 8.5, shoegaze/zoomergaze 8.5, J-pop 8.5, Latin 8.5, hip-hop/trap 8, hyperpop 8, Afrobeats/Amapiano 8, bedroom pop/lo-fi 7.
+
+Local ACE-Step Take A (the written acoustic style) was saved as `~/ace-step/outputs/002-lilies-A-01.mp3` (3:30, MP3) and Nir disliked it. The first local neutral style prompt was prepared at `story/episodes/002/rehearse/songs/as-long-as-she-likes/styles/01-hip-hop-melodic-trap.txt` but not generated. Next session: try only the liked styles in local tools, starting with the top style country/classic rock revival in ACE-Step; later Ruach, and MiniMax Music on the Windows 11 laptop with opencode DeepSeek. Keep the same lyrics and 210-second settings unless Nir changes them. Ask Nir which style to run first.
+
 Episode 002: use the [current comic](../story/episodes/002/rehearse/README.md) and [three-song plan](../story/episodes/002/rehearse/production.md#sound). Keep all three songs. “As Long as She Likes” is in `rehearse/production.md`; “The First Domino” and “I Thought of You” are in `rehearse/music.md`. Nir is certain Big AI will kill all mankind unless stopped. The old payroll story is background, never a current demand. Address the public: use the projects, share them with people who need them, help each other run AI locally, and join the Hive.
 
 16 December 2026, Nir's standing rule: Nir and his girlfriend love each other. Make their mutual affection unmistakable in every portrayal. Read the mutual love amendment in bible/AMENDMENTS.md. The first distant gallery take is not an approved couple reference.
