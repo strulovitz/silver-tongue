@@ -4,6 +4,7 @@ The prose, captions and dialogue are copied from README.md exactly; this file ad
 only HTML wrappers and picture tags for the pictures that already exist on the website.
 """
 from html import escape
+import hashlib
 from pathlib import Path
 import re
 import sys
@@ -26,10 +27,12 @@ def plain(text: str) -> str:
 
 
 def picture(num: str, alt: str, hero: bool = False) -> str:
-    if not (IMAGES / f'ep002-{num}.png').is_file():
+    path = IMAGES / f'ep002-{num}.png'
+    if not path.is_file():
         return ''
+    version = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
     size = 'img-fluid w-100 rounded-3 shadow' if hero else 'img-fluid'
-    return f'<p><img src="{IMAGE_URL}/ep002-{num}.png" class="{size}" alt="{inline(alt)}"></p>\n'
+    return f'<p><img src="{IMAGE_URL}/ep002-{num}.png?v={version}" class="{size}" alt="{inline(alt)}"></p>\n'
 
 
 def render() -> str:
