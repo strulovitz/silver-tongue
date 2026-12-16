@@ -114,7 +114,7 @@ j. The watch, and a phone that works with no laptop, come after Christmas (Part 
 k. The APK on GitHub comes before Google Play. Google Play follows when twelve testers have completed fourteen days.
 l. The app is free. Nothing is sold.
 m. Which models are already installed on Nir's computers does not matter. Download candidates and pick the best (Part 6).
-n. Series tone: the cast teases Nir without mercy, and he can take it. Two things are never a joke: the extinction of mankind and the Hive as its salvation. The enemy, Big AI, is named Satan in Nir's own voice. Nir is never named a savior; the story implies it. Nir's girlfriend never appears and no detail about her is ever given. The truth is the guide: episodes follow what really happened.
+n. Series tone: the cast teases Nir without mercy, and he can take it. Two things are never a joke: the extinction of mankind and the Hive. The enemy, Big AI, is named Satan in Nir's own voice. Centre the mission and the reader's choice. Show Nir and his girlfriend's mutual love in the agreed scenes. Keep private conversations private and distinguish imagined scenes from actual events.
 
 ## 0.8 Repository layout (github.com/strulovitz/silver-tongue)
 

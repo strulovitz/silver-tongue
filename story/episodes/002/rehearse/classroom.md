@@ -25,7 +25,7 @@ Here is the assignment we gave four tools. [Read the actual prompt](../panel-01-
 
 **Deliverable.** Give a colleague a two-sentence edit note: “Keep this detail because… Change this detail because…” No vague request for higher quality. In an interview, a sales illustration or a safety briefing, the same skill tells you whether a viewer will attribute an action to the right person.
 
-**A harder editorial decision.** The favourite picture lost its position as the opening of the new script. The author wanted the story to start with the woman he loves. The poster gets one beat in picture 9. Saving a beautiful drawing and cutting a scene are compatible. The original survives here as the teaching example.
+**A harder editorial decision.** The favourite picture lost its position as the opening of the comic. The author wanted the story to start with the woman he loves. Saving a beautiful drawing and cutting a scene are compatible. The poster survives here as the teaching example. Finish with [Where are you looking?](production.md#moodle-update).
 
 ## Category 6 · How to build a start-up when you have nothing
 

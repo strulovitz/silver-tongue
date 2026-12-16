@@ -1,6 +1,6 @@
-# Silver Tongue | The First Domino and They Left Me Tuesday
+# Silver Tongue | The First Domino and I Thought of You
 
-The third song, [As Long as She Likes](production.md#episode-song--as-long-as-she-likes), has its own style and lyrics in the production book. The anthem voices Nir's conviction and his proposed way to stop Big AI. The rehearsal and the future he imagines are dramatizations. Sunday and Monday are the two days in his argument about hiring an inventor, not an account of a job offer.
+The third song, [As Long as She Likes](production.md#episode-song--as-long-as-she-likes), has its own style and lyrics in the production book. The anthem voices Nir's conviction and his proposed way to stop Big AI. The second song follows an imagined chain of people sharing the projects. It is an invitation, not a report of user outcomes.
 
 ## The First Domino
 
@@ -77,77 +77,87 @@ Not you. Not me. But either one
 Can tip the first and start the run.
 ```
 
-## They Left Me Tuesday
+## I Thought of You
 
-The inventor's song. Sunday gives away yesterday's work. Monday could buy control of tomorrow's. The last chorus gives Tuesday to the listener. The bridge belongs to the same couple as the gallery scene, imagining work and a family on the road.
+One person gets a message before an interview. By the end, the person who needed help is sending it. Each singer knows something about the next person's life. Let that be the reason to pass a project on. The first song explains how the Hive works; this one shows how people get there.
 
 Style prompt:
 
 ```text
-English comic story song, 4/4 at 108 BPM, lightly swung acoustic guitar, walking upright bass, brushed snare, dry upright piano. Adult male inventor, amused, precise conversational delivery. A low backing voice echoes “Tuesday” once per chorus. Give “free” and “me” a beat of silence each. In the bridge lose the rhythm section, keep the guitar, sing tenderly to one person. Bring back the bass alone under the father's verse, full trio on the last refrain. End on two suitcase latches clicking shut.
+English acoustic pop story song, 4/4 at 104 BPM. Fingerpicked guitar, warm bass, brushed snare and a two-note piano figure like a message arriving. Open with a single conversational voice, almost speaking. A different adult voice takes each verse. Pass the melody from one singer to the next, retaining earlier voices in the refrain. Clear diction, playful on the games, gentle and unhurried on the medical verse. Build to a roomful of voices on “the Hive”. Drop to the opening voice and the same two piano notes for the last message.
 ```
 
 Lyrics:
 
 ```text
 [Verse 1]
-On Sunday, take my code for free.
-On Monday, would you hire me?
-If every line is yours to keep,
-What are you buying while I sleep?
-
-The right to keep my next design
-From going up for free online.
-The one idea you couldn't get
-Is one I haven't thought of yet.
+The night before my interview,
+Four words lit up: “I thought of you.”
+I tried my joke on Silver Tongue.
+The punch line died. The night was young.
+I got to make my worst mistake
+With nothing but my sleep at stake.
 
 [Chorus]
-They left me Tuesday. Big mistake.
-A whole damn day of things to make.
-First-class peanuts on one flight
-Could put us in Japan tonight.
+Pick one and try it. Give it a go.
+Who could use it? Someone you know.
+Send them the link. One line will do:
+“I tried it out. I thought of you.”
 
 [Verse 2]
-To show the Hive at work one night,
-I built a stage of glass and light.
-Six panes, a dragon overhead,
-And Ghost was what I made instead.
+You hate the sums they make you do?
+Here's one that you can fly straight through.
+At Peak Together, come and see
+The world of Descent Q E D.
+
+With Ghost, a dragon hides from me
+Behind the branches of a tree.
+I lean a little to the right.
+Two yellow eyes come into sight.
+
+[Verse 3]
+You send me clips of anime.
+Two links are coming back your way.
+Learnime and AlphaBabes. Both grew
+From love for someone who loves it too.
+
+[Chorus]
+Pick one and try it. Give it a go.
+Who could use it? Someone you know.
+Send them the link. One line will do:
+“I tried it out. I thought of you.”
+
+[Verse 4]
+You asked what made the market fall.
+One headline can't explain it all.
+My book is free. Why does the news
+Make one stock gain, another lose?
+
+You send me headlines every day.
+Let's see what Crystal Balls will say.
+Save its forecast. In a week,
+We'll let the real headlines speak.
 
 One pill, a cough, another pill.
 What if the first one made you ill?
-That yellow arrow by your bed
-Runs back to what the paper said.
-
-[Chorus]
-They left me Tuesday. Big mistake.
-A whole damn day of things to make.
-First-class peanuts on one flight
-Could put us in Japan tonight.
+With Second Opinion, find the link.
+Ask your doctor what they think.
 
 [Bridge]
-Two laptops shut. Two wedding bands.
-She takes my face in both her hands.
-I kiss her back. The lights go out.
-Suzuka gives a single shout.
-
-[Verse 3]
-I guessed the news a week ahead.
-It took an hour before Dad read
-One forecast through. Then, in a minute,
-He showed me what was missing in it.
-
-My crystal ball was far too wide.
-I put your next five minutes inside.
-That line that comes an hour too late
-Could come the night before your date.
+You taught me how to run the code.
+I taught the couple down the road.
+We run AI on our machines.
+We choose to share. Here's what that means:
+One page for me, one page for you.
+A thousand homes can search it through.
+The job that kept me up till five
+Can go to hundreds in the Hive.
 
 [Final chorus]
-They left us Tuesday. Big mistake.
-Think what a million homes could make.
-One little phone. The shadow grows.
-Five ever larger dominoes.
-
-[Outro]
-I can't knock down the last. Can you?
-The first one's small enough for two.
+I tried it out. Now I know
+Just where that little link should go.
+A friend's got an interview at two.
+This time I'm typing, “I thought of you.”
 ```
+
+For the lyric video, use the actual project names on the beats where listeners might want to look them up: Silver Tongue, Peak Together (Descent QED), Ghost, Learnime, AlphaBabes, Investing in the End of the World, Crystal Balls, Second Opinion and the Hive. Show the yellow arrows leading back to the source paper. Show one person helping another run AI locally before the Hive joins the computers. End with the link being sent, not an inventor's portrait. Only show verified destinations and label work still in development.

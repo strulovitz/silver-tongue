@@ -6,7 +6,7 @@ Nir and his girlfriend love each other. Read the lyric without music or pictures
 
 How do you give someone time when you're afraid of running out of it yourself? The fare he cannot afford leads to the computer he wants working while he sleeps, the idea behind the Hive. The bridge changes the unit of account from the price of a café seat to the value of the last minute on Earth. It asks the listener to put someone they love in the picture.
 
-From the [current draft](../story/episodes/002/rehearse/production.md):
+From the [current lyric](../story/episodes/002/rehearse/production.md):
 
     She finds a lily, palest pink,
     And leans so close I almost think

@@ -2,6 +2,8 @@
 
 ## The mission comes first — 16 December 2026, Nir's correction to Part 10.3
 
+The audience is the public. The history of offers and hiring is background, not a demand for money or a threat to companies. Give people a reason to use each project and pass it to someone else. Show how that chain can lead to people running AI on their own computers and joining the Hive. Explain unfamiliar references or leave them out.
+
 In Nir's voice this is a conviction: Big AI will kill all mankind unless stopped. His goal is to collapse the business of the Silicon Valley companies funding that race by making their customers independent of them. Show how an ordinary person tips the first domino. Never substitute a powerful man, the inventor's hometown or a celebration of the inventor for the mission. Retire the lit-window anthem idea. Keep all three songs.
 
 Corrections from the architect, appended verbatim. An amendment overrides the part it names.
@@ -56,7 +58,7 @@ RULE E. What every hand-off starts with. Replace the long fixed background (stor
 
 RULE F. The comic hand-off (daily). Contents, in this order, and nothing else:
 1. The short background of Rule E.
-2. The tone, verbatim: "TONE: the cast teases Nir without mercy and he gives it back. Two things are never a joke: the extinction of mankind and the Hive. Big AI is named Satan in Nir's voice. Nir is never called a savior; the story implies it. His girlfriend never appears; she is only the suitcase. Events come only from the log; how the machines look and talk is invented. Short balloons, fast, deadpan, for readers in their twenties."
+2. The tone: use the current TONE and LOVE instructions in `story/handoff.py`. The mission is central. Nir and his girlfriend appear together in the agreed scenes.
 3. The style card (story/book/style.md).
 4. The cards of NIR, Q4, SEEKER and THE ARCHITECT, and the card of any other character named in today's log. Not the other cards.
 5. The world, verbatim: "WORLD: Neo-Haifa, an anime cyberpunk port city on a mountainside at night. Above it floats the Cloud, an immense beautiful white cloud with a thread of light into every window: Big AI. Nir's small room has two gaming computers, a window on the bay, and a travel suitcase on the wardrobe."

@@ -1,6 +1,6 @@
 # What If You Could Rehearse Tomorrow? | Production book
 
-Use the [illustrated script](README.md) and its numbered prompts. This replaces the previous running order. Written assets only. Use only a gallery picture Nir approves as the couple reference for 12. The old billboard experiment remains a separate teaching example. Save new takes as `rehearse-01-01.png` (picture, take), `rehearse-01-02.png` and so on. Cover is 00. Keep every take. The album's image links are generation instructions, not generated pictures.
+Use the [illustrated script](README.md) and its numbered prompts. Use only a gallery picture Nir approves as the couple reference for 12. Cover is 00. See the [studio handoff](../../../../DAILY-STUDIO.md) for naming, saving and publishing. The album's image links are generation instructions, not generated pictures.
 
 Nir and his girlfriend love each other. In the imagined gallery she draws him close and he kisses her. On the stationary Harley she holds him, he cups her hand over his heart, and his gaze turns to the reader. The last question in the bridge is for that reader.
 
@@ -9,7 +9,7 @@ Nir and his girlfriend love each other. In the imagined gallery she draws him cl
 Three songs, each with its own style and lyrics:
 
 1. [The First Domino](music.md#the-first-domino) — the series anthem. Someone wants a second date. A phone gives them a reason to use AI at home, link machines into Hives and stop paying the Silicon Valley companies racing to build Big AI. Nir is certain that unless stopped, Big AI will kill all humanity. The mission is to save mankind. Use the selected melody for the short opening and closing instrumentals.
-2. [They Left Me Tuesday](music.md#they-left-me-tuesday) — the inventor's song. The payroll argument leads through Ghost, Second Opinion and Crystal Balls to Dad's insight, Silver Tongue and the first domino. The bridge imagines the couple at the Japanese Grand Prix.
+2. [I Thought of You](music.md#i-thought-of-you) — the public invitation. Try a project that solves a problem for you. Share it with one person who could use it. Teach each other to run AI at home and connect the computers through the Hive.
 3. [As Long as She Likes](#episode-song--as-long-as-she-likes) — the love song. How do you give her time when you fear the world is running out of it?
 
 In the film, let the tick become the click of her joystick, a chess clock and a restaurant spoon. Stop the clock when he looks at her. In the love song, bring back the anthem's D, F, A, G on “minute” as the price of a café seat gives way to the value of the last minute on Earth.
@@ -106,8 +106,10 @@ Let the sung couplets land in pairs. Carry the same long vowel through Monet, da
 
 ## Voice direction
 
-Reuse the original designed [voice descriptions](../album/film.md) for the returning cast, never a real voice clone. Nir: let the thought arrive halfway through a sentence, especially when he discovers the computer is sleeping. Q4: a sincere expert in solving entirely the wrong problem. Neither of them plays for a laugh in pictures 5, 6, 8 or 12. His father and girlfriend have no invented speech. The two date characters are fictional adults.
+Use original designed voices, never a real voice clone. Nir: let the thought arrive halfway through a sentence, especially when he discovers the computer is sleeping. Q4: a sincere expert in solving entirely the wrong problem. Neither of them plays for a laugh in pictures 5, 6, 8 or 12. His father and girlfriend have no invented speech. The two date characters are fictional adults.
 
+- Nir: Adult male English, a light natural Israeli cadence, low middle pitch, an audible smile that arrives half a syllable before the joke, quick when explaining a mechanism, suddenly plain and slow when the price is personal. No grand announcer resonance. Test: “She likes water lilies.”
+- Q4: Small, earnest adult alto, very close, clear consonants, short breaths, one upward interval of curiosity. No cartoon baby voice, no digital stutter. Deliver devastating observations as practical help. Test: “Have you ever considered flowers?”
 - Date voice design: warm conversational English, relaxed, late twenties, smiling at a private joke, genuinely curious, no sarcasm. Test line: “So why did you swipe right?”
 - Young man voice design: bright adult tenor with the first breath of a carefully prepared answer, followed by an unexpectedly quiet, confidential admission. Test line: “She wasn't this pretty in rehearsal.”
 - Pronounce Q4 as Cue Four. Record each line alone, with half a second of quiet before and after. The speaker-labelled lines in the album are the exact moving-comic dialogue. All narrator text below is written for the designed comic voice of Nir.
@@ -225,7 +227,7 @@ End card on both cuts: “STRULOVITZ AND THE 12 APOSTLES / www.strulovitz.org / 
 
 ## Moodle update
 
-Keep [the seven-image experiment and the six-box app exercise](../album/classroom.md). Replace the final paragraph of the first lesson and add the following exercises as the closing pair. The earlier example is a workshop take, not the opening of this album. The seven images are linked from that lesson. The live video URL must come from Nir.
+Use [the seven-image experiment and the six-box app exercise](classroom.md). Add the following exercises as the closing pair. The seven images are linked from the first lesson. The live video URL must come from Nir.
 
 **Art — Where are you looking?** Look at the gallery with all the words covered. Point at the subject of her attention. Now point at the subject of his. If you pointed at the same thing twice, the drawing lost the story. Sketch two dots and two arrows on paper, then ask the artist for only the eye-line change. Try the same test on the last picture. Whom does Nir look at now? What tells you the couple shares the viewer's fate? Answer: her gaze goes to the painting, his to her, then his to the reader. The embrace carries what is at stake. Turn in a pair of thumbnails and your one-sentence edit note.
 

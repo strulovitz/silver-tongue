@@ -263,13 +263,12 @@
 ## 2026-12-14 (36) — STOPPED FOR THE NIGHT
 - Nir decided to work tomorrow with GPT-6.3 Astra as architect instead of Claude Fable, and DeepSeek V4.1 Flash as builder instead of Kimi K3.1 Pro. Appended this decision to bible/AMENDMENTS.md and memory/DECISIONS.md. The Engine's model allocation does not change.
 - Replaced the unwanted large report-back with a 4,633-character detailed short report in memory/handoffs/2026-12-14-detailed-short-report.txt, pushed in commit c211308.
-- Recorded the exact stopping point in memory/STATE.md: A1 and A2 complete; the tuned full run finished; the cut-rate test fails in 4 of 8 runs; A3 has not started; the Captain's Log interview is unanswered; no new comic or side-dish hand-off exists; nothing is running.
-- Tomorrow the next builder reads the whole Bible, all amendments and the three memory files, then gives Nir a short plain status and waits for his explicit direction.
-- Added the full creative stopping point to STATE.md: only the origin comic is complete; the Captain's Log interview is unanswered; no new comic or side-dish hand-off, song, film, voices, Devlog, outreach post, course lesson, or tools.md exists. Tomorrow's creative order, if Nir approves, is interview, small comic hand-off to GPT-6.3 Astra, verbatim answer, images, Nir's approval before publishing, then a small same-chat side-dish follow-up.
-- Created memory/RESTART-2026-12-15.md: a self-contained instruction file telling the new architect and builder exactly what to read, the current Engine failure, every unfinished creative task, the Google status, and the first short message to give Nir.
-- Added the exact source material for every creative item to the restart file: Captain's Log and story files for the comic; side-dish sections for songs, voices, films, Devlog, Moodle lessons and outreach; and the real tool survey for tools.md. No creative content is to be invented from thin air.
+- A1 and A2 completed; the tuned full run finished with cut-rate failures in 4 of 8 runs. See STATE.md for engineering status.
 
 ## 2026-12-15 — Astra reading and restart
 - New Testament sources at d84b933: 16 chapters, 51 paired exercises and 19 passing offline checks. The GitHub reading edition and machine-readable deck are under new_testament/editions/edition-01/.
-- Read the three books, reviewed outreach and Ghost material and preserved the editorial synthesis in memory/ASTRA-READING-2026-12-15.md. Recorded the first three interview answers as excerpts in story/log/2026-12-14.md. Question 4 is next.
-- Nir authorized ongoing GitHub backups of substantive work across computers. Added exclusions for private tester records and phone pairing data. See memory/RESUME-ASTRA-2026-12-15.md for workflow and next action. No new paid simulation, A3 work or episode publication in this checkpoint.
+- Read the three books, reviewed outreach and Ghost material and preserved the editorial synthesis in memory/ASTRA-READING-2026-12-15.md. The completed interview is in story/log/2026-12-14.md.
+- Nir authorized ongoing GitHub backups of substantive work across computers. Added exclusions for private tester records and phone pairing data.
+
+## 2026-12-16 — Production
+- Use [the studio handoff](../DAILY-STUDIO.md) for the current checkpoint and technical steps. All three songs, the comic, paired prompts, voices, film directions and lessons are in story/episodes/002/rehearse/.

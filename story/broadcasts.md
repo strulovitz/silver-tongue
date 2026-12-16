@@ -10,7 +10,7 @@ Title pattern: Silver Tongue LIVE #NNN | A specific question or adventure
 
 Silver Tongue LIVE #001 | Can Free AI Beat GPT Image? Three Local Models vs. OpenAI
 
-Art course: Episode 002, picture 1. [Original prompt](episodes/002/panel-01-prompt-01.txt) and [desktop results](episodes/002/comparison/desktop-results.md). Keep both Standard and High for Qwen Image 2.1, Krea 2 Turbo and MiniMax H3-Image. Use the same prompt for GPT Image 2.6 Sunburst. Record the YouTube link when Nir supplies it.
+Art course: [seven-image poster comparison](episodes/002/rehearse/classroom.md), [original classroom prompt](episodes/002/panel-01-prompt-01.txt) and [desktop results](episodes/002/comparison/desktop-results.md). Record the YouTube link when Nir supplies it. For the current comic use [the studio handoff](../DAILY-STUDIO.md).
 
 ## Possible future titles, not a schedule
 

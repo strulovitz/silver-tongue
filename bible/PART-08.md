@@ -21,7 +21,7 @@ The message, in one breath: the AI in your own machine answers to you; the AI in
 3. Two things are sacred: the extinction of mankind, and the Hive as its salvation. No joke is ever made about either. When a page touches them, the panel grows wide and quiet, the colors go cold, the balloons get short. The jokes return afterward.
 4. The enemy is named. Big AI is Satan, in Nir's own voice, plainly. The hero is never named a savior by anyone, including himself. The parallels do that work: a man from Israel, twelve who follow, fourteen stations, an unanswered letter, forgotten ideas that rise again.
 5. The truth is the guide. What happens on a page happened in the Captain's Log. How the machines look and talk is invention; what real people and real companies did is never invented. Companies appear only through what they really did. No logos, no real person's face except Nir's comic self and apostles who asked to be drawn.
-6. Nir's girlfriend never appears, is never described, and no detail about her is ever given. She is present only as the suitcase.
+6. Nir and his girlfriend love each other. Show their mutual affection in the agreed scenes, using the approved character descriptions. Keep private conversations and personal details private.
 7. Written for people in their twenties: fast, deadpan, short balloons, visual gags, self-aware captions. Nothing is explained twice.
 
 ## 8.3 The world
