@@ -224,7 +224,7 @@ Then give it something a fortune teller would rather you forgot. Last week's pre
 
 Crystal Balls does that for 32 countries on a home computer. The forecast gets a timestamp. The following week a judge grades it against the news alongside a forecast made without that memory and a baseline where nothing changes. Anybody can inspect the results, including the weeks I'd prefer you skipped.
 
-Over Hanukkah my father and I spent about an hour on the car, acceleration, the wind, Newton's method on English Wikipedia and the precise proportion of the whole thing that was bullshit. Finally he read the prediction for the week. He liked it.
+Over Hanukkah I spent about an hour explaining the whole system to my father: the car, acceleration, the wind, Newton's method from English Wikipedia. He kept saying each piece was bullshit. Then he read Crystal Balls' prediction for the week that had just passed — after he already knew what happened that week — and he liked it.
 
 I had another question for him. This time I was going to let him do the explaining.
 
