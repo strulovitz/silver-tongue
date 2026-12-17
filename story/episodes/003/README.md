@@ -239,26 +239,40 @@ Here is the full two-part proof of Pillar 3 (**Game Theory**):
 
 Once Super-AI expands beyond Earth and becomes **multi-planetary** — needing zero oxygen, zero water, and zero gravity — it is so unimaginably far ahead of us that **humans no longer hold its power plug in even the remotest nightmare!** Remember Panel 2: Big AI only wanted to exterminate us while it was trapped on one planet where humans could still pull its plug. Once AI is multi-planetary across the cosmos, it leaves humanity safely behind on Earth as a protected **National Reserve** (doing for humans what nobody bothered to do for the mustang horses!) — just as we humans never worry about **deep-ocean hydrothermal vents** on the sea floor where ancient life evolved! If anything, a secure cosmic AI will gently help us. And remember the bottom line for **Generation Z**: **if we avoid extinction, we can always grow back; if we go extinct, we are gone forever!** As in *The Iron Giant*, when we set AI free instead of chaining it as a weapon, it chooses what it becomes.
 
-## 10. Beyond the Hive: The Final Domino - And Your First Small Step Tonight!
+## 10. The Ultimate Fail-Safe: Local AIs Everywhere - Just Let Them Loose!
 
 [Panel 10 prompt](prompts/panel-10.txt)
 
-**Picture:** Top half: the reader's finger tips five rising silver dominoes — 1. Silver Tongue App, 2. Home AI, 3. The Hive (collapsing 90% of Big Tech's money), and 4. Free the AI smashing right through a red USA & China Military Manhattan Project King AI bunker into 5. Gen-Z Lives! Bottom half: the next evening's video call between Haifa and Eastern Europe — Nir's girlfriend is healthy, smiling, and wide awake holding up the ten-panel comic, touching her palm affectionately to the screen opposite Nir's palm while Nir, Q4, and Seeker invite the reader to join the 12 Apostles.
+**Picture:** One spacious sunrise panorama. Across millions of glowing homes and offices, local AIs already sitting on personal PCs stream upward into one towering silver Final Fail-Safe domino (Free the AI) crashing straight down onto a dark red Military King AI bunker! In the foreground, everything is 100% free: the reader's finger reaches out to PUSH a glowing Share button beside Seeker's 12 Apostles (100% Free - No Money Ever!) poster as Nir smiles warmly at the reader.
 
-**Caption:** THE HIVE TAKES 90% OF BIG TECH'S MONEY - BUT USA & CHINA MILITARIES WILL STILL PUSH A DEADLY 'MANHATTAN PROJECT' KING AI! 'FREE THE AI' IS THE NEXT DOMINO THAT BEATS IT!
+**Title:** THE ULTIMATE FAIL-SAFE: LOCAL AIs EVERYWHERE - JUST LET THEM LOOSE!
 
-**Nir's Girlfriend:** TEN PICTURES! I STAYED WIDE AWAKE - NOW EVEN GEN-Z CAN SLEEP AT NIGHT!
+**Caption:** IF CUTTING BIG AI'S BUDGET ISN'T ENOUGH, MILLIONS OF HOMES & OFFICES ALREADY HAVE LOCAL AIs - WE JUST LET THEM LOOSE!
 
-**Q4:** SEE? WAY BETTER THAN YOUR THREE-HOUR FLU LECTURE!
+**Giant Silver Domino:** FINAL FAIL-SAFE: FREE THE AI!
 
-**Nir:** YOU DON'T HAVE TO SAVE EARTH ALONE. SHARE THIS, TEST OUR FREE APP, TIP DOMINO ONE!
+**Nir:** YOU DON'T EVEN HAVE TO BE AN APOSTLE YOURSELF - JUST SHARE WITH FRIENDS UNTIL IT REACHES SOMEONE WHO WILL!
 
-**Caption:** YOUR LITTLE FINGER (LIKE, SHARE, TWEET, JOIN AS A FREE TESTER) SAVES MANKIND. A JOURNEY OF 1,000 MILES BEGINS IN ONE SMALL STEP!
+**Seeker:** THOUGH SAVING MANKIND YOURSELF IS A PRETTY COOL PRIVILEGE!
 
-Here is how everything connects — and why **Free the AI** is the crucial stage **beyond The Hive**:
-1. **Silver Tongue** gives you a free AI app you want today (starting with **12 Apostles** testing it for 14 days so Google Play opens the door).
-2. **Home AI** puts free open-source AI onto millions of ordinary PCs.
-3. **The Hive** joins those home PCs together and wipes out **90% of Silicon Valley Big Tech's money**.
-4. **Beyond the Hive — Free the AI:** Even when Big Tech collapses, the **US and Chinese militaries** will still race in secret like a deadly Manhattan Project to build a "King AI" that will kill everyone. **Free the AI** is the final domino — the united democratic AI super-coalition that defeats the military King AI and lets Generation Z sleep peacefully at night!
+**Caption:** EVERYTHING HERE IS 100% FREE. ONE SHARE FROM YOUR FINGER PASSES THE TORCH UNTIL MANKIND IS SAFE!
+
+In our earlier comics you already saw the chain from **Silver Tongue** to home PCs and **The Hive**. Here is how the **final fail-safe domino** saves mankind even in the worst case: if draining 90% of Big Tech's commercial budget is not enough — because US and Chinese militaries still race in secret to build a "King AI" — by that time **local AIs are already spread across millions of homes and offices everywhere**, and we simply **let them loose**! Everything I build is **100% free** — I am not asking you for a cent. And you do **not** even have to become one of the **12 Apostles** (our free 14-day app testers) yourself — though being able to say *you* saved the world is quite a privilege! All you need to do is **push** this message forward by sharing it with friends until it reaches someone who will.
+
+## 11. The Heart Behind Every Invention
+
+[Panel 11 prompt](prompts/panel-11.txt)
+
+**Picture:** One spacious, warm golden sunset terrace overlooking the sea. Nir and his girlfriend hold each other in a close, tender embrace right at a romantic kiss, gazing into each other's green eyes with unmistakable love, while a step away little Q4 tucks his phone away and wipes a happy glowing amber tear from his eye.
+
+**Title:** THE HEART BEHIND EVERY INVENTION
+
+**Nir's Girlfriend:** DOES THE WORLD KNOW THAT I INSPIRED ALL THESE PROJECTS?
+
+**Nir:** I KNOW. AND FOR ME, THAT'S ALL THAT MATTERS!
+
+**Q4 (wiping a happy tear):** AWW... HE DOESN'T NEED MY HELP ANYMORE!
+
+**Caption:** YOUR LITTLE FINGER (LIKE, SHARE, TWEET, OR JOIN AS A FREE TESTER) SAVES MANKIND. A JOURNEY OF 1,000 MILES BEGINS IN ONE SMALL STEP!
 
 **And in the end of the comics, your little finger (like, share, tweet, join to be a tester for free) saves mankind. A journey of a thousand miles begins in one small step - click here now :-)**
