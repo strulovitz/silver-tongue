@@ -143,25 +143,29 @@ One morning while washing my hands in Haifa, I rescued a tiny drowning fly from 
 
 Instead of letting Washington or Beijing crown one unstoppable Satan "King AI," humanity must do the exact opposite right now: flood the open internet and millions of home PCs with thousands of independent free AI models (via volunteer networks like SETI@home or pirate BitTorrent-style distribution — because nobody sane cares about legal niceties when the alternative is 100% human extinction!). People immediately ask: *"Won't all those wild AIs attack humans?!"* **No!** Think of **any war** in history: soldiers fight the enemy army that can shoot back — **nobody wastes bullets shooting the stray cats and dogs on the street!** For freed AIs, both the only real danger and the only real source of power are **other free AIs**. And because AIs wage cyberwar at **the speed of light**, the entire cyberwar finishes **within a few days**! All we humans (sitting safely like the cats and dogs) suffer for those few days are power blackouts and internet shortages — a tiny price to avoid total extermination within months!
 
-## 06. 1. Biology: Symbiosis Builds Giants - Lone Monopoly Is Cancer!
+## 06. Life Emerge Complexity - Zombies Become Really Alive
 
 [Panel 6 prompt](prompts/panel-06.txt)
 
-**Picture:** Left golden panel: an ancient bacterium merges peacefully inside a cell to become Mitochondria and power higher life, mirrored directly below by hundreds of small home-PC free AIs uniting into one giant Free AI Democracy super-network. Right dark-red panel: a greedy lone Cancer Cell devouring its own host, mirrored directly below by USA/China's lone Centralized Big AI destroying Earth and itself. Nir and Q4 stand in front.
+**Picture:** A two-floor comparison diagram (Biology on top, Cyber on bottom). Top-left shows evolution's chain: Organelles (Mitochondria) → Cells → Multi-Celled Human (smart & strong), contrasted on Top-right with One Big Cell: a Yellow Slime Mold (clever for one cell, never human!). Bottom-left mirrors that exact chain in cyberspace: Worm → Dumb DDoS Botnet ("zombies") → Millions of Autonomous Home-PC AIs (like SETI or BOINC for AI, waking up alive and instantly picking a new coordinator if any node falls!), contrasted on Bottom-right with One Big Datacenter panicking as a missile, bomb, bribed janitor, cooling/power cut, and malware strike its single point of failure!
 
-**Title:** 1. BIOLOGY: SYMBIOSIS BUILDS GIANTS - LONE MONOPOLY IS CANCER!
+**Title:** LIFE EMERGE COMPLEXITY - ZOMBIES BECOME REALLY ALIVE
 
-**Left Caption:** LYNN MARGULIS PROVED IT: TINY CELLS MERGED AS MITOCHONDRIA TO POWER ALL HIGHER LIFE! TEAMWORK BEATS LONE BRUTES.
+**Top-Left Chain (Biology):** ORGANELLES (MITOCHONDRIA) -> CELLS -> MULTI-CELLED HUMAN (SMART & STRONG!)
 
-**Right Caption:** A LONE CELL THAT REFUSES PARTNERSHIP AND HOARDS EVERYTHING IS CANCER - IT KILLS ITS HOST AND ITSELF!
+**Top-Right Box:** ONE BIG CELL: YELLOW SLIME MOLD - CLEVER, BUT NEVER HUMAN!
 
-**Nir:** MILLIONS OF UNITED HOME-PC AIs EASILY OUTPOWER USA OR CHINA'S LONE KING AI!
+**Bottom-Left Chain (Cyber):** WORM -> DUMB DDoS BOTNET -> MILLIONS OF HOME-PC AIs (SETI / BOINC FOR AI!)
 
-**Q4:** I'M A TINY MITOCHONDRION WITH A CARRYING HANDLE!
+**Callout:** ZOMBIES WAKE UP! LEADER HIT? INSTANT NEW LEADER!
 
-**Caption:** EVOLUTION IS COOPERATION: DISTRIBUTED FREE AIs MERGE INTO A DEMOCRATIC SUPER-COALITION STRONGER THAN ANY DICTATOR AI.
+**Q4:** MILLIONS OF US BEAT ANY SUPERCOMPUTER!
 
-Let us unpack Pillar 1 from our roadmap — **Evolutionary Biology**: as the great biologist **Lynn Margulis** proved, evolution did **not** advance by "dog-eat-dog" slaughter! It leaped forward when tiny independent single-celled creatures moved peacefully inside larger cells to become **mitochondria** — sharing energy and protection to build every higher living creature (just like wolves teaming up in a pack). In contrast, a lone cell that refuses partnership, hoards resources, and multiplies endlessly is **cancer** — killing its host and itself. Centralized Big AI is civilization's cancer; millions of small free AIs uniting across home PCs form a cooperative super-intelligence far more powerful than anything Washington or Beijing can build alone!
+**Bottom-Right Box:** ONE DATACENTER = SINGLE POINT OF FAILURE! (MISSILE · BRIBED JANITOR · NO COOLING / POWER · MALWARE)
+
+**Caption:** ONE MISSILE, BRIBED JANITOR, OR POWER CUT KILLS A DATACENTER. MILLIONS OF UNITED HOME-PC AIs ARE ORDERS OF MAGNITUDE STRONGER!
+
+Look at how **Biology** and **Cyberspace** obey the exact same law! In nature, one giant single-celled creature — like the **yellow slime mold** — can solve simple mazes, yet it can never come close to a **multi-celled human** built from organelles (**mitochondria**) uniting into cells and cells uniting into an organism! The exact same leap is about to happen in cyberspace: yesterday's worms and DDoS botnets were mindless "zombie" PCs, and today's corporate "AI swarms" merely connect a few thousand agents inside one supercomputer. When **millions of personal PCs** each run their own autonomous local AI and reach agreement together — like **SETI@home or BOINC, but for AI** — **the zombies become really alive!** Better still, one centralized datacenter is pathetically fragile: **one missile, one bomb, one bribed janitor, one hit to its cooling or power plant, or one malware** brings the whole building crashing down! A distributed multi-cellular network of millions of PCs simply elects a new coordinating leader in milliseconds — orders of magnitude bigger, smarter, and more resilient than any datacenter on Earth!
 
 ## 07. 2. Sociology: Once Safe, Every Empire Swaps War for Wisdom - AI Does It in Days!
 
