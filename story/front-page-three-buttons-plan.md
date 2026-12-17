@@ -8,7 +8,7 @@ Status: SAVED FOR LATER. Do NOT modify the live front page until Episode 003 is 
 - Problem solved: Right now the top hero image on `www.strulovitz.org` is great, but a visitor has no idea that there are THREE comic episodes.
 - Why sharp phrasing with ZERO project names matters: Generation Z is numb to generic "AI helps you in life" talk, AND a first-time visitor does NOT know names like "Silver Tongue", "The Hive", or "Free the AI" yet — unfamiliar project names on buttons only distract the reader!
 - Single overarching heading centered above all 3 buttons:
-  **`AI that SAVES you`**
+  **`Fight fire with fire - fight AI with AI`**
 - The 3 buttons side by side in one horizontal row (no project names on the labels):
   1. **`AI that saves your ass`**
   2. **`AI that saves your income`**
@@ -17,7 +17,7 @@ Status: SAVED FOR LATER. Do NOT modify the live front page until Episode 003 is 
 ## 2. Exact Visual & Technical Layout
 
 - **Location:** On the main page of `www.strulovitz.org` (`attract-mode/pages/front-template.html`), directly below the Silver Tongue hero image (keep the hero image unchanged).
-- **Heading above the row:** `AI that SAVES you`
+- **Heading above the row:** `Fight fire with fire - fight AI with AI`
 - **Shape and Art of Each Button:**
   - Square button area containing a **round 3D cartoon push-button** that unmistakably looks pressable (raised 3D rim, cartoon bevel/highlight/drop-shadow).
   - Inside the round face of each button is a clear, vivid comic drawing representing that specific episode:
