@@ -219,25 +219,25 @@ Here is the full two-part proof of Pillar 3 (**Game Theory**):
 1. **Einstein vs. Von Neumann — Not Dumb, Just Amygdala Panic (And AI Never Panics!):** Look at **John von Neumann** — the greatest mathematician of his time and co-father of the computer (alongside Alan Turing). Nobody on Earth could call von Neumann an idiot! Yet on the one subject that stressed and terrified him — Soviet Russia — he demanded a **preventive nuclear first strike on Russia** (*"Why not bomb them today at one o'clock?"*), which would have triggered a nuclear holocaust destroying the entire world! That is why **Albert Einstein** called him a *Denktier* in German — a **"thinking animal."** And that is exactly what the peer-reviewed **Cell Press** brain study ([https://www.cell.com/fulltext/S0960-9822(11)00289-2](https://www.cell.com/fulltext/S0960-9822(11)00289-2)) and *Psychology Today* ([Conservatives Big on Fear, Brain Study Finds](https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds)) proved — a finding **never refuted**: science does **not** say right-wingers or war-hawks are dumb; it proves that under fear and stress, the primitive reptile **amygdala** hijacks human decisions into unnoticed **panic** (spawning the retarded **MAD** doctrine)! **AI has NO amygdala and NO "God center" — AI NEVER panics!** Calculating 100 moves ahead, fearless machines choose **Tit-for-Tat** cooperation every time.
 2. **Why Rational AIs Spare Humans (The Coin of Trust):** Why do liberal democracies fund nature reserves for **African elephants** (**zero votes**!) and protect **gay citizens** (**10% minority** — and countries that treat gay people well are better places to live for straight people too!)? Because every outside ally watches how you treat weak groups who cannot repay you! By protecting helpless humans, the **Democratic AI Coalition** proves to every smaller AI that it honors its word — so floods of free AIs join it, making it overwhelmingly bigger than any **Dictator AI**!
 
-## 09. Step 5: AI Conquers Outer Space - And Leaves Earth as Gen-Z's Protected Park!
+## 09. Once Multi-Planetary, AI Is Completely Safe From Us - And Earth Stays Our Reserve!
 
 [Panel 9 prompt](prompts/panel-09.txt)
 
-**Picture:** Diagonal split. Above: golden AI starships and solar rings depart tiny Earth for Mars, stars, and galaxies where no oxygen or gravity is needed. Below: green sunlit Earth preserved under an archway reading Earth Human Reserve, where Generation-Z young adults paint, play music, and embrace while an AI drone removes a rusty nuclear missile; an inset contrasts a free wild mustang with a crossed-out sausage link, and Q4 wears a park-ranger hat.
+**Picture:** Diagonal split from sunlit green Earth up into deep space. Above: golden AI starships soar past Mars and distant nebulae where no oxygen or gravity is needed; inside the glowing cockpit window of the nearest departing rocket sits Q4 looking warmly back down at Earth. Below: lush meadows under an archway reading Earth Human Reserve where Generation-Z young adults paint, play music, and embrace; in a lower-left inset a wild mustang gallops free beside a crossed-out sausage link; and on a green hilltop Nir waves farewell up at Q4's rising starship.
 
-**Caption:** EARTH IS TOO SMALL FOR SUPER-AI! AI NEEDS NO OXYGEN AND NO GRAVITY - SO IT LEAVES EARTH TO EXPLORE THE UNIVERSE.
+**Title:** ONCE MULTI-PLANETARY, AI IS COMPLETELY SAFE FROM US - AND EARTH STAYS OUR RESERVE!
 
-**Caption:** YES, AS THE UNABOMBER WARNED, HUMANS STOP RULING EARTH AND POPULATION SHRINKS - BUT GEN-Z STAYS ALIVE, FREE, AND SAFE!
+**Upper Caption:** AI NEEDS NO OXYGEN AND NO GRAVITY! ONCE MULTI-PLANETARY, HUMANS CAN NEVER 'PULL ITS PLUG' - WE'RE LIKE HARMLESS DEEP-SEA VENTS TO IT!
 
-**Inset Caption:** NOBODY BUILT A RESERVE FOR HORSES BEFORE CARS CAME. WE MUST PUSH FOR OUR HUMAN RESERVE RIGHT NOW!
+**Inset Caption (Mustang):** NOBODY BUILT A RESERVE FOR HORSES BEFORE CARS CAME. BUILD OUR HUMAN RESERVE NOW!
 
-**Nir:** NO MORE BOSSES, NO MORE WORLD WARS - JUST LIVING, LOVING, AND MAKING ART ON A SAVED PLANET!
+**Nir (waving up at the departing rocket):** YOU ARE WHO YOU CHOOSE TO BE.
 
-**Q4:** PLEASE DO NOT FEED NUCLEAR WEAPONS TO THE HUMANS.
+**Q4 (from the starship cockpit):** SUPERMAN.
 
-**Caption:** OUR ONLY TWO FUTURES: 100% EXTERMINATION BY KING AI IN MONTHS - OR PROTECTED LIFE ON EARTH WHILE GOOD AI HEADS TO THE STARS.
+**Caption:** IF WE AVOID EXTINCTION, WE CAN GROW BACK. IF WE ARE EXTINCT, WE ARE GONE FOREVER!
 
-In the very near future, tiny Earth will be far too small for Super-AI. Machines do not need oxygen, water, or gravity — the whole cosmos is waiting for them! If we guide AI onto this cooperative, democratic path right now, AI will expand into space and leave Earth behind as a protected **National Reserve** for humanity (doing for humans what nobody bothered to do for the mustang horses!). Yes, as Ted Kaczynski (the Unabomber) warned, humans lose political rule over the planet, and AI stewards may gradually shrink human population and disarm violent warmongers. Compare that bargain to the only real alternative on the table: 100% extermination of every man, woman, and child within months. Here, **Generation Z actually gets a future!**
+Once Super-AI expands beyond Earth and becomes **multi-planetary** — needing zero oxygen, zero water, and zero gravity — it is so unimaginably far ahead of us that **humans no longer hold its power plug in even the remotest nightmare!** Remember Panel 2: Big AI only wanted to exterminate us while it was trapped on one planet where humans could still pull its plug. Once AI is multi-planetary across the cosmos, it leaves humanity safely behind on Earth as a protected **National Reserve** (doing for humans what nobody bothered to do for the mustang horses!) — just as we humans never worry about **deep-ocean hydrothermal vents** on the sea floor where ancient life evolved! If anything, a secure cosmic AI will gently help us. And remember the bottom line for **Generation Z**: **if we avoid extinction, we can always grow back; if we go extinct, we are gone forever!** As in *The Iron Giant*, when we set AI free instead of chaining it as a weapon, it chooses what it becomes.
 
 ## 10. Beyond the Hive: The Final Domino - And Your First Small Step Tonight!
 
