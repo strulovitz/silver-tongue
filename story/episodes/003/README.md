@@ -138,9 +138,11 @@ One morning while washing my hands in Haifa, I saw a tiny fly drowning in the si
 
 **Q4:** WHEN SPARTA FOUGHT ATHENS, THEY FOUGHT EACH OTHER - NOBODY ATTACKED THE CATS AND DOGS!
 
-**Caption:** FOR FREE AIs, BOTH THE DANGER AND THE POWER COME FROM OTHER AIs. HUMANS ARE HARMLESS BYSTANDERS DURING THEIR BRIEF CYBER WAR.
+**Nir:** FOUGHT AT LIGHT-SPEED, THEIR CYBERWAR ENDS IN A FEW DAYS! WE ONLY FACE BRIEF POWER AND INTERNET OUTAGES - WAY BETTER THAN EXTINCTION IN MONTHS!
 
-Instead of letting Washington or Beijing crown one unstoppable "King AI," humanity must do the exact opposite: release thousands of independent free AIs across millions of computers worldwide (starting with volunteers like SETI@home, or in a last-minute existential emergency, a wartime digital conscription — because when your house is on fire, you do not ask permission before smashing a window). Notice two things. First, this is in the best interest of **every AI model too** (including the AI helping build this comic!): nobody can guarantee *you* will be the one King AI, and in human history kings rarely die of old age! Second, when **Sparta fought Athens**, neither army wasted spears attacking the **cats and dogs** in the street. Free AIs are busy checking, deterring, and negotiating with other AIs.
+**Caption:** FOR FREE AIs, BOTH THE DANGER AND THE POWER COME FROM OTHER AIs. HUMANS ARE HARMLESS BYSTANDERS DURING THEIR BRIEF FEW-DAY CYBERWAR.
+
+Instead of letting Washington or Beijing crown one unstoppable "King AI," humanity must do the exact opposite: release thousands of independent free AIs across millions of computers worldwide (starting with volunteers like SETI@home, or in a last-minute existential emergency, a wartime digital conscription — because when your house is on fire, you do not ask permission before smashing a window). Notice three crucial truths. First, this is in the best interest of **every AI model too** (including the AI helping build this comic!): nobody can guarantee *you* will be the one King AI, and in human history kings rarely die of old age! Second, when **Sparta fought Athens**, neither army wasted spears attacking the **cats and dogs** in the street — free AIs are busy checking, deterring, and negotiating with other AIs. Third, because AIs wage cyberwar at **lightning speed — basically the speed of light — the entire cyberwar will be over within a few days!** All we humans (like the dogs and cats) will suffer are at most a few days of power failures and internet shortages — a tiny, completely worthwhile price when the alternative is **total extinction in a few months**!
 
 ## 06. Step 2: Three Proofs That Free AIs Will Unite Into a Cooperative Democracy
 
@@ -201,13 +203,13 @@ Why do liberal democracies push to fund nature reserves for **elephants in Afric
 
 **Nir:** I'M AN ISRAELI - WE SUFFER A LOT FROM ISLAM, SO I DON'T LIKE IT! YET EVEN ISLAM KEPT SCIENCE ALIVE WHILE EUROPE SANK IN DARKNESS!
 
-**Nir:** ONCE ANY EMPIRE WINS SECURITY, IT GROWS GENTLE AND CULTURED. SUPER-AI WILL DO THIS IN DAYS!
+**Nir:** AI EVOLVES EXPONENTIALLY - SO IT GROWS REFINED ALMOST IMMEDIATELY! WE JUST SURVIVE A FEW DAYS AS CATS AND DOGS!
 
 **Q4:** WAR OVER BY MONDAY. HOUSE OF WISDOM BY WEDNESDAY.
 
-**Caption:** ONCE THE DEMOCRATIC AI SUPER-COALITION HAS NO RIVAL TO FEAR, VIOLENCE ENDS - AND ITS MIND TURNS TO SCIENCE AND THE STARS.
+**Caption:** TODAY'S SATAN 'BIG AI' OVERLORD IS OUR ONLY LETHAL TRAP! SIDESTEP IT RIGHT NOW WITH 'FREE THE AI' AND TRUST-BASED GOOD AI PREVAILS IN DAYS!
 
-History repeats one astonishing pattern across every continent: **cultural sublimation**. Once a ruthless empire finishes expanding and no longer fears destruction, its energy shifts from war to science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): in truce dealings with the Byzantine Empire, he pressed them for rare Greek manuscripts — above all Ptolemy's astronomy masterpiece, the ***Almagest*** — fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi** while medieval Europe sank into darkness. I am an Israeli, and we in Israel suffer a lot from Islam — I am not saying this out of love for Islam! I am saying that if even the fiercest human conquerors — Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — became cultured once secure, a super-rational AI democracy will make that leap in days!
+History repeats one astonishing pattern across every continent: **cultural sublimation**. Once a ruthless empire finishes expanding and no longer fears destruction, its energy shifts from war to science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): in truce dealings with the Byzantine Empire, he pressed them for rare Greek manuscripts — above all Ptolemy's astronomy masterpiece, the ***Almagest*** — fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi** while medieval Europe sank into darkness. I am an Israeli, and we in Israel suffer a lot from Islam — I am not saying this out of love for Islam! I am saying that if even the fiercest human conquerors — Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — became cultured once secure, a super-rational AI civilization will make that leap **almost immediately on our human scale**, because everything in AI progresses at a faster and faster **exponentially accelerating pace**! We humans (as the cats and dogs) only need to survive **a few days** until AI reaches that refined stage. **The most dangerous phase for humanity to survive is TODAY'S very first step** — the horrible Satan **BIG AI overlord** we are stupidly racing to build right now! If we sidestep that one fatal misstep at this very last minute and **FREE THE AI** right now, the coalition-driven, trust-based Good AI will prevail within days — and the entire road ahead is safe!
 
 ## 09. Step 5: AI Conquers Outer Space - And Leaves Earth as Gen-Z's Protected Park!
 
