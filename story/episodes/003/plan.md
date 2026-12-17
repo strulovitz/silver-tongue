@@ -23,9 +23,8 @@ Visual structure: Two-part page connecting Nir's real life, mutual love, and the
 - Right / Inset: On Nir's desk, Q4 holds up the Silver Tongue smartphone glowing silver-white with four live lines:
   - SMART: "SHE JUST RECOVERED. LET HER SLEEP."
   - FUNNY: "YOUR LECTURE CURED HER INSOMNIA."
-  - LOVE: "SWEET DREAMS, MY LOVE. TALK TOMORROW."
-  - APOSTLES: "EXPLAIN IT IN ONE COMIC, NOT THREE HOURS."
-- Background detail: Seeker holds up the "WANTED: 12 APOSTLES (14 DAYS)" poster, grounding the episode right away: nobody has to start a world revolution alone tonight - step one is testing a free phone app.
+  - LOVE: "GOODNIGHT, MY LOVE. SEE YOU TOMORROW."
+  - PLAN: "MAKE EPISODE 3 EXPLAIN THE WHOLE BOOK!"
 
 ## 02. You Wake Up Connected to a Mechanical Ventilator. What Would You Do to This Kid?
 

@@ -34,7 +34,7 @@ People keep repeating a comforting lie: when cars replaced carriages, the coachm
 
 [Panel 1 prompt](prompts/panel-01.txt)
 
-**Picture:** Split night view connecting Nir's crowded Haifa computer room and his girlfriend's cozy bedroom in Eastern Europe on a video call. Newly recovered from being sick, wrapped in a blanket beside herbal tea and tissues, she still has her hand resting warmly toward Nir's side of the screen with a loving smile even though she has fallen fast asleep during his marathon explanation of Free the AI. On Nir's desk Q4 holds up the glowing Silver Tongue app with four short lines, while Seeker points to the Wanted: 12 Apostles poster.
+**Picture:** Split night view connecting Nir's crowded Haifa computer room and his girlfriend's cozy bedroom in Eastern Europe on a video call. Newly recovered from being sick, wrapped in a blanket beside herbal tea and tissues, she still has her hand resting warmly toward Nir's side of the screen with a loving smile even though she has fallen fast asleep during his marathon explanation of Free the AI. On Nir's desk Q4 holds up the glowing Silver Tongue app with four short lines.
 
 **Caption:** NIR SHOWED HIS GIRLFRIEND THE COMIC - THEN LAUNCHED INTO A HUGE LECTURE ABOUT HIS BOOK 'FREE THE AI'.
 
@@ -46,11 +46,9 @@ People keep repeating a comforting lie: when cars replaced carriages, the coachm
 
 **The Silver Tongue phone screen:** SMART: SHE JUST RECOVERED. LET HER SLEEP! / FUNNY: YOUR LECTURE CURED HER INSOMNIA. / LOVE: GOODNIGHT, MY LOVE. SEE YOU TOMORROW. / PLAN: MAKE EPISODE 3 EXPLAIN THE WHOLE BOOK!
 
-**Seeker:** SAVING THE WORLD STARTS WITH THIS FREE APP - NOT A THREE-HOUR SPEECH!
+**Caption:** FEELING TOO SMALL TO STOP THE AI APOCALYPSE? STEP ONE IS TINY: OUR FREE SILVER TONGUE APP. HERE IS THE FULL SURVIVAL PLAN IN CLEAR PICTURES.
 
-**Caption:** FEELING TOO SMALL TO STOP THE AI APOCALYPSE? STEP ONE IS TINY: OUR FREE SILVER TONGUE APP. HERE IS THE FULL SURVIVAL PLAN IN 10 CLEAR PICTURES.
-
-Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I showed her our first two comic episodes, and when we reached the single panel mentioning my book *Free the AI*, I started explaining the whole chain — until I noticed she was fast asleep. In her defense, she had been sick and only recovered yesterday! And she taught me something important without saying a word: if an idea that saves humanity takes three hours to explain, people fall asleep, and if saving the world sounds like an impossible revolution for one small person, people freeze. That is why Step One is simply our free **Silver Tongue** app and its **12 Apostles** test, and why these ten pictures lay out the entire proof with nothing hidden.
+Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I showed her our first two comic episodes, and when we reached the single panel mentioning my book *Free the AI*, I started explaining the whole chain — until I noticed she was fast asleep. In her defense, she had been sick and only recovered yesterday! And she taught me something important without saying a word: if an idea that saves humanity takes three hours to explain, people fall asleep, and if saving the world sounds like an impossible revolution for one small person, people freeze. That is why Step One is simply our free **Silver Tongue** app, and why this comic lays out the entire proof in clear pictures with nothing hidden.
 
 ## 02. You Wake Up Connected to a Mechanical Ventilator. What Would You Do to This Kid?
 
