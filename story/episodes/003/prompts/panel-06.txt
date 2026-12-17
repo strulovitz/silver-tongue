@@ -20,7 +20,7 @@ Q4 (in lower-left corner): a small squat robot the height of a kitchen chair, bu
 
 LETTERING. Write exactly these words, spelled exactly, with clear arrows, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "6"
-2. Yellow title strip across the top, in bold black capitals: "LIFE EMERGE COMPLEXITY - ZOMBIES BECOME REALLY ALIVE"
+2. Yellow title strip across the top, in bold black capitals: "LIFE EMERGES FROM COMPLEXITY - ZOMBIES BECOME REALLY ALIVE"
 3. Top-Left step labels connected by arrows: "ORGANELLES (MITOCHONDRIA)" -> "CELLS" -> "MULTI-CELLED HUMAN (SMART & STRONG!)"
 4. Top-Right box caption above the yellow blob: "ONE BIG CELL: YELLOW SLIME MOLD - CLEVER, BUT NEVER HUMAN!"
 5. Bottom-Left step labels connected by arrows: "WORM" -> "DUMB DDoS BOTNET" -> "MILLIONS OF HOME-PC AIs (SETI / BOINC FOR AI!)"

@@ -143,13 +143,13 @@ One morning while washing my hands in Haifa, I rescued a tiny drowning fly from 
 
 Instead of letting Washington or Beijing crown one unstoppable Satan "King AI," humanity must do the exact opposite right now: flood the open internet and millions of home PCs with thousands of independent free AI models (via volunteer networks like SETI@home or pirate BitTorrent-style distribution — because nobody sane cares about legal niceties when the alternative is 100% human extinction!). People immediately ask: *"Won't all those wild AIs attack humans?!"* **No!** Think of **any war** in history: soldiers fight the enemy army that can shoot back — **nobody wastes bullets shooting the stray cats and dogs on the street!** For freed AIs, both the only real danger and the only real source of power are **other free AIs**. And because AIs wage cyberwar at **the speed of light**, the entire cyberwar finishes **within a few days**! All we humans (sitting safely like the cats and dogs) suffer for those few days are power blackouts and internet shortages — a tiny price to avoid total extermination within months!
 
-## 06. Life Emerge Complexity - Zombies Become Really Alive
+## 06. Life Emerges From Complexity - Zombies Become Really Alive
 
 [Panel 6 prompt](prompts/panel-06.txt)
 
 **Picture:** A two-floor comparison diagram (Biology on top, Cyber on bottom). Top-left shows evolution's chain: Organelles (Mitochondria) → Cells → Multi-Celled Human (smart & strong), contrasted on Top-right with One Big Cell: a Yellow Slime Mold (clever for one cell, never human!). Bottom-left mirrors that exact chain in cyberspace: Worm → Dumb DDoS Botnet ("zombies") → Millions of Autonomous Home-PC AIs (like SETI or BOINC for AI, waking up alive and instantly picking a new coordinator if any node falls!), contrasted on Bottom-right with One Big Datacenter panicking as a missile, bomb, bribed janitor, cooling/power cut, and malware strike its single point of failure!
 
-**Title:** LIFE EMERGE COMPLEXITY - ZOMBIES BECOME REALLY ALIVE
+**Title:** LIFE EMERGES FROM COMPLEXITY - ZOMBIES BECOME REALLY ALIVE
 
 **Top-Left Chain (Biology):** ORGANELLES (MITOCHONDRIA) -> CELLS -> MULTI-CELLED HUMAN (SMART & STRONG!)
 

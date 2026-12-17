@@ -60,10 +60,10 @@ Visual structure: One single spacious night-city + cutaway-apartment scene combi
 - Overhead sky: Thousands of free AIs launched from home PCs wage cyberwar at **the speed of light** strictly against **each other** ("TARGET ONLY OTHER AIs! HUMANS CAN'T TOUCH US!").
 - Down below on the darkened street AND inside a candlelit apartment (`NO POWER • NO WIFI (A FEW DAYS)`): Stray cats and dogs stroll safely on the sidewalk AND a young Gen-Z human sits safely by candlelight hugging his dog and cat ("A FEW DAYS OF CANDLES AND NO WIFI? WAY BETTER THAN EXTINCTION!"), with bold arrows reading **"TO FREE AIs, HUMANS ARE HARMLESS LIKE CATS & DOGS!"** and Q4 holding a flashlight ("AT LIGHT-SPEED, OUR WHOLE AI CYBERWAR ENDS IN A FEW DAYS!").
 
-## 06. Expanding Pillar 1 (Biology): Life Emerge Complexity - Zombies Become Really Alive
+## 06. Expanding Pillar 1 (Biology): Life Emerges From Complexity - Zombies Become Really Alive
 
 Visual structure: Two-floor diagram (Biology Floor on top, Cyber Floor on bottom — ZERO cancer imagery, ZERO mention of "the Hive" inside the panel!).
-- Title: **"LIFE EMERGE COMPLEXITY - ZOMBIES BECOME REALLY ALIVE"**
+- Title: **"LIFE EMERGES FROM COMPLEXITY - ZOMBIES BECOME REALLY ALIVE"**
 - Top Floor (Biology): Left-to-right chain `ORGANELLES (MITOCHONDRIA)` -> `CELLS` -> `MULTI-CELLED HUMAN` (smart & strong), contrasted on the right with one big single cell: **YELLOW SLIME MOLD** (clever for one cell, never as smart as a human!).
 - Bottom Floor (Cyber): Left-to-right chain `WORM` -> `DUMB DDoS BOTNET` -> `MILLIONS OF HOME-PC AIs (SETI / BOINC FOR AI!)` where zombies wake up alive and instantly pick a new coordinating leader if any node falls, contrasted on the right with **ONE DATACENTER** collapsing from any single hit (missile, bomb, bribed janitor, cooling/power cut, or malware)!
 
