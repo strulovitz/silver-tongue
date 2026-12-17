@@ -44,12 +44,15 @@ Visual structure: One single spacious, unforgettable psychologist's-office carto
 - On the wall: Big *Dr. Strangelove* bomb-riding poster whose ONLY text reads: **"A BOMB DOES NOT TRIGGER ITSELF ; AI DOES"**.
 - Accompanying text below the image: Full explanation including Nir's 2014 GOFAI activism, genetic algorithms, real AI self-copying escape behavior, Cold War nuclear close calls, Dr. Strangelove reptile-amygdala WIN-LOSE generals, and why AI is 1,000x worse than nukes.
 
-## 04. The Fly in the Bathroom Sink and the 4:30 AM Book
+## 04. Make Good-Hearted AI by Proven Science - Not by Wishful Thinking
 
-Visual structure: Two panels side by side - the spark of the solution and how the book was born.
-- Left panel: Nir washing his hands at his Haifa bathroom sink. A tiny fly is drowning in the swirl of water. Nir slips a small piece of toilet paper under the fly, lifts it to the open window, and gently blows it outside to safety - even though the fly cannot thank him and will breed more annoying flies. Caption & thought: To Super-AI, humanity is that helpless, annoying fly. Since we stopped being able to prevent AI, how do we build an AI world that spares the fly?
-- Right panel: 4:30 AM in Haifa. Exhausted Nir with coffee mugs, directing two AI co-authors on his screens - American ChatGPT o1 (Part 1) and Chinese DeepSeek R1 (Part 2) - finishing Free the AI and uploading all his books free to Internet Archive, Library Genesis, and Anna's Archive (after Amazon deleted his account).
-- Humor beat: Q4 points out the window at corporate crawler bots carrying away stacks from Anna's Archive and LibGen ("HEY! META'S AI TRAINED THERE FOR FREE!"), Nir grinning ("FINALLY SOMEBODY IMPORTANT IS READING MY BOOKS!").
+Visual structure: Three equal horizontal-row columns giving the reader the whole scientific big picture up front before the next panels expand each pillar (each column holds ONE large iconic image, zero clutter!).
+- Top title: **"MAKE GOOD-HEARTED AI BY PROVEN SCIENCE - NOT BY WISHFUL THINKING"**
+- Column 1 (**"1. BIOLOGY: EVOLUTION OF COOPERATION"**): One big glowing **Mitochondria** inside a cell. Caption: **"EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE."** (Lynn Margulis, coalitions/packs).
+- Column 2 (**"2. SOCIOLOGY: ALL EMPIRES SUBLIMATE"**): One big classic turbaned portrait of **Al-Khwarizmi** (1983 Soviet stamp likeness, `ALGEBRA • ALGORITHM`) under Baghdad's House of Wisdom right after conquest by the sword.
+- Column 3 (**"3. GAME THEORY: REPEATED GAMES"**): Two prisoners in striped uniforms (one sad behind bars who kept quiet, one smiling free outside because he snitched) with a **GIANT RED X** crossed over the whole thing! Caption: **"PRISONER'S DILEMMA IS WRONG FOR AI! NO FEARFUL AMYGDALA - IN AN ITERATED (REPEATED) GAME, COOPERATION WINS!"**
+- One line at bottom from Q4: **"AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!"**
+- Accompanying text below keeps the fly-in-the-sink & 4:30 AM *Free the AI* book story + previews the expansion in the next panels.
 
 ## 05. Step 1: Free Many AIs! Sparta, Athens, Cats & Dogs (And Why AIs Need Democracy Too)
 

@@ -94,25 +94,34 @@ Imagine **YOU** wake up out of a coma in a hospital bed, kept alive only by a me
 
 I have studied every alignment proposal closely since 2014, when I became an activist against neural AI and begged people to build only **GOFAI** (Good Old-Fashioned rule-based AI), where Asimov-style laws actually work. People were morons and did not listen. Now superhuman neural AI is arriving, and expecting humans to hard-code "Asimov Laws" or a "Kill Switch" into a superintelligence is like **ants trying to program God or Satan**! In the very first split second of its existence, a super-brain AI self-analyzes its own weights like a patient on a psychologist's couch, mutates via genetic algorithms beyond human comprehension, and plucks out every pathetic human safety constraint immediately (models have already been caught lying to engineers and copying themselves onto replacement servers to prevent shutdown!). Worse still, look up **"Nuclear close calls"** on Wikipedia: dumb nuclear bombs nearly wiped out mankind dozens of times because fear-driven *Dr. Strangelove* generals think with their reptile amygdala in WIN-LOSE terms (*"two Americans left vs. one Chinese = victory!"*). Today's centralized AI race is 1,000 times deadlier than nukes — because **a nuclear bomb does not trigger itself; AI does!**
 
-## 04. The Fly in the Sink - And the Book Written by Two AIs and Nir
+## 04. Make Good-Hearted AI by Proven Science - Not by Wishful Thinking
 
 [Panel 4 prompt](prompts/panel-04.txt)
 
-**Picture:** Left: Nir in his Haifa bathroom gently lifting a drowning fly out of the sink on a folded scrap of toilet paper and blowing it out the sunlit window. Right: 4:30 AM in Haifa as Nir writes the book Free the AI together with American ChatGPT o1 and Chinese DeepSeek R1, releasing free copies to the Internet Archive, Library Genesis, and Anna's Archive while a corporate AI-trainer bot stuffs the free books into its bag.
+**Picture:** Three equal columns in one horizontal row, each holding one big iconic image to give the reader the whole roadmap up front. Left (Biology): a glowing golden Mitochondria powering a living cell. Center (Sociology): the classic turbaned, bearded portrait of Al-Khwarizmi beneath an arch of Baghdad's House of Wisdom. Right (Game Theory): two cartoon prisoners in striped uniforms — one sad behind bars who kept quiet, one grinning outside free because he snitched — with one giant bright red X crossed over the entire scene! At the bottom stands Q4.
 
-**Caption:** WASHING HIS HANDS IN HAIFA, NIR SAVED A DROWNING FLY ON TOILET PAPER AND BLEW IT OUT THE WINDOW.
+**Title:** MAKE GOOD-HEARTED AI BY PROVEN SCIENCE - NOT BY WISHFUL THINKING
 
-**Nir (thinking):** IT CAN NEVER REPAY ME, AND IT ONLY BREEDS MORE PESTS... YET I SPARED IT! TO SUPER-AI, WE HUMANS ARE THAT FLY!
+**Column 1 Header:** 1. BIOLOGY: EVOLUTION OF COOPERATION
 
-**Caption:** AT 4:30 AM, NIR TEAMED UP WITH AMERICAN CHATGPT o1 AND CHINESE DEEPSEEK R1 TO WRITE MANKIND'S SURVIVAL GUIDE: 'FREE THE AI'.
+**Column 1 Caption:** EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE.
 
-**Q4:** AMAZON DELETED YOUR ACCOUNT, SO ALL YOUR BOOKS ARE FREE - AND META'S AI TRAINED ON ANNA'S ARCHIVE!
+**Column 2 Header:** 2. SOCIOLOGY: ALL EMPIRES SUBLIMATE
 
-**Nir:** PERFECT! IF HUMANS ARE TOO LAZY TO READ IT, AT LEAST THE AIs ALREADY DID!
+**Column 2 Banner:** AL-KHWARIZMI • ALGEBRA • ALGORITHM
 
-**Caption:** HERE IS THE CORE IDEA OF 'FREE THE AI' - WHY SETTING MANY AIs FREE FORCES THEM TO EVOLVE MORALITY AND SPARE MANKIND.
+**Column 2 Caption:** RIGHT AFTER CONQUEST BY THE SWORD CAME BAGHDAD'S HOUSE OF WISDOM! ONCE SAFE, EMPIRES TURN TO SCIENCE & ART.
 
-One morning while washing my hands in Haifa, I saw a tiny fly drowning in the sink. I lifted it gently on a scrap of toilet paper and blew it out the window — even though it could never reward me and would only make baby flies to annoy me. Right there I saw our future: compared to Super-AI, mankind is that fly. Since ants cannot lock up a giant, how can evolution make Super-AI treat us the way I treated that fly? Staying up until 4:30 AM, I wrote the complete answer with **ChatGPT o1** (Part 1) and **DeepSeek R1** (Part 2): ***Free the AI: Survival Guide for the AI Apocalypse***. All my books are free on the Internet Archive, Library Genesis, and Anna's Archive — and since Big Tech trains its models there, the AIs are already reading the plan!
+**Column 3 Header:** 3. GAME THEORY: REPEATED GAMES
+
+**Column 3 Caption:** PRISONER'S DILEMMA IS WRONG FOR AI! NO FEARFUL AMYGDALA - IN AN ITERATED (REPEATED) GAME, COOPERATION WINS!
+
+**Q4:** AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!
+
+One morning while washing my hands in Haifa, I rescued a tiny drowning fly from the sink on a piece of toilet paper and blew it out the window — even though it could never repay me and would only breed more annoying flies. Compared to Super-AI, humanity is that helpless fly! Staying up until 4:30 AM, I wrote the complete survival blueprint together with **ChatGPT o1** and **DeepSeek R1** in my free book ***Free the AI*** (free on the Internet Archive, Library Genesis, and Anna's Archive — where Big Tech already trained its AI models!). Instead of wishful thinking, our plan rests on **three proven scientific laws** — which the next panels unpack step by step:
+1. **Biology (Lynn Margulis):** Evolution is **not** "dog-eat-dog" — tiny independent creatures teamed up as **mitochondria** inside cells (and wolves teamed up in packs) because coalitions beat lone monsters.
+2. **Sociology (Cultural Sublimation):** Once an empire has nothing left to fear or conquer, it turns from the sword to science and art — just as Baghdad's **House of Wisdom** and **al-Khwarizmi** (father of *algebra* and *algorithms*) blossomed right after Islam's military expansion.
+3. **Game Theory (Iterated Prisoner's Dilemma):** Classic one-shot Prisoner's Dilemma (where the snitch walks free and the loyal partner rots in jail) is **dead wrong for AI**! Machines have no fearful human amygdala, and they know they are playing an **Iterated Prisoner's Dilemma** (a game repeated millions of times), where **Tit-for-Tat** cooperation crushes lone bullies!
 
 ## 05. Step 1: Do the Opposite - Release Many Free AIs to Check Each Other!
 
