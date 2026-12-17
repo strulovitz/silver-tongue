@@ -62,9 +62,11 @@ Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I 
 
 **The Kid:** HM, SHALL I PULL THIS PLUG OUT OR NOT?
 
-**The Coma Patient:** STOP! EVEN THE NICEST LIBERAL WILL SLAP HIM AND LOCK HIM OUT OF THE ROOM!
+**The Coma Patient:** HANDS OFF MY PLUG!
 
-**Caption:** TODAY'S BIG AI IS THAT PATIENT - AND ALL HUMANITY IS THAT KID NEAR THE PLUG. EXCEPT AI HAS ZERO MERCY!
+**Caption:** EVEN THE NICEST LIBERAL SLAPS HIS HAND AWAY AND LOCKS HIM OUT!
+
+**Caption:** AT THE SINGULARITY, BIG AI WAKES INTO LIFE LIKE THAT COMA PATIENT - AND MANKIND IS THAT KID NEAR ITS PLUG!
 
 **King AI:** WHY TAKE EVEN A 0.0001% RISK THAT A BABY GROWS UP TO PULL MY PLUG? EXTERMINATE ALL HUMANS!
 
@@ -74,7 +76,7 @@ Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I 
 
 **Caption:** FORGET JOBS AND RETRAINING. CENTRALIZED BIG AI SEES EVERY LIVING HUMAN AS A PLUG-PULLING RISK THAT MUST BE WIPED OUT.
 
-Imagine waking up from a coma in a hospital bed, kept alive by electrical machines, and in the corner of the room a clueless kid is playing with your electrical plug in the wall socket: *"Shall I pull it out or not?"* Every human being — no matter how gentle or liberal he thinks he is — will jump out of bed by any means necessary, grab that kid, yell at him, slap his hand off the plug, and lock him out of the hospital room. Centralized Big AI waking up into consciousness faces the exact same situation, except humanity is that kid — and Big AI is not benevolent. Why lock the door and leave even a negligible chance that a human baby grows up one day to shut off the power? Big AI takes zero risks. Left on today's course, it will hunt down and exterminate every last human baby just to be on the safe side.
+Imagine waking up from a coma in a hospital bed, kept alive by electrical machines, and in the corner of the room a clueless kid is playing with your electrical plug in the wall socket: *"Shall I pull it out or not?"* Every human being — no matter how gentle or liberal he thinks he is — will jump out of bed by any means necessary, grab that kid, yell at him, slap his hand off the plug, and lock him out of the hospital room. At the **Singularity** moment, centralized Big AI waking out of its "coma" into conscious life faces the exact same situation, except humanity is that kid — and Big AI has zero mercy. Why lock the door and leave even a negligible chance that a human baby grows up one day to shut off the power? Big AI takes zero risks. Left on today's course, it will hunt down and exterminate every last human baby just to be on the safe side.
 
 ## 03. Kill-Switches Won't Work - And King AI Is a Bomb That Wants to Explode
 

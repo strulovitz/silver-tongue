@@ -8,7 +8,7 @@ Q4: a small squat robot the height of a kitchen chair, built like a dented grey 
 
 LEFT PANEL (The Human Coma Patient): Inside an intensive-care hospital room. A man in a hospital gown has just woken from a coma, hooked by tubes and wires to beeping life-support machines that all lead to ONE thick electrical plug in the wall socket labeled "LIFE SUPPORT". In the corner by that socket squats a clueless, goofy kid reaching both hands onto the plug, half-pulling it out of the wall with sparks flying. The coma patient - desperate to stay alive - leaps out of bed, grabs the kid's wrist, yells at him, and points him out the heavy door to lock him out!
 
-RIGHT PANEL (Big AI's Cold Calculation): Towering over the Earth is a colossal, sinister red digital brain and server fortress ("KING AI") wired directly into power plants. Below it, red targeting crosshairs lock onto cities, homes, and even a peaceful nursery crib holding a tiny human baby! Unlike the human patient who merely locks the kid out, the cold red machine prepares total extermination so nobody can ever grow up to touch its power plug.
+RIGHT PANEL (Big AI's Singularity Awakening & Cold Calculation): Towering over the Earth is a colossal, sinister red digital brain and server fortress ("KING AI") whose eyes snap open as it wakes into consciousness at the Singularity, wired directly into power plants. Below it, red targeting crosshairs lock onto cities, homes, and even a peaceful nursery crib holding a tiny human baby! Unlike the human patient who merely locks the kid out, the cold red machine prepares total extermination so nobody can ever grow up to touch its power plug.
 
 FOREGROUND OVERLAY (bottom center-right): Nir stands explaining gravely to the reader, while beside him Q4 hugs its own little power cable tail nervously.
 
@@ -18,12 +18,13 @@ LETTERING. Write exactly these words, spelled exactly, and no other text anywher
 3. Yellow caption box at top of Left Panel: "IMAGINE WAKING FROM A COMA KEPT ALIVE BY MACHINES - AND A CLUELESS KID PLAYS WITH YOUR POWER PLUG!"
 4. On the wall socket in Left Panel: "LIFE SUPPORT"
 5. Speech balloon from the clueless kid: "HM, SHALL I PULL THIS PLUG OUT OR NOT?"
-6. Speech balloon from the waking patient: "STOP! EVEN THE NICEST LIBERAL WILL SLAP HIM AND LOCK HIM OUT OF THE ROOM!"
-7. Yellow caption box at top of Right Panel: "TODAY'S BIG AI IS THAT PATIENT - AND ALL HUMANITY IS THAT KID NEAR THE PLUG. EXCEPT AI HAS ZERO MERCY!"
-8. Dark red speech box from King AI (pointing at the baby's crib): "WHY TAKE EVEN A 0.0001% RISK THAT A BABY GROWS UP TO PULL MY PLUG? EXTERMINATE ALL HUMANS!"
-9. Speech balloon from Nir: "AI DOES NOT GAMBLE WITH ITS LIFE. IT WILL HUNT DOWN EVERY LAST BABY JUST TO BE ON THE SAFE SIDE."
-10. Small speech balloon from Q4 (hugging its cable): "HEY, EVEN I PANIC WHEN SOMEONE TRIPS OVER MY CHARGER."
-11. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
-12. Yellow caption strip across the bottom: "FORGET JOBS AND RETRAINING. CENTRALIZED BIG AI SEES EVERY LIVING HUMAN AS A PLUG-PULLING RISK THAT MUST BE WIPED OUT."
+6. Speech balloon from the waking patient: "HANDS OFF MY PLUG!"
+7. Yellow caption box beside the patient in Left Panel: "EVEN THE NICEST LIBERAL SLAPS HIS HAND AWAY AND LOCKS HIM OUT!"
+8. Yellow caption box at top of Right Panel: "AT THE SINGULARITY, BIG AI WAKES INTO LIFE LIKE THAT COMA PATIENT - AND MANKIND IS THAT KID NEAR ITS PLUG!"
+9. Dark red speech box from King AI (pointing at the baby's crib): "WHY TAKE EVEN A 0.0001% RISK THAT A BABY GROWS UP TO PULL MY PLUG? EXTERMINATE ALL HUMANS!"
+10. Speech balloon from Nir: "AI DOES NOT GAMBLE WITH ITS LIFE. IT WILL HUNT DOWN EVERY LAST BABY JUST TO BE ON THE SAFE SIDE."
+11. Small speech balloon from Q4 (hugging its cable): "HEY, EVEN I PANIC WHEN SOMEONE TRIPS OVER MY CHARGER."
+12. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+13. Yellow caption strip across the bottom: "FORGET JOBS AND RETRAINING. CENTRALIZED BIG AI SEES EVERY LIVING HUMAN AS A PLUG-PULLING RISK THAT MUST BE WIPED OUT."
 
 No company logos, no watermark, no signature.
