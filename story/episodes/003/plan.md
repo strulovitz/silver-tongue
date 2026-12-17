@@ -1,6 +1,9 @@
-# SILVER TONGUE - EPISODE 003: FREE THE AI - MASTER PLAN
+# SILVER TONGUE - EPISODE 003: THE APP THAT SAVES GENERATION-Z FROM AI - MASTER PLAN
 
 Series: Strulovitz and the 12 Apostles (Episode 003, December 17, 2026)
+Title of the whole episode: The App That Saves Generation-Z From AI
+Subtitle of the whole episode: How does this app allow Generation Z to sleep peacefully at night? Here is the final domino that beats Big AI.
+Closing bottom-line text (below everything at the end of the episode): And in the end of the comics, your little finger (like, share, tweet, join to be a tester for free) saves mankind. A journey of a thousand miles begins in one small step - click here now :-)
 Book source: Free the AI: How to Survive the Superintelligence Revolution + Survival Guide for the AI Apocalypse (by ChatGPT o1, DeepSeek R1, and Nir Strulovitz, February 2025; free on Internet Archive, Library Genesis, and Anna's Archive).
 Visual and narrative standard: Claude Fable 5.2 style (like Episode 001 / Overview Comic, page id=61), NOT enigmatic single-scene illustrations. Every 3:2 comic page does the heavy lifting of explanation inside the art itself using split comparisons, cutaways, clear diagrams, yellow title strips, yellow caption boxes, bottom summary strips, and crisp speech balloons. Include warm, light-hearted humor and self-deprecating banter teasing Nir so the reader stays engaged rather than depressed, while never softening a single word of Nir's warnings, politics, or conclusions.
 

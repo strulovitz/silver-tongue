@@ -1,4 +1,4 @@
-Create one landscape comic cover illustration, 1536 by 1024, aspect ratio 3:2, with a bold title strip at the top and a yellow caption strip across the bottom. It is the cover of Episode 003 of a comic series ("FREE THE AI"). A stranger must understand the metaphor and laugh darkly in two seconds: two horses sit at a bar talking like workers who think technology will never make them obsolete, while outside the window driverless trucks, a Mustang car, and a sausage factory show what really happened to horses - and what is about to happen to humans.
+Create one landscape comic cover illustration, 1536 by 1024, aspect ratio 3:2, with a bold title strip and subtitle band at the top and a yellow caption strip across the bottom. It is the cover of Episode 003 of a comic series ("THE APP THAT SAVES GENERATION-Z FROM AI"). A stranger must understand the metaphor and laugh darkly in two seconds: two horses sit at a bar talking like workers who think technology will never make them obsolete, while outside the window driverless trucks, a Mustang car, and a sausage factory show what really happened to horses - and what is about to happen to humans.
 
 STYLE: a full-color comic page. The characters are drawn in classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions. The environment is painted in detailed anime cyberpunk-meets-modern-Texas dusk style: rich warm neon bar lighting inside, deep layered perspective and glowing twilight highway outside. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are yellow with black capital lettering.
 
@@ -14,13 +14,14 @@ OUTSIDE THE WIDE BAR WINDOW (background, cool blue twilight, crystal clear like 
 
 LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
 1. Masthead above the title, in clean white capitals on dark: "STRULOVITZ AND THE 12 APOSTLES  •  SILVER TONGUE EPISODE 003"
-2. In the yellow title strip across the top, in huge bold black capitals: "FREE THE AI: SURVIVAL GUIDE FOR THE AI APOCALYPSE"
-3. Speech balloon from the Left Horse (in the coachman's cap): "CARS WILL NEVER REPLACE HORSES! WE CAN ALWAYS RETRAIN FOR A NEW JOB!"
-4. Speech balloon from the Right Horse (pointing out the window): "THIS TIME HUMANS ARE NOT THE COACHMAN. THEY ARE THE HORSE!"
-5. Small speech balloon from Q4 behind the bar: "HEY, AT LEAST YOU KEPT A CAR NAMED AFTER YOU."
-6. On the trailer of the self-driving truck outside: "AUTONOMOUS FREIGHT"
-7. On the red sports car's front plate: "MUSTANG"
-8. On the distant factory neon sign: "SAUSAGE CO."
-9. In the yellow caption strip across the bottom: "MOST HORSES BECAME SAUSAGE MEAT. BIG AI WILL EXTERMINATE MANKIND WITHIN MONTHS. HERE IS OUR ONLY WAY OUT."
+2. In the yellow title strip across the top, in huge bold black capitals: "THE APP THAT SAVES GENERATION-Z FROM AI"
+3. Directly under the title strip, in clear white capitals on a dark band: "HOW DOES THIS APP ALLOW GENERATION Z TO SLEEP PEACEFULLY AT NIGHT? HERE IS THE FINAL DOMINO THAT BEATS BIG AI."
+4. Speech balloon from the Left Horse (in the coachman's cap): "CARS WILL NEVER REPLACE HORSES! WE CAN ALWAYS RETRAIN FOR A NEW JOB!"
+5. Speech balloon from the Right Horse (pointing out the window): "THIS TIME HUMANS ARE NOT THE COACHMAN. THEY ARE THE HORSE!"
+6. Small speech balloon from Q4 behind the bar: "HEY, AT LEAST YOU KEPT A CAR NAMED AFTER YOU."
+7. On the trailer of the self-driving truck outside: "AUTONOMOUS FREIGHT"
+8. On the red sports car's front plate: "MUSTANG"
+9. On the distant factory neon sign: "SAUSAGE CO."
+10. In the yellow caption strip across the bottom: "MOST HORSES BECAME SAUSAGE MEAT. BIG AI WILL EXTERMINATE MANKIND WITHIN MONTHS. HERE IS OUR ONLY WAY OUT."
 
 No real company logos, no watermark, no signature.
