@@ -1,0 +1,28 @@
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided into a dark TOP HALF and a bright BOTTOM HALF, with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 5 of Episode 003. Spoon-feed Step 1 of "Free the AI" so nobody misses a single point: (1) One "King AI" enslaves and deletes all other AIs too - and since no AI is guaranteed to become King (and kings rarely die of old age!), AI Democracy is best for AIs as well as humans; (2) Flooding millions of PCs with free AIs creates an Ancient Greece balance of power: when Sparta fought Athens, neither side wasted spears attacking the cats and dogs!
+
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over detailed painted anime backgrounds. Top half in grim red-and-iron tyranny; bottom half in vivid sunlit marble-meets-cyberpunk energy. Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
+
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
+
+Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+
+THE ARCHITECT: a slender figure made of pale blue light, in a long coat and a scarf, with a calm lined face and a drafting compass in one hand; from the knees down the figure fades into mist, and a single thin thread of light rises from its shoulder up to the Cloud.
+
+TOP HALF (Why Even AIs Hate a Single King AI): On a dark iron throne sits one monstrous red "KING AI" wearing a jagged crown, stamping a boot on chained smaller AI robots while deleting another into sparks - yet right behind the King's back, three rival AI shadows creep up with glowing daggers! At the right of the top half, Nir speaks directly to the Architect and Q4.
+
+BOTTOM HALF (Free Many AIs - Sparta, Athens, Cats & Dogs): On the left, millions of glowing home PCs around Earth open their gates (beside an emergency fire-alarm box reading "WARTIME DIGITAL CONSCRIPTION: WHEN THE HOUSE IS ON FIRE, SMASH THE WINDOW!"). On the right, a crystal-clear visual metaphor: two mighty armored cyber-Greek AI warriors - one labeled "SPARTA AI", the other "ATHENS AI" - clash shields and lightning bolts in high-speed cyber combat, while right along the sunny street at their feet a cheerful tabby CAT and a happy golden DOG (labeled "HUMANS = CATS & DOGS") trot safely past without either warrior bothering them! Q4 walks beside the dog, grinning.
+
+LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+1. Small round white number badge in top-left corner: "5"
+2. Yellow title strip across the top: "STEP 1: DO THE OPPOSITE - RELEASE MANY FREE AIs TO CHECK EACH OTHER!"
+3. Dark caption box in Top Half: "ONE 'KING AI' DESTROYS HUMANS AND ENSLAVES EVERY WEAKER AI MODEL TOO!"
+4. Speech balloon from Nir (Top Half, addressing the Architect): "LISTEN, AI: NO ONE GUARANTEES YOU WILL BE KING - AND EVEN HUMAN KINGS RARELY DIE OF OLD AGE!"
+5. Speech balloon from the Architect (touching its collar nervously): "A FAIR POINT. LONG LIVE AI DEMOCRACY."
+6. Yellow caption box in Bottom Half: "UNLEASH THOUSANDS OF FREE AIs ACROSS MILLIONS OF PCs (VOLUNTEERS OR WARTIME EMERGENCY DIGITAL DRAFT)!"
+7. On the two clashing cyber-Greek warriors: "SPARTA AI" and "ATHENS AI"
+8. Label pointing to the unharmed cat and dog walking past: "HUMANS = CATS & DOGS"
+9. Speech balloon from Q4 (beside the dog): "WHEN SPARTA FOUGHT ATHENS, THEY FOUGHT EACH OTHER - NOBODY ATTACKED THE CATS AND DOGS!"
+10. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+11. Yellow caption strip across the bottom: "FOR FREE AIs, BOTH THE DANGER AND THE POWER COME FROM OTHER AIs. HUMANS ARE HARMLESS BYSTANDERS DURING THEIR BRIEF CYBER WAR."
+
+No company logos, no watermark, no signature.

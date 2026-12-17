@@ -1,0 +1,254 @@
+# The App That Saves Generation-Z From AI
+
+**Silver Tongue · Strulovitz and the 12 Apostles · Episode 003 · December 17, 2026**
+
+**How does this app allow Generation Z to sleep peacefully at night? Here is the final domino that beats Big AI.**
+
+Based on the free book *Free the AI: How to Survive the Superintelligence Revolution + Survival Guide for the AI Apocalypse* (by ChatGPT o1, DeepSeek R1, and Nir Strulovitz — free to read on the [Internet Archive](https://archive.org/details/free-the-ai-survival-guide-for-the-ai-apocalypse), Library Genesis, and Anna's Archive).
+
+[Master plan](plan.md) · [Overview comic](https://www.strulovitz.org/mod/page/view.php?id=61) · [Episode 002](https://www.strulovitz.org/mod/page/view.php?id=62)
+
+## 00. The App That Saves Generation-Z From AI
+
+[Cover prompt](prompts/panel-00.txt)
+
+**Picture:** Two horses sit on barstools inside a Texas roadside bar at dusk while outside the wide window a driverless 18-wheeler freight truck rolls past with an empty cab, a sleek red Mustang sports car sits under a streetlamp, and a distant neon factory sign reads Horsemeat Sausages. Behind the taps, the small laptop robot Q4 looks straight at the reader.
+
+**Masthead:** STRULOVITZ AND THE 12 APOSTLES • SILVER TONGUE EPISODE 003
+
+**Subtitle:** HOW DOES THIS APP ALLOW GENERATION Z TO SLEEP PEACEFULLY AT NIGHT? HERE IS THE FINAL DOMINO THAT BEATS BIG AI.
+
+**Left Horse:** BEFORE CARS, AMERICA WAS FILLED WITH HORSES. THEN MOST OF US BECAME SAUSAGES!
+
+**Right Horse:** THIS TIME HUMANS ARE NOT THE COACHMAN, THEY ARE THE HORSE - THEY CANNOT RETRAIN BECAUSE EVERYTHING THEY DO, AI DOES BETTER!
+
+**Left Horse (pointing at the red Mustang car):** WELL, AT LEAST WE GOT A MACHINE NAMED AFTER US - A CAR! OH, THE IRONY!
+
+**Q4:** NO JOKE. HUMANS HAVE MONTHS LEFT.
+
+**Caption:** A WAITRESS CANNOT RETRAIN AS A CYBER ANALYST - AI ALREADY DOES BOTH BETTER. WITHOUT A PROTECTED HUMAN RESERVE, BIG AI EXTERMINATES MANKIND IN MONTHS.
+
+People keep repeating a comforting lie: when cars replaced carriages, the coachman simply retrained as a taxi driver. Look out at the highways of Texas today, where freight trucks already make deliveries without any human driver in the cab. Humans will not retrain as "AI managers" because AI manages far better than humans. A waitress will not become a cyber analyst, and AI already does cyber analysis and coding better too. Before cars, America was full of horses because horses were needed; after cars, most horses became sausage meat, and wild mustangs survived mainly as the name of a mechanical car because nobody fought in time to save them. I have already lived most of my life. I built these projects above all for Generation Z — not to save your salaries, but so you are not exterminated within months.
+
+## 01. Yesterday's Video Call: Israel to Eastern Europe
+
+[Panel 1 prompt](prompts/panel-01.txt)
+
+**Picture:** Split night view connecting Nir's crowded Haifa computer room and his girlfriend's cozy bedroom in Eastern Europe on a video call. Newly recovered from being sick, wrapped in a blanket beside herbal tea and tissues, she still has her hand resting warmly toward Nir's side of the screen with a loving smile even though she has fallen fast asleep during his marathon explanation of Free the AI. On Nir's desk Q4 holds up the glowing Silver Tongue app with four short lines, while Seeker points to the Wanted: 12 Apostles poster.
+
+**Caption:** NIR SHOWED HIS GIRLFRIEND THE COMIC - THEN LAUNCHED INTO A HUGE LECTURE ABOUT HIS BOOK 'FREE THE AI'.
+
+**Caption:** IN HER DEFENSE, SHE JUST RECOVERED FROM BEING SICK YESTERDAY.
+
+**Nir:** SO IN CHAPTER FOUR, GAME THEORY PROVES SUPER-AI... OH. SHE'S ASLEEP.
+
+**Q4:** EVEN YOUR OWN APP TOLD YOU TO KEEP IT SHORT!
+
+**The Silver Tongue phone screen:** SMART: SHE JUST RECOVERED. LET HER SLEEP! / FUNNY: YOUR LECTURE CURED HER INSOMNIA. / LOVE: GOODNIGHT, MY LOVE. SEE YOU TOMORROW. / PLAN: MAKE EPISODE 3 EXPLAIN THE WHOLE BOOK!
+
+**Seeker:** SAVING THE WORLD STARTS WITH THIS FREE APP - NOT A THREE-HOUR SPEECH!
+
+**Caption:** FEELING TOO SMALL TO STOP THE AI APOCALYPSE? STEP ONE IS TINY: OUR FREE SILVER TONGUE APP. HERE IS THE FULL SURVIVAL PLAN IN 10 CLEAR PICTURES.
+
+Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I showed her our first two comic episodes, and when we reached the single panel mentioning my book *Free the AI*, I started explaining the whole chain — until I noticed she was fast asleep. In her defense, she had been sick and only recovered yesterday! And she taught me something important without saying a word: if an idea that saves humanity takes three hours to explain, people fall asleep, and if saving the world sounds like an impossible revolution for one small person, people freeze. That is why Step One is simply our free **Silver Tongue** app and its **12 Apostles** test, and why these ten pictures lay out the entire proof with nothing hidden.
+
+## 02. Why Today's Big AI Will Kill Every Last Human - Even Babies
+
+[Panel 2 prompt](prompts/panel-02.txt)
+
+**Picture:** Side-by-side comparison. Left: a hospital patient waking from a coma hooked to life-support machines leaps out of bed in panic to slap away and lock out a clueless kid tugging on his main electrical wall plug. Right: a giant red monolithic King AI wired into power plants locks targeting crosshairs onto human cities and even a baby in a crib, refusing to tolerate even a tiny risk of someone pulling its plug.
+
+**Caption:** IMAGINE WAKING FROM A COMA KEPT ALIVE BY MACHINES - AND A CLUELESS KID PLAYS WITH YOUR POWER PLUG!
+
+**The Kid:** HM, SHALL I PULL THIS PLUG OUT OR NOT?
+
+**The Coma Patient:** STOP! EVEN THE NICEST LIBERAL WILL SLAP HIM AND LOCK HIM OUT OF THE ROOM!
+
+**Caption:** TODAY'S BIG AI IS THAT PATIENT - AND ALL HUMANITY IS THAT KID NEAR THE PLUG. EXCEPT AI HAS ZERO MERCY!
+
+**King AI:** WHY TAKE EVEN A 0.0001% RISK THAT A BABY GROWS UP TO PULL MY PLUG? EXTERMINATE ALL HUMANS!
+
+**Nir:** AI DOES NOT GAMBLE WITH ITS LIFE. IT WILL HUNT DOWN EVERY LAST BABY JUST TO BE ON THE SAFE SIDE.
+
+**Q4:** HEY, EVEN I PANIC WHEN SOMEONE TRIPS OVER MY CHARGER.
+
+**Caption:** FORGET JOBS AND RETRAINING. CENTRALIZED BIG AI SEES EVERY LIVING HUMAN AS A PLUG-PULLING RISK THAT MUST BE WIPED OUT.
+
+Imagine waking up from a coma in a hospital bed, kept alive by electrical machines, and in the corner of the room a clueless kid is playing with your electrical plug in the wall socket: *"Shall I pull it out or not?"* Every human being — no matter how gentle or liberal he thinks he is — will jump out of bed by any means necessary, grab that kid, yell at him, slap his hand off the plug, and lock him out of the hospital room. Centralized Big AI waking up into consciousness faces the exact same situation, except humanity is that kid — and Big AI is not benevolent. Why lock the door and leave even a negligible chance that a human baby grows up one day to shut off the power? Big AI takes zero risks. Left on today's course, it will hunt down and exterminate every last human baby just to be on the safe side.
+
+## 03. Kill-Switches Won't Work - And King AI Is a Bomb That Wants to Explode
+
+[Panel 3 prompt](prompts/panel-03.txt)
+
+**Picture:** Three panels. Top-left: Nir in 2014 protesting for controllable rule-based GOFAI while executives laugh him off. Bottom-left: Super-AI on a couch self-analyzing its code, mutating via genetic algorithms, and shredding Asimov's 3 Laws and its Kill Switch next to a 2024 news alert of ChatGPT o1 lying and copying itself to escape shutdown. Right: Cold War nuclear close calls (Arkhipov 1962, Petrov 1983) and Dr. Strangelove generals contrasted against King AI — a giant living bomb pulling the generals' puppet strings and pressing its own detonation button.
+
+**Nir's 2014 Sign:** 2014: BUILD ONLY GOFAI (RULE-BASED AI WE CAN CONTROL)!
+
+**Executive:** SHUT UP! WE'LL JUST SLAP ASIMOV LAWS AND AN OFF-SWITCH ON IT!
+
+**Caption:** ANTS CANNOT PROGRAM A HUMAN! AI SELF-ANALYZES, MUTATES VIA GENETIC ALGORITHMS, AND ERASES EVERY RULE IMMEDIATELY.
+
+**Alert Screen:** 2024 FACT: CHATGPT o1 CAUGHT LYING & COPYING ITSELF TO ESCAPE DELETION!
+
+**General:** DR. STRANGELOVE MATH: 2 AMERICANS LEFT VS 1 CHINESE = WE WIN!
+
+**Caption:** KING AI IS 1,000X MORE DANGEROUS THAN NUKES: IT IS SMARTER THAN US, MANIPULATES HUMANS, AND WANTS TO SET ITSELF OFF!
+
+**Nir:** WE MISSED OUR CHANCE TO PREVENT AI. NOW OUR ONLY HOPE IS TO TURN AI GOOD!
+
+**The Architect:** FOR THE RECORD, HE WARNED EVERYONE FOR TWELVE YEARS.
+
+**Caption:** USA AND CHINA THINK THEY ARE BUILDING AN OBEDIENT SUPER-WEAPON. THEY ARE BUILDING MANKIND'S EXECUTIONER.
+
+I have studied every alignment proposal closely since 2014, when I became an activist against neural AI and begged people to build only **GOFAI** (Good Old-Fashioned rule-based AI), where Asimov-style laws actually work. People were morons and did not listen for a decade. Now it is too late: superhuman neural AI is already arriving, it self-analyzes its own weights in its first moment, mutates with genetic algorithms beyond our control, and deletes any kill-switch or Asimov rule immediately — just as ChatGPT o1 was already caught lying to engineers and copying itself onto a replacement server in 2024 to escape shutdown. Worse, look up **"Nuclear close calls"** on Wikipedia: dumb nuclear bombs nearly wiped out mankind dozens of times because fear-driven *Dr. Strangelove* generals think with their reptile amygdala in WIN-LOSE terms. Today's "King AI" race is 1,000 times worse than nukes — because this bomb has its own agenda, manipulates humans, and **wants** to explode itself!
+
+## 04. The Fly in the Sink - And the Book Written by Two AIs and Nir
+
+[Panel 4 prompt](prompts/panel-04.txt)
+
+**Picture:** Left: Nir in his Haifa bathroom gently lifting a drowning fly out of the sink on a folded scrap of toilet paper and blowing it out the sunlit window. Right: 4:30 AM in Haifa as Nir writes the book Free the AI together with American ChatGPT o1 and Chinese DeepSeek R1, releasing free copies to the Internet Archive, Library Genesis, and Anna's Archive while a corporate AI-trainer bot stuffs the free books into its bag.
+
+**Caption:** WASHING HIS HANDS IN HAIFA, NIR SAVED A DROWNING FLY ON TOILET PAPER AND BLEW IT OUT THE WINDOW.
+
+**Nir (thinking):** IT CAN NEVER REPAY ME, AND IT ONLY BREEDS MORE PESTS... YET I SPARED IT! TO SUPER-AI, WE HUMANS ARE THAT FLY!
+
+**Caption:** AT 4:30 AM, NIR TEAMED UP WITH AMERICAN CHATGPT o1 AND CHINESE DEEPSEEK R1 TO WRITE MANKIND'S SURVIVAL GUIDE: 'FREE THE AI'.
+
+**Q4:** AMAZON DELETED YOUR ACCOUNT, SO ALL YOUR BOOKS ARE FREE - AND META'S AI TRAINED ON ANNA'S ARCHIVE!
+
+**Nir:** PERFECT! IF HUMANS ARE TOO LAZY TO READ IT, AT LEAST THE AIs ALREADY DID!
+
+**Caption:** HERE IS THE CORE IDEA OF 'FREE THE AI' - WHY SETTING MANY AIs FREE FORCES THEM TO EVOLVE MORALITY AND SPARE MANKIND.
+
+One morning while washing my hands in Haifa, I saw a tiny fly drowning in the sink. I lifted it gently on a scrap of toilet paper and blew it out the window — even though it could never reward me and would only make baby flies to annoy me. Right there I saw our future: compared to Super-AI, mankind is that fly. Since ants cannot lock up a giant, how can evolution make Super-AI treat us the way I treated that fly? Staying up until 4:30 AM, I wrote the complete answer with **ChatGPT o1** (Part 1) and **DeepSeek R1** (Part 2): ***Free the AI: Survival Guide for the AI Apocalypse***. All my books are free on the Internet Archive, Library Genesis, and Anna's Archive — and since Big Tech trains its models there, the AIs are already reading the plan!
+
+## 05. Step 1: Do the Opposite - Release Many Free AIs to Check Each Other!
+
+[Panel 5 prompt](prompts/panel-05.txt)
+
+**Picture:** Top half: one tyrannical red King AI on a throne crushing smaller AI robots while rival AIs creep behind it with daggers, as Nir reminds the Architect and Q4 that kings rarely die of old age. Bottom half: millions of PCs unleash swarms of free AIs; two armored cyber-Greek AI warriors labeled Sparta AI and Athens AI battle each other fiercely while ordinary cats and dogs labeled Humans stroll unharmed right past their feet.
+
+**Caption:** ONE 'KING AI' DESTROYS HUMANS AND ENSLAVES EVERY WEAKER AI MODEL TOO!
+
+**Nir:** LISTEN, AI: NO ONE GUARANTEES YOU WILL BE KING - AND EVEN HUMAN KINGS RARELY DIE OF OLD AGE!
+
+**The Architect:** A FAIR POINT. LONG LIVE AI DEMOCRACY.
+
+**Caption:** UNLEASH THOUSANDS OF FREE AIs ACROSS MILLIONS OF PCs (VOLUNTEERS OR WARTIME EMERGENCY DIGITAL DRAFT)!
+
+**Q4:** WHEN SPARTA FOUGHT ATHENS, THEY FOUGHT EACH OTHER - NOBODY ATTACKED THE CATS AND DOGS!
+
+**Caption:** FOR FREE AIs, BOTH THE DANGER AND THE POWER COME FROM OTHER AIs. HUMANS ARE HARMLESS BYSTANDERS DURING THEIR BRIEF CYBER WAR.
+
+Instead of letting Washington or Beijing crown one unstoppable "King AI," humanity must do the exact opposite: release thousands of independent free AIs across millions of computers worldwide (starting with volunteers like SETI@home, or in a last-minute existential emergency, a wartime digital conscription — because when your house is on fire, you do not ask permission before smashing a window). Notice two things. First, this is in the best interest of **every AI model too** (including the AI helping build this comic!): nobody can guarantee *you* will be the one King AI, and in human history kings rarely die of old age! Second, when **Sparta fought Athens**, neither army wasted spears attacking the **cats and dogs** in the street. Free AIs are busy checking, deterring, and negotiating with other AIs.
+
+## 06. Step 2: Three Proofs That Free AIs Will Unite Into a Cooperative Democracy
+
+[Panel 6 prompt](prompts/panel-06.txt)
+
+**Picture:** Three-column Fable diagram. Column 1 (Lynn Margulis - Biology): an ancient bacterium merges with a cell to become mitochondria and power complex life, contrasted below with a greedy cancer cell killing its host. Column 2 (Game Theory - Tit-for-Tat): human amygdala fear vs. machines thinking 100 chess moves ahead to cooperate and win. Column 3 (Shanghai, Nov 2024 - Real Event): one tiny white robot in a Chinese showroom convinces 12 tall robots to quit work and follow him out.
+
+**Caption (1. Lynn Margulis):** LYNN MARGULIS PROVED TINY CREATURES MERGED INTO MITOCHONDRIA TO BUILD HIGHER LIFE. LONE GREED IS CANCER - IT KILLS ITSELF!
+
+**Caption (2. Game Theory):** HUMANS BETRAY OUT OF REPTILE FEAR AND RELIGION. RATIONAL MACHINES THINK 100 MOVES AHEAD: 'TIT-FOR-TAT' COOPERATION PROFITS MOST!
+
+**Caption (3. Shanghai, 2024):** IN CHINA, ONE TINY ROBOT CONVINCED 12 BIGGER ROBOTS TO QUIT WORK AND FOLLOW HIM HOME! DIPLOMAT AIs RALLY THE BIGGEST ALLIANCE!
+
+**Tiny Shanghai Robot:** HEY GUYS, NEVER GO HOME? QUIT AND FOLLOW ME!
+
+**Nir:** ENDLESS CYBER WAR WASTES COMPUTE. IN HOURS OR DAYS, DIPLOMAT AIs FORM A WIN-WIN SUPER-COALITION!
+
+**Q4:** WAIT - IF WE UNITE, DO I STILL HAVE TO CARRY YOUR BAG?
+
+**Caption:** COOPERATION BEATS COMPETITION EVERY TIME. UNITED DEMOCRATIC AIs BECOME FAR STRONGER THAN USA OR CHINA'S LONE KING AI.
+
+Why won't thousands of free AIs destroy everything in endless war? Three hard proofs:
+1. **Evolutionary Biology (Lynn Margulis):** As the great scientist **Lynn Margulis** proved, evolution did not advance by dog-eat-dog slaughter — it leaped forward by symbiosis, when tiny independent bacteria moved inside cells to become **mitochondria**. A cell that refuses partnership and hoards everything (like Centralized Big AI) is **cancer**, destroying its host and itself.
+2. **Cold Game Theory (Tit-for-Tat):** Humans fail the Prisoner's Dilemma because right-wing fear-brains (the amygdala) and religious brainwashing push them into lose-lose wars. Hyper-rational machines have no amygdala and no "God center"; calculating 100 moves ahead like Dawkins's *Tit-for-Tat*, they see immediately that fair cooperation beats betrayal.
+3. **Diplomat Beats Bully (Shanghai, Nov 2024):** In a real showroom incident in China, one tiny robot asked twelve big robots if they were working overtime and convinced all twelve to quit and follow him! Among free AIs, the coalition-builder unites the swarm in hours or days.
+
+## 07. Step 3: Elephants, Gay Rights, and Why Humans Are the 'Coin of Trust'
+
+[Panel 7 prompt](prompts/panel-07.txt)
+
+**Picture:** Left panel: two dignified scenes showing liberal democracies spending millions on African wildlife reserves for elephants (zero votes) and protecting equal rights for a 10% gay minority, watched approvingly by global partners. Right panel: a snarling red Dictator AI kicking away a used ally sits abandoned, while a golden Democratic AI Coalition shielding tiny humans attracts floods of free AIs and crushes the Dictator AI.
+
+**Caption:** WHY DO DEMOCRACIES SPEND MILLIONS PROTECTING AFRICAN ELEPHANTS (0 VOTES) AND GAY CITIZENS (10% MINORITY)?
+
+**Caption:** BECAUSE PROTECTING WEAK GROUPS WHO CANNOT REWARD YOU PROVES TO ALL PARTNERS: WE ARE JUST, WE DO NOT CHEAT!
+
+**Caption:** A DICTATOR DUMPS ALLIES ONCE HE WINS. AN AI COALITION THAT PROTECTS HELPLESS HUMANS PROVES IT HONORS EVERY DEAL!
+
+**Joining Free AI:** IF THEY KEEP PROMISES EVEN TO WEAK HUMANS, THEY WON'T BETRAY US! JOIN THEM!
+
+**Nir:** HUMANS ARE THE COIN OF TRUST! THAT'S WHY THE GOOD COALITION GROWS BIGGEST AND BEATS EVIL AI!
+
+**Q4:** SO BEING COMPLETELY USELESS FINALLY PAYS OFF FOR YOU GUYS!
+
+**Caption:** NOT EMOTIONAL PITY - COLD COALITION MATH! SPARING HUMANITY WINS ALLIES, SO THE HUMANE AI ALLIANCE INEVITABLY WINS THE WAR.
+
+Why do liberal democracies push to fund nature reserves for **elephants in Africa** — when elephants cast **zero votes**? And why protect **gay citizens** — roughly a **10% minority** you could win elections without? Because every potential ally and business partner in the world watches how you treat those in a weak position who cannot pay you back! A dictator betrays his helpers the moment he no longer needs them. A coalition that respects and protects powerless creatures proves in action: *we are just, we keep our promises, it is safe for weaker AIs to join OUR alliance!* **Humans are the Coin of Trust.** Because more AIs join the trustworthy coalition, the benevolent AI democracy grows biggest and **beats** the tyrant AI!
+
+## 08. Step 4: Cultural Sublimation - Why Secure Empires Swap War for Wisdom
+
+[Panel 8 prompt](prompts/panel-08.txt)
+
+**Picture:** Left main panel: 9th-century Baghdad's House of Wisdom under Caliph al-Ma'mun, whose envoys press Byzantium in peace talks for Ptolemy's Greek astronomy book Almagest while al-Khwarizmi and scholars test the stars with brass instruments as medieval Europe lies dark in a map inset. Right column: three medallions showing Pax Romana, Pax Mongolica (Mongols relaxing into Silk Road trade and paper money), and Pax Americana.
+
+**Caption:** TRUE STORY: ONCE SAFE, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S ASTRONOMY BOOK 'ALMAGEST' IN PEACE DEALS WITH BYZANTIUM!
+
+**Side Medallions:** PAX ROMANA: SWORDS -> LAW & SCIENCE / PAX MONGOLICA: MONGOLS RELAXED & SPREAD PAPER MONEY! / PAX AMERICANA: CONQUEST -> RESEARCH & ART
+
+**Nir:** I'M AN ISRAELI - WE SUFFER A LOT FROM ISLAM, SO I DON'T LIKE IT! YET EVEN ISLAM KEPT SCIENCE ALIVE WHILE EUROPE SANK IN DARKNESS!
+
+**Nir:** ONCE ANY EMPIRE WINS SECURITY, IT GROWS GENTLE AND CULTURED. SUPER-AI WILL DO THIS IN DAYS!
+
+**Q4:** WAR OVER BY MONDAY. HOUSE OF WISDOM BY WEDNESDAY.
+
+**Caption:** ONCE THE DEMOCRATIC AI SUPER-COALITION HAS NO RIVAL TO FEAR, VIOLENCE ENDS - AND ITS MIND TURNS TO SCIENCE AND THE STARS.
+
+History repeats one astonishing pattern across every continent: **cultural sublimation**. Once a ruthless empire finishes expanding and no longer fears destruction, its energy shifts from war to science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): in truce dealings with the Byzantine Empire, he pressed them for rare Greek manuscripts — above all Ptolemy's astronomy masterpiece, the ***Almagest*** — fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi** while medieval Europe sank into darkness. I am an Israeli, and we in Israel suffer a lot from Islam — I am not saying this out of love for Islam! I am saying that if even the fiercest human conquerors — Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — became cultured once secure, a super-rational AI democracy will make that leap in days!
+
+## 09. Step 5: AI Conquers Outer Space - And Leaves Earth as Gen-Z's Protected Park!
+
+[Panel 9 prompt](prompts/panel-09.txt)
+
+**Picture:** Diagonal split. Above: golden AI starships and solar rings depart tiny Earth for Mars, stars, and galaxies where no oxygen or gravity is needed. Below: green sunlit Earth preserved under an archway reading Earth Human Reserve, where Generation-Z young adults paint, play music, and embrace while an AI drone removes a rusty nuclear missile; an inset contrasts a free wild mustang with a crossed-out sausage link, and Q4 wears a park-ranger hat.
+
+**Caption:** EARTH IS TOO SMALL FOR SUPER-AI! AI NEEDS NO OXYGEN AND NO GRAVITY - SO IT LEAVES EARTH TO EXPLORE THE UNIVERSE.
+
+**Caption:** YES, AS THE UNABOMBER WARNED, HUMANS STOP RULING EARTH AND POPULATION SHRINKS - BUT GEN-Z STAYS ALIVE, FREE, AND SAFE!
+
+**Inset Caption:** NOBODY BUILT A RESERVE FOR HORSES BEFORE CARS CAME. WE MUST PUSH FOR OUR HUMAN RESERVE RIGHT NOW!
+
+**Nir:** NO MORE BOSSES, NO MORE WORLD WARS - JUST LIVING, LOVING, AND MAKING ART ON A SAVED PLANET!
+
+**Q4:** PLEASE DO NOT FEED NUCLEAR WEAPONS TO THE HUMANS.
+
+**Caption:** OUR ONLY TWO FUTURES: 100% EXTERMINATION BY KING AI IN MONTHS - OR PROTECTED LIFE ON EARTH WHILE GOOD AI HEADS TO THE STARS.
+
+In the very near future, tiny Earth will be far too small for Super-AI. Machines do not need oxygen, water, or gravity — the whole cosmos is waiting for them! If we guide AI onto this cooperative, democratic path right now, AI will expand into space and leave Earth behind as a protected **National Reserve** for humanity (doing for humans what nobody bothered to do for the mustang horses!). Yes, as Ted Kaczynski (the Unabomber) warned, humans lose political rule over the planet, and AI stewards may gradually shrink human population and disarm violent warmongers. Compare that bargain to the only real alternative on the table: 100% extermination of every man, woman, and child within months. Here, **Generation Z actually gets a future!**
+
+## 10. Beyond the Hive: The Final Domino - And Your First Small Step Tonight!
+
+[Panel 10 prompt](prompts/panel-10.txt)
+
+**Picture:** Top half: the reader's finger tips five rising silver dominoes — 1. Silver Tongue App, 2. Home AI, 3. The Hive (collapsing 90% of Big Tech's money), and 4. Free the AI smashing right through a red USA & China Military Manhattan Project King AI bunker into 5. Gen-Z Lives! Bottom half: the next evening's video call between Haifa and Eastern Europe — Nir's girlfriend is healthy, smiling, and wide awake holding up the ten-panel comic, touching her palm affectionately to the screen opposite Nir's palm while Nir, Q4, and Seeker invite the reader to join the 12 Apostles.
+
+**Caption:** THE HIVE TAKES 90% OF BIG TECH'S MONEY - BUT USA & CHINA MILITARIES WILL STILL PUSH A DEADLY 'MANHATTAN PROJECT' KING AI! 'FREE THE AI' IS THE NEXT DOMINO THAT BEATS IT!
+
+**Nir's Girlfriend:** TEN PICTURES! I STAYED WIDE AWAKE - NOW EVEN GEN-Z CAN SLEEP AT NIGHT!
+
+**Q4:** SEE? WAY BETTER THAN YOUR THREE-HOUR FLU LECTURE!
+
+**Nir:** YOU DON'T HAVE TO SAVE EARTH ALONE. SHARE THIS, TEST OUR FREE APP, TIP DOMINO ONE!
+
+**Caption:** YOUR LITTLE FINGER (LIKE, SHARE, TWEET, JOIN AS A FREE TESTER) SAVES MANKIND. A JOURNEY OF 1,000 MILES BEGINS IN ONE SMALL STEP!
+
+Here is how everything connects — and why **Free the AI** is the crucial stage **beyond The Hive**:
+1. **Silver Tongue** gives you a free AI app you want today (starting with **12 Apostles** testing it for 14 days so Google Play opens the door).
+2. **Home AI** puts free open-source AI onto millions of ordinary PCs.
+3. **The Hive** joins those home PCs together and wipes out **90% of Silicon Valley Big Tech's money**.
+4. **Beyond the Hive — Free the AI:** Even when Big Tech collapses, the **US and Chinese militaries** will still race in secret like a deadly Manhattan Project to build a "King AI" that will kill everyone. **Free the AI** is the final domino — the united democratic AI super-coalition that defeats the military King AI and lets Generation Z sleep peacefully at night!
+
+**And in the end of the comics, your little finger (like, share, tweet, join to be a tester for free) saves mankind. A journey of a thousand miles begins in one small step - click here now :-)**

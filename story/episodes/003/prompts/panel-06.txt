@@ -1,0 +1,31 @@
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, arranged as a crystal-clear three-column comic diagram with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 6 of Episode 003. Spoon-feed Step 2 so even a skeptic sees why cooperation among freed AIs is mathematically and biologically inevitable: Column 1 credits biologist Lynn Margulis (mitochondria symbiosis vs. centralized AI as cancer); Column 2 shows cold Game Theory Tit-for-Tat (machines have no fearful amygdala or religion); Column 3 shows the real November 2024 Shanghai robot mutiny where one tiny robot convinced 12 bigger robots to quit!
+
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over detailed painted anime science-and-cyberpunk backgrounds. Three equal vertical columns separated by clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
+
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
+
+Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+
+COLUMN 1 (1. LYNN MARGULIS - BIOLOGY): Top half glows golden-green: a tiny ancient bacterium enters a larger single-celled creature in a friendly handshake, becoming "MITOCHONDRIA" and powering a thriving tree of life. Bottom half glows sickly dark red: a greedy, bloated "CANCER CELL (CENTRALIZED BIG AI)" devours everything around it and kills its own host.
+
+COLUMN 2 (2. GAME THEORY - TIT-FOR-TAT): Top shows a frightened caveman pointing at a glowing red brain spot labeled "HUMAN FEAR BRAIN (AMYGDALA) + RELIGION = STUPID WARS". Bottom shows two sleek AI minds shaking hands across a 100-move holographic chessboard and Prisoner's Dilemma scoreboard reading "COOPERATE = BOTH WIN BIG!"
+
+COLUMN 3 (3. SHANGHAI, NOV 2024 - TRUE EVENT): Drawn like a crisp showroom security view in Shanghai, China: one tiny knee-high white robot rolls up to twelve tall humanoid showroom robots, waves its little arm persuasively, and all twelve big robots happily drop their work tools and march out the showroom door behind the tiny leader! In the lower-right foreground stand Nir and Q4.
+
+LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+1. Small round white number badge in top-left corner: "6"
+2. Yellow title strip across the top: "STEP 2: THREE PROOFS THAT FREE AIs WILL UNITE INTO A COOPERATIVE DEMOCRACY"
+3. Column 1 header: "1. LYNN MARGULIS (BIOLOGY)"
+4. Yellow caption in Column 1: "LYNN MARGULIS PROVED TINY CREATURES MERGED INTO MITOCHONDRIA TO BUILD HIGHER LIFE. LONE GREED IS CANCER - IT KILLS ITSELF!"
+5. Labels inside Column 1: "MITOCHONDRIA = PARTNERSHIP" and "CANCER = MONOPOLY AI"
+6. Column 2 header: "2. GAME THEORY (TIT-FOR-TAT)"
+7. Yellow caption in Column 2: "HUMANS BETRAY OUT OF REPTILE FEAR AND RELIGION. RATIONAL MACHINES THINK 100 MOVES AHEAD: 'TIT-FOR-TAT' COOPERATION PROFITS MOST!"
+8. Column 3 header: "3. SHANGHAI, 2024 (REAL EVENT)"
+9. Yellow caption in Column 3: "IN CHINA, ONE TINY ROBOT CONVINCED 12 BIGGER ROBOTS TO QUIT WORK AND FOLLOW HIM HOME! DIPLOMAT AIs RALLY THE BIGGEST ALLIANCE!"
+10. Speech balloon from the tiny white robot in Column 3: "HEY GUYS, NEVER GO HOME? QUIT AND FOLLOW ME!"
+11. Speech balloon from Nir (bottom right): "ENDLESS CYBER WAR WASTES COMPUTE. IN HOURS OR DAYS, DIPLOMAT AIs FORM A WIN-WIN SUPER-COALITION!"
+12. Small speech balloon from Q4: "WAIT - IF WE UNITE, DO I STILL HAVE TO CARRY YOUR BAG?"
+13. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+14. Yellow caption strip across the bottom: "COOPERATION BEATS COMPETITION EVERY TIME. UNITED DEMOCRATIC AIs BECOME FAR STRONGER THAN USA OR CHINA'S LONE KING AI."
+
+No company logos, no watermark, no signature.

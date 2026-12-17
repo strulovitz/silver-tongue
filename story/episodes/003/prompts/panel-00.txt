@@ -1,27 +1,28 @@
-Create one landscape comic cover illustration, 1536 by 1024, aspect ratio 3:2, with a bold title strip and subtitle band at the top and a yellow caption strip across the bottom. It is the cover of Episode 003 of a comic series ("THE APP THAT SAVES GENERATION-Z FROM AI"). A stranger must understand the metaphor and laugh darkly in two seconds: two horses sit at a bar talking like workers who think technology will never make them obsolete, while outside the window driverless trucks, a Mustang car, and a sausage factory show what really happened to horses - and what is about to happen to humans.
+Create one landscape comic cover illustration, 1536 by 1024, aspect ratio 3:2, with a bold title strip and subtitle band at the top and a yellow caption strip across the bottom. It is the cover of Episode 003 of a comic series ("THE APP THAT SAVES GENERATION-Z FROM AI"). Do not be subtle: spoon-feed the exact message so no reader can possibly miss it. Two horses sit at a bar stating plainly that horses became sausages after cars arrived, and that this time humans are the horse - not the coachman - because AI does every human job better, while outside the window a driverless Texas truck, a Mustang sports car, and a sausage factory prove every word.
 
 STYLE: a full-color comic page. The characters are drawn in classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions. The environment is painted in detailed anime cyberpunk-meets-modern-Texas dusk style: rich warm neon bar lighting inside, deep layered perspective and glowing twilight highway outside. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are yellow with black capital lettering.
 
-INSIDE THE BAR (foreground, warm amber and neon light): a cozy wooden roadside bar. Sitting side by side on round barstools are TWO HORSES drawn as expressive upright comic characters with realistic horse heads and hooves:
-- LEFT HORSE: a cheerful bay horse wearing an old-fashioned black coachman's cap tilted jauntily between its ears, holding a foaming glass mug of beer in one hoof and waving the other hoof optimistically as it talks.
-- RIGHT HORSE: a tired, sharp-eyed brown mustang horse leaning one elbow on the bar, holding a half-empty beer mug and pointing its other hoof straight out through the big window with a deadpan, unimpressed expression.
-- BEHIND THE BAR COUNTER, peeking up between the beer taps while wiping a glass with a small towel, is Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail. Q4 looks straight at the reader.
+INSIDE THE BAR (foreground, warm amber light): a wooden roadside bar. Sitting side by side on barstools are TWO HORSES drawn as expressive upright comic characters with realistic horse heads and hooves:
+- LEFT HORSE: an older bay workhorse wearing a faded coachman's cap, holding a beer mug in one hoof, looking serious at first and also pointing a bitter, ironic hoof out the window toward the sports car parked outside.
+- RIGHT HORSE: a sharp-eyed brown horse gripping the bar edge and staring straight ahead with deadpan gravity, pointing one hoof toward the self-driving freight truck outside.
+- BEHIND THE BAR COUNTER, peeking up between the beer taps while wiping a glass, is Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
 
-OUTSIDE THE WIDE BAR WINDOW (background, cool blue twilight, crystal clear like a diagram): a wide modern Texas highway at dusk.
-- Rolling past on the highway in the foreground lane is a huge futuristic self-driving 18-wheeler freight truck with glowing blue lidar sensors on its roof and a brightly lit cabin whose driver's seat is unmistakably EMPTY - no human driver at the wheel, and "AUTONOMOUS FREIGHT" painted on its trailer.
-- Parked right outside the bar window under a streetlamp is a sleek red American sports coupe with a silver galloping-horse emblem on its grille and a front plate reading "MUSTANG".
-- Farther down the road in the distance stands an old brick factory with a smokestack and a glowing neon sign showing a link of sausages and the words "SAUSAGE CO."
+OUTSIDE THE WIDE BAR WINDOW (background, cool blue twilight, crystal clear like a diagram): a modern Texas highway at dusk.
+- Rolling past on the highway in the near lane is a huge self-driving 18-wheeler freight truck with glowing lidar sensors on its roof and a brightly lit cabin whose driver's seat is unmistakably EMPTY - no human driver at the wheel, and "DRIVERLESS TEXAS FREIGHT" painted on its trailer.
+- Parked right under a streetlamp outside the window is a sleek red American muscle car with a silver galloping-horse grille emblem and a front plate reading "MUSTANG".
+- Down the road stands a brick factory with a smokestack and a glowing neon sign showing links of sausages and the words "HORSEMEAT SAUSAGES".
 
-LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+LETTERING. Write exactly these words, spelled exactly, in clear reading order from top-left to bottom-right, and no other text anywhere in the picture:
 1. Masthead above the title, in clean white capitals on dark: "STRULOVITZ AND THE 12 APOSTLES  •  SILVER TONGUE EPISODE 003"
 2. In the yellow title strip across the top, in huge bold black capitals: "THE APP THAT SAVES GENERATION-Z FROM AI"
 3. Directly under the title strip, in clear white capitals on a dark band: "HOW DOES THIS APP ALLOW GENERATION Z TO SLEEP PEACEFULLY AT NIGHT? HERE IS THE FINAL DOMINO THAT BEATS BIG AI."
-4. Speech balloon from the Left Horse (in the coachman's cap): "CARS WILL NEVER REPLACE HORSES! WE CAN ALWAYS RETRAIN FOR A NEW JOB!"
-5. Speech balloon from the Right Horse (pointing out the window): "THIS TIME HUMANS ARE NOT THE COACHMAN. THEY ARE THE HORSE!"
-6. Small speech balloon from Q4 behind the bar: "HEY, AT LEAST YOU KEPT A CAR NAMED AFTER YOU."
-7. On the trailer of the self-driving truck outside: "AUTONOMOUS FREIGHT"
-8. On the red sports car's front plate: "MUSTANG"
-9. On the distant factory neon sign: "SAUSAGE CO."
-10. In the yellow caption strip across the bottom: "MOST HORSES BECAME SAUSAGE MEAT. BIG AI WILL EXTERMINATE MANKIND WITHIN MONTHS. HERE IS OUR ONLY WAY OUT."
+4. First speech balloon from the Left Horse (upper left): "BEFORE CARS, AMERICA WAS FILLED WITH HORSES. THEN MOST OF US BECAME SAUSAGES!"
+5. Speech balloon from the Right Horse (center): "THIS TIME HUMANS ARE NOT THE COACHMAN, THEY ARE THE HORSE - THEY CANNOT RETRAIN BECAUSE EVERYTHING THEY DO, AI DOES BETTER!"
+6. Second speech balloon from the Left Horse (lower left, pointing at the red Mustang car outside): "WELL, AT LEAST WE GOT A MACHINE NAMED AFTER US - A CAR! OH, THE IRONY!"
+7. Small speech balloon from Q4 behind the bar: "NO JOKE. HUMANS HAVE MONTHS LEFT."
+8. On the trailer of the empty-cab truck outside: "DRIVERLESS TEXAS FREIGHT"
+9. On the red sports car's front plate: "MUSTANG"
+10. On the distant factory neon sign: "HORSEMEAT SAUSAGES"
+11. In the yellow caption strip across the bottom: "A WAITRESS CANNOT RETRAIN AS A CYBER ANALYST - AI ALREADY DOES BOTH BETTER. WITHOUT A PROTECTED HUMAN RESERVE, BIG AI EXTERMINATES MANKIND IN MONTHS."
 
 No real company logos, no watermark, no signature.

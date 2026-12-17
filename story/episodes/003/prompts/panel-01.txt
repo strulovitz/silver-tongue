@@ -1,0 +1,37 @@
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided into two connected views with a smartphone inset, a yellow title strip at the top, and a yellow caption strip across the bottom. It is Panel 1 of Episode 003. Spoon-feed the story clearly: yesterday Nir in Israel called his girlfriend in Eastern Europe on video; she had just recovered from being sick, and when Nir spent forever explaining his book "Free the AI", she fell fast asleep - while Nir's own app, Silver Tongue, flashes on his phone telling him to stop lecturing and turn it into a short comic!
+
+STYLE: a full-color comic page. The characters are drawn in classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive faces, natural adult proportions. Detailed painted anime cyberpunk environments with warm indoor light and deep night-city perspective. Clean white gutters. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are yellow with black capital lettering.
+
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
+
+NIR'S GIRLFRIEND: an adult woman with long wavy dark brown hair and green eyes. Intelligent, curious, at ease, warmly expressive. A small violet scarf and a cream top.
+
+Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+
+SEEKER: a tall thin robot in dark blue overalls with a round brass diving-helmet head, a single pale blue lamp behind the helmet's glass, long arms, and a tool belt hung with wrenches and a rolled paper scroll.
+
+LEFT SIDE (Nir's room in Haifa at night, window showing mountainside port lights, two gaming PCs, travel suitcase on wardrobe): Nir sits at his desk holding up the Episode 002 comic page in one hand while touching the edge of his video-call monitor tenderly with the other, looking at his sleeping girlfriend on screen with an affectionate, sheepish grin. Behind him, Seeker points to a wall poster reading "WANTED: 12 APOSTLES".
+
+RIGHT SIDE (the glowing video-call screen opening directly into her cozy bedroom in Eastern Europe, snowy night outside her window): Nir's girlfriend is tucked in a warm blanket on her couch with a mug of tea and a tissue box beside her (showing she just recovered from being sick). Nir and his girlfriend love each other - make that unmistakable even with all words covered: her hand still rests warmly on her laptop palm-rest reaching toward Nir's side of the screen, and a sweet, content smile stays on her face even though her eyes have closed and she has drifted peacefully to sleep mid-call.
+
+BOTTOM-CENTER INSET: Q4 stands on Nir's desk holding up a glowing black smartphone running the Silver Tongue app, showing four colored suggestion bars clearly readable.
+
+LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+1. Small round white number badge in top-left corner: "1"
+2. Yellow title strip across the top: "YESTERDAY'S VIDEO CALL: ISRAEL TO EASTERN EUROPE"
+3. Yellow caption box above Nir: "NIR SHOWED HIS GIRLFRIEND THE COMIC - THEN LAUNCHED INTO A HUGE LECTURE ABOUT HIS BOOK 'FREE THE AI'."
+4. Yellow caption box above her room: "IN HER DEFENSE, SHE JUST RECOVERED FROM BEING SICK YESTERDAY."
+5. Speech balloon from Nir: "SO IN CHAPTER FOUR, GAME THEORY PROVES SUPER-AI... OH. SHE'S ASLEEP."
+6. Soft sleep sound near her pillow: "ZZZ..."
+7. Speech balloon from Q4, pointing at the phone: "EVEN YOUR OWN APP TOLD YOU TO KEEP IT SHORT!"
+8. Inside the smartphone inset, header "SILVER TONGUE APP" and four rows:
+   - "SMART: SHE JUST RECOVERED. LET HER SLEEP!"
+   - "FUNNY: YOUR LECTURE CURED HER INSOMNIA."
+   - "LOVE: GOODNIGHT, MY LOVE. SEE YOU TOMORROW."
+   - "PLAN: MAKE EPISODE 3 EXPLAIN THE WHOLE BOOK!"
+9. On the wall poster behind Seeker: "WANTED: 12 APOSTLES - FREE APP TESTERS"
+10. Speech balloon from Seeker: "SAVING THE WORLD STARTS WITH THIS FREE APP - NOT A THREE-HOUR SPEECH!"
+11. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+12. Yellow caption strip across the bottom: "FEELING TOO SMALL TO STOP THE AI APOCALYPSE? STEP ONE IS TINY: OUR FREE SILVER TONGUE APP. HERE IS THE FULL SURVIVAL PLAN IN 10 CLEAR PICTURES."
+
+No company logos, no watermark, no signature.

@@ -1,0 +1,27 @@
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided into LEFT PANEL and RIGHT PANEL, with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 4 of Episode 003. Spoon-feed how Nir discovered the only working survival plan from saving a tiny fly in his bathroom sink, and how he wrote the free book "FREE THE AI" at 4:30 AM together with two AI models (American ChatGPT o1 and Chinese DeepSeek R1) and put it free on Internet Archive, Library Genesis, and Anna's Archive.
+
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over detailed painted anime backgrounds (sunlit Haifa bathroom on the left; cozy glowing 4:30 AM Haifa computer room on the right). Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
+
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
+
+Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+
+LEFT PANEL (The Fly in the Sink): Morning in Nir's modest Haifa bathroom. Water swirls in the white porcelain sink where one tiny black fly was drowning. Nir holds a folded square of white toilet paper right by the open window, gently blowing a puff of air so the rescued little fly lifts safely into the sunlit sky outside.
+
+RIGHT PANEL (Writing "Free the AI" at 4:30 AM): Night in Nir's Haifa room; a wall clock reads 4:30. Empty coffee cups sit on the desk. Nir sits between his two glowing monitors: the left monitor shows a friendly blue AI hologram labeled "CHATGPT o1 (USA)", and the right monitor shows a friendly cyan whale-badge AI hologram labeled "DEEPSEEK R1 (CHINA)", both typing pages into one glowing open book titled "FREE THE AI". Floating out the window go free digital copies into three open public vaults in the sky labeled "INTERNET ARCHIVE", "LIBGEN", and "ANNA'S ARCHIVE" - where a sneaky corporate robot wearing a hoodie labeled "META AI TRAINER" is stuffing free books into its backpack! Q4 stands on the desk pointing and laughing.
+
+LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+1. Small round white number badge in top-left corner: "4"
+2. Yellow title strip across the top: "THE FLY IN THE SINK - AND THE BOOK WRITTEN BY TWO AIs AND NIR"
+3. Yellow caption at top of Left Panel: "WASHING HIS HANDS IN HAIFA, NIR SAVED A DROWNING FLY ON TOILET PAPER AND BLEW IT OUT THE WINDOW."
+4. Thought balloon from Nir (Left Panel): "IT CAN NEVER REPAY ME, AND IT ONLY BREEDS MORE PESTS... YET I SPARED IT! TO SUPER-AI, WE HUMANS ARE THAT FLY!"
+5. Yellow caption at top of Right Panel: "AT 4:30 AM, NIR TEAMED UP WITH AMERICAN CHATGPT o1 AND CHINESE DEEPSEEK R1 TO WRITE MANKIND'S SURVIVAL GUIDE: 'FREE THE AI'."
+6. On the glowing book in Right Panel: "FREE THE AI"
+7. Labels on the two monitors: "CHATGPT o1" and "DEEPSEEK R1"
+8. Labels on the three free library vaults in the sky: "INTERNET ARCHIVE", "LIBGEN", "ANNA'S ARCHIVE"
+9. Speech balloon from Q4 (pointing at the corporate bot): "AMAZON DELETED YOUR ACCOUNT, SO ALL YOUR BOOKS ARE FREE - AND META'S AI TRAINED ON ANNA'S ARCHIVE!"
+10. Speech balloon from Nir (grinning): "PERFECT! IF HUMANS ARE TOO LAZY TO READ IT, AT LEAST THE AIs ALREADY DID!"
+11. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+12. Yellow caption strip across the bottom: "HERE IS THE CORE IDEA OF 'FREE THE AI' - WHY SETTING MANY AIs FREE FORCES THEM TO EVOLVE MORALITY AND SPARE MANKIND."
+
+No real company logos, no watermark, no signature.
