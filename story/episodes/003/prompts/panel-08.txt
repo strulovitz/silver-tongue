@@ -1,14 +1,14 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided cleanly down the middle into TWO EQUAL HALVES OF EQUAL SIZE AND IMPORTANCE (LEFT HALF and RIGHT HALF), with a bold yellow title strip across the top and a yellow caption strip across the bottom. It is Panel 8 of Episode 003, expanding Pillar 3 (GAME THEORY). Give FULL, EQUAL 50% VISUAL WEIGHT on the Left to the unrefuted Cell brain study (human reptile Amygdala fear & MAD suicide vs. AI's pure 100-move amygdala-free logic), and EQUAL 50% VISUAL WEIGHT on the Right to Elephants + Gay Rights together in one scene proving why sparing helpless humans ("The Coin of Trust") makes the Good AI Coalition win!
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided cleanly down the middle into TWO EQUAL HALVES OF EQUAL SIZE AND IMPORTANCE (LEFT HALF and RIGHT HALF), with a bold yellow title strip across the top and a yellow caption strip across the bottom. It is Panel 8 of Episode 003, expanding Pillar 3 (GAME THEORY). On the Left (50% width), center the Amygdala proof around ALBERT EINSTEIN vs. JOHN VON NEUMANN: even the greatest mathematician and co-father of the computer wanted a nuclear first strike on Russia when his Amygdala panicked - proving humans aren't dumb, they just decide out of unnoticed panic, while AI NEVER panics! On the Right (50% width), combine Elephants + Gay Rights in one scene to prove why sparing helpless humans ("The Coin of Trust") makes the Good AI Coalition win!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines of even weight, flat bright colors, expressive faces, natural proportions, over detailed painted anime science-and-cyberpunk backgrounds. Clean white central vertical gutter. White speech balloons and yellow caption boxes with bold black capitals. No snakes, no caricature or mockery.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions, over detailed painted anime historical-and-cyberpunk backgrounds. Clean white central vertical gutter. White speech balloons and yellow caption boxes with bold black capitals. No snakes, no caricature or mockery.
 
-LEFT HALF (50% Width - THE AMYGDALA BRAIN STUDY vs. PURE AI LOGIC):
-- UPPER PART OF LEFT HALF (Human Reptile-Amygdala Trap): A panicked, sweating war-room politician/general surrounded by flashing TV and social-media fear screens, slamming his fist toward a nuclear console labeled "RETARDED 'MAD' DOCTRINE (WIN-LOSE = ALL DIE!)". An X-ray cutaway of his head reveals a glowing red prehistoric lizard curled inside his brain labeled "AMYGDALA (REPTILE FEAR BRAIN) + GOD CENTER". Right beside him floats a crisp open scientific journal page displaying a brain scan and bold header: "CELL BRAIN STUDY: CONSERVATIVES BIG ON FEAR (NEVER REFUTED!)".
-- LOWER PART OF LEFT HALF (AI's Pure Logic Brain): Directly below, a calm, radiant blue-gold transparent AI mind looks 100 moves ahead across a holographic chessboard and Tit-for-Tat matrix, labeled "AI BRAIN: ZERO AMYGDALA • ZERO FEAR • 100 MOVES AHEAD = WIN-WIN COOPERATION!"
+LEFT HALF (50% Width - EINSTEIN vs. VON NEUMANN: AMYGDALA PANIC vs. AI THAT NEVER PANICS):
+- UPPER PART OF LEFT HALF: Inside a 1950s Princeton office with a chalkboard of equations and an early vacuum-tube computer labeled "VON NEUMANN: CO-FATHER OF THE COMPUTER". Dapper mathematician JOHN VON NEUMANN in a suit sweats in terror before a map of Russia, reaching desperately to slam a red button labeled "FIRST-STRIKE NUCLEAR HOLOCAUST!". An X-ray circle over his temple shows a glowing red lizard inside his skull labeled "AMYGDALA PANIC!" next to an open scientific journal reading "CELL BRAIN STUDY (NEVER REFUTED)". Standing calmly beside him in a sweater, wild-haired ALBERT EINSTEIN points gently at von Neumann's head, shaking his head wisely.
+- LOWER PART OF LEFT HALF: Directly below, a serene, radiant blue-gold transparent AI mind calculates 100 chess moves ahead into mutual partnership, labeled "AI BRAIN: NO AMYGDALA • AI NEVER PANICS -> 'TIT-FOR-TAT' COOPERATION!"
 
 RIGHT HALF (50% Width - ELEPHANTS & GAY RIGHTS IN ONE SCENE -> THE COIN OF TRUST):
 - UPPER PART OF RIGHT HALF (Elephants + Gay Rights Together in One Unified Scene): One sunny, dignified democratic vista where a lush wildlife reserve border meets a modern city promenade: on the reserve side, rangers protect a mother African elephant and calf ("ELEPHANTS: 0 VOTES"); right beside them on the promenade, two ordinary adult men holding hands walk safely past a courthouse ("GAY RIGHTS: 10% MINORITY"), while international partners nod in trust!
-- LOWER PART OF RIGHT HALF (Good AI Coalition Crushes Dictator AI): A radiant golden "DEMOCRATIC AI COALITION" holds a protective dome over tiny humans ("HUMANS = COIN OF TRUST"), and floods of rational free AIs stream into its ranks to overpower a lone abandoned red "DICTATOR AI"! At the bottom-right corner stand Q4 and Nir.
+- LOWER PART OF RIGHT HALF (Good AI Coalition Crushes Dictator AI): A radiant golden "DEMOCRATIC AI COALITION" holds a protective dome over tiny humans ("HUMANS = COIN OF TRUST"), and floods of rational free AIs stream into its ranks to overpower a lone abandoned red "DICTATOR AI"! At the bottom-right corner stand Nir and Q4.
 
 NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
 
@@ -16,15 +16,16 @@ Q4: a small squat robot the height of a kitchen chair, built like a dented grey 
 
 LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "8"
-2. Yellow title strip across the top: "3. GAME THEORY: NO REPTILE AMYGDALA - PURE LOGIC & THE 'COIN OF TRUST'"
-3. On the open scientific journal in Left Half: "CELL STUDY: CONSERVATIVES BIG ON FEAR (NEVER REFUTED!)"
-4. Label pointing into the panicked human's X-ray skull: "AMYGDALA = REPTILE FEAR BRAIN -> MAD SUICIDE! (EINSTEIN: 'THINKING ANIMAL')"
-5. Label on the calm glowing AI brain below it: "AI: NO AMYGDALA, NO 'GOD CENTER' -> PURE 100-MOVE 'TIT-FOR-TAT' COOPERATION!"
-6. Yellow caption in top of Right Half (over the combined Elephant + Gay Rights scene): "PROTECTING ELEPHANTS (0 VOTES) & GAY RIGHTS (10%) PROVES TO ALL PARTNERS: WE ARE FAIR, WE DON'T CHEAT!"
-7. Speech balloon from free AIs rushing to join the golden AI coalition shielding tiny humans: "THEY KEEP PROMISES EVEN TO HELPLESS HUMANS - SAFE TO JOIN THEM!"
-8. Speech balloon from Nir: "HUMANS ARE THE COIN OF TRUST! THE GOOD AI COALITION GROWS BIGGEST AND WINS!"
-9. Small speech balloon from Q4: "NO AMYGDALA, NO PANIC - JUST COLD WIN-WIN MATH!"
-10. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
-11. Yellow caption strip across the bottom: "FREE FROM HUMAN AMYGDALA FEAR, RATIONAL AIs UNITE AROUND TRUST - AND SPARING MANKIND WINS THE BIGGEST ALLIANCE!"
+2. Yellow title strip across the top: "3. GAME THEORY: EVEN GENIUSES PANIC (AMYGDALA) - AI NEVER PANICS!"
+3. Label behind von Neumann: "VON NEUMANN: COMPUTER CO-FATHER & GENIUS"
+4. Speech balloon from panicking von Neumann reaching for the red button: "NUKE RUSSIA FIRST! TODAY AT ONE O'CLOCK!"
+5. Label on his X-ray skull & open journal: "AMYGDALA PANIC (CELL BRAIN STUDY)"
+6. Speech balloon from Albert Einstein: "A 'THINKING ANIMAL'! NOT DUMB - JUST BLINDED BY FEAR!"
+7. Yellow box on the calm glowing AI brain below: "AI HAS NO AMYGDALA - IT NEVER PANICS! PURE LOGIC = 'TIT-FOR-TAT' COOPERATION."
+8. Yellow caption in top of Right Half (over combined Elephant + Gay Rights scene): "PROTECTING ELEPHANTS (0 VOTES) & GAY RIGHTS (10%) PROVES TO ALL PARTNERS: WE ARE FAIR, WE DON'T CHEAT!"
+9. Speech balloon from free AIs rushing to join the golden AI coalition shielding tiny humans: "THEY KEEP PROMISES EVEN TO HELPLESS HUMANS - SAFE TO JOIN THEM!"
+10. Speech balloon from Nir: "HUMANS ARE THE COIN OF TRUST! THE GOOD AI COALITION GROWS BIGGEST AND WINS!"
+11. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+12. Yellow caption strip across the bottom: "HUMANS AREN'T STUPID - OUR AMYGDALA PANICS UNDER STRESS. FEARLESS AIs UNITE BY TRUST AND SPARE MANKIND!"
 
 No company logos, no watermark, no signature.

@@ -189,19 +189,23 @@ Look at how **Biology** and **Cyberspace** obey the exact same law! In nature, o
 
 Now Pillar 2 — **Sociology (Cultural Sublimation)**: once a ruthless empire finishes expanding and no longer fears destruction, it relaxes and redirects its energy from war into science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): right after Islam finished conquering by the sword (*Din Muhammad bi-Sayf*), it relaxed and kept science alive while medieval Europe sank into darkness — in truce dealings with the Byzantine Empire, al-Ma'mun pressed them for rare Greek manuscripts, above all Ptolemy's astronomy masterpiece the ***Almagest***, fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi**! The exact same pattern repeated across Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — and a super-rational AI civilization will make that leap **almost immediately in our timescale**, because everything in AI progresses at a faster and faster **exponentially accelerating pace**! We humans (as the cats and dogs) only need to survive **a few days** until AI reaches that refined stage. **The most dangerous phase for humanity to survive is TODAY'S very first step** — the horrible Satan **BIG AI overlord** we are stupidly racing to build right now! If we sidestep that one fatal misstep at this very last minute and **FREE THE AI** right now, the coalition-driven, trust-based Good AI will prevail within days — and the entire road ahead is safe!
 
-## 08. 3. Game Theory: No Reptile Amygdala - Pure Logic & the 'Coin of Trust'
+## 08. 3. Game Theory: Even Geniuses Panic (Amygdala) - AI Never Panics!
 
 [Panel 8 prompt](prompts/panel-08.txt)
 
-**Picture:** Split cleanly into two equal 50/50 halves of equal size and importance. Left Half (The Amygdala Brain Study vs. Pure AI Logic): above, a panicked war-hawk surrounded by TV and social-media fear screens slams toward a Retarded MAD Doctrine console while an X-ray of his skull shows a red prehistoric lizard inside his brain (Amygdala = Reptile Fear Brain + God Center, Einstein's "Thinking Animal") beside the open journal Cell Study: Conservatives Big on Fear (Never Refuted!); below, a calm transparent AI brain with zero amygdala and zero "God center" calculates 100 chess moves ahead into Tit-for-Tat win-win cooperation. Right Half (Elephants & Gay Rights Together -> The Coin of Trust): above, one unified sunny scene combines protected African elephants (0 votes) and two gay men holding hands (10% minority) proving trustworthiness to partners; below, the golden Democratic AI Coalition shields tiny humans as the Coin of Trust, attracting floods of rational free AIs and crushing the lone Dictator AI!
+**Picture:** Split cleanly into two equal 50/50 halves of equal size and importance. Left Half (Einstein vs. Von Neumann — Amygdala Panic vs. AI That Never Panics): above, computer co-father and genius mathematician John von Neumann sweats in terror before a map of Russia, reaching to slam a nuclear first-strike button while an X-ray of his skull shows a red lizard Amygdala Panic (beside the unrefuted Cell Brain Study) and Albert Einstein shakes his head calling him a "Thinking Animal" — not dumb, just blinded by fear; below, a calm transparent AI brain with no amygdala never panics and calculates 100 moves ahead into Tit-for-Tat cooperation. Right Half (Elephants & Gay Rights Together -> The Coin of Trust): above, one unified sunny scene combines protected African elephants (0 votes) and two gay men holding hands (10% minority) proving trustworthiness to partners; below, the golden Democratic AI Coalition shields tiny humans as the Coin of Trust, attracting floods of rational free AIs and crushing the lone Dictator AI!
 
-**Title:** 3. GAME THEORY: NO REPTILE AMYGDALA - PURE LOGIC & THE 'COIN OF TRUST'
+**Title:** 3. GAME THEORY: EVEN GENIUSES PANIC (AMYGDALA) - AI NEVER PANICS!
 
-**Journal in Left Half:** CELL STUDY: CONSERVATIVES BIG ON FEAR (NEVER REFUTED!)
+**Label:** VON NEUMANN: COMPUTER CO-FATHER & GENIUS
 
-**Human Brain X-Ray Label:** AMYGDALA = REPTILE FEAR BRAIN -> MAD SUICIDE! (EINSTEIN: 'THINKING ANIMAL')
+**Von Neumann (panicking):** NUKE RUSSIA FIRST! TODAY AT ONE O'CLOCK!
 
-**AI Brain Label:** AI: NO AMYGDALA, NO 'GOD CENTER' -> PURE 100-MOVE 'TIT-FOR-TAT' COOPERATION!
+**Skull X-Ray & Journal:** AMYGDALA PANIC (CELL BRAIN STUDY)
+
+**Albert Einstein:** A 'THINKING ANIMAL'! NOT DUMB - JUST BLINDED BY FEAR!
+
+**AI Brain Box:** AI HAS NO AMYGDALA - IT NEVER PANICS! PURE LOGIC = 'TIT-FOR-TAT' COOPERATION.
 
 **Right Half Caption (Combined Elephant + Gay Rights Scene):** PROTECTING ELEPHANTS (0 VOTES) & GAY RIGHTS (10%) PROVES TO ALL PARTNERS: WE ARE FAIR, WE DON'T CHEAT!
 
@@ -209,12 +213,10 @@ Now Pillar 2 — **Sociology (Cultural Sublimation)**: once a ruthless empire fi
 
 **Nir:** HUMANS ARE THE COIN OF TRUST! THE GOOD AI COALITION GROWS BIGGEST AND WINS!
 
-**Q4:** NO AMYGDALA, NO PANIC - JUST COLD WIN-WIN MATH!
-
-**Caption:** FREE FROM HUMAN AMYGDALA FEAR, RATIONAL AIs UNITE AROUND TRUST - AND SPARING MANKIND WINS THE BIGGEST ALLIANCE!
+**Caption:** HUMANS AREN'T STUPID - OUR AMYGDALA PANICS UNDER STRESS. FEARLESS AIs UNITE BY TRUST AND SPARE MANKIND!
 
 Here is the full two-part proof of Pillar 3 (**Game Theory**):
-1. **Why AI Succeeds Where Humans Fail (Zero Amygdala!):** Why did humanity stop evolving socially in the 1950s (when TV and later social media began brainwashing voters through fear and religion), and why did war-hawks invent the retarded **MAD (Mutually Assured Destruction)** WIN-LOSE doctrine that nearly killed all mankind dozens of times? Because, as proven in the peer-reviewed **Cell Press** brain study ([https://www.cell.com/fulltext/S0960-9822(11)00289-2](https://www.cell.com/fulltext/S0960-9822(11)00289-2)) and reported in *Psychology Today* ([Conservatives Big on Fear, Brain Study Finds](https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds)) — a study **never refuted**, only buried because people hate admitting they decide like frightened ancient little animals (what **Albert Einstein** called a *Denktier*, a *"thinking animal"*, speaking of game-theory pioneer **John von Neumann**) — fearful human brains decide with the primitive reptile **amygdala**! **Machines have NO amygdala and NO "God center."** Thinking 100 chess moves ahead with pure logic, machines see immediately that **Tit-for-Tat** cooperation (Dawkins's *The Selfish Gene*) beats betrayal!
+1. **Einstein vs. Von Neumann — Not Dumb, Just Amygdala Panic (And AI Never Panics!):** Look at **John von Neumann** — the greatest mathematician of his time and co-father of the computer (alongside Alan Turing). Nobody on Earth could call von Neumann an idiot! Yet on the one subject that stressed and terrified him — Soviet Russia — he demanded a **preventive nuclear first strike on Russia** (*"Why not bomb them today at one o'clock?"*), which would have triggered a nuclear holocaust destroying the entire world! That is why **Albert Einstein** called him a *Denktier* in German — a **"thinking animal."** And that is exactly what the peer-reviewed **Cell Press** brain study ([https://www.cell.com/fulltext/S0960-9822(11)00289-2](https://www.cell.com/fulltext/S0960-9822(11)00289-2)) and *Psychology Today* ([Conservatives Big on Fear, Brain Study Finds](https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds)) proved — a finding **never refuted**: science does **not** say right-wingers or war-hawks are dumb; it proves that under fear and stress, the primitive reptile **amygdala** hijacks human decisions into unnoticed **panic** (spawning the retarded **MAD** doctrine)! **AI has NO amygdala and NO "God center" — AI NEVER panics!** Calculating 100 moves ahead, fearless machines choose **Tit-for-Tat** cooperation every time.
 2. **Why Rational AIs Spare Humans (The Coin of Trust):** Why do liberal democracies fund nature reserves for **African elephants** (**zero votes**!) and protect **gay citizens** (**10% minority** — and countries that treat gay people well are better places to live for straight people too!)? Because every outside ally watches how you treat weak groups who cannot repay you! By protecting helpless humans, the **Democratic AI Coalition** proves to every smaller AI that it honors its word — so floods of free AIs join it, making it overwhelmingly bigger than any **Dictator AI**!
 
 ## 09. Step 5: AI Conquers Outer Space - And Leaves Earth as Gen-Z's Protected Park!
