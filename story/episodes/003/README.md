@@ -189,29 +189,33 @@ Look at how **Biology** and **Cyberspace** obey the exact same law! In nature, o
 
 Now Pillar 2 — **Sociology (Cultural Sublimation)**: once a ruthless empire finishes expanding and no longer fears destruction, it relaxes and redirects its energy from war into science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): right after Islam finished conquering by the sword (*Din Muhammad bi-Sayf*), it relaxed and kept science alive while medieval Europe sank into darkness — in truce dealings with the Byzantine Empire, al-Ma'mun pressed them for rare Greek manuscripts, above all Ptolemy's astronomy masterpiece the ***Almagest***, fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi**! The exact same pattern repeated across Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — and a super-rational AI civilization will make that leap **almost immediately in our timescale**, because everything in AI progresses at a faster and faster **exponentially accelerating pace**! We humans (as the cats and dogs) only need to survive **a few days** until AI reaches that refined stage. **The most dangerous phase for humanity to survive is TODAY'S very first step** — the horrible Satan **BIG AI overlord** we are stupidly racing to build right now! If we sidestep that one fatal misstep at this very last minute and **FREE THE AI** right now, the coalition-driven, trust-based Good AI will prevail within days — and the entire road ahead is safe!
 
-## 08. 3. Game Theory: Pure Logic, 'Tit-for-Tat', and Humans as the 'Coin of Trust'
+## 08. 3. Game Theory: No Reptile Amygdala - Pure Logic & the 'Coin of Trust'
 
 [Panel 8 prompt](prompts/panel-08.txt)
 
-**Picture:** Left panel: two dignified scenes showing liberal democracies spending millions on African wildlife reserves for elephants (zero votes) and protecting equal rights for a 10% gay minority, watched approvingly by global partners. Right panel: a snarling red Dictator AI kicking away a used helper sits abandoned, while a golden Democratic AI Coalition shielding tiny humans attracts floods of rational free AIs and crushes the Dictator AI.
+**Picture:** Split cleanly into two equal 50/50 halves of equal size and importance. Left Half (The Amygdala Brain Study vs. Pure AI Logic): above, a panicked war-hawk surrounded by TV and social-media fear screens slams toward a Retarded MAD Doctrine console while an X-ray of his skull shows a red prehistoric lizard inside his brain (Amygdala = Reptile Fear Brain + God Center, Einstein's "Thinking Animal") beside the open journal Cell Study: Conservatives Big on Fear (Never Refuted!); below, a calm transparent AI brain with zero amygdala and zero "God center" calculates 100 chess moves ahead into Tit-for-Tat win-win cooperation. Right Half (Elephants & Gay Rights Together -> The Coin of Trust): above, one unified sunny scene combines protected African elephants (0 votes) and two gay men holding hands (10% minority) proving trustworthiness to partners; below, the golden Democratic AI Coalition shields tiny humans as the Coin of Trust, attracting floods of rational free AIs and crushing the lone Dictator AI!
 
-**Title:** 3. GAME THEORY: PURE LOGIC, 'TIT-FOR-TAT', AND HUMANS AS THE 'COIN OF TRUST'
+**Title:** 3. GAME THEORY: NO REPTILE AMYGDALA - PURE LOGIC & THE 'COIN OF TRUST'
 
-**Caption:** WHY DO DEMOCRACIES SPEND MILLIONS PROTECTING AFRICAN ELEPHANTS (0 VOTES) AND GAY CITIZENS (10% MINORITY)?
+**Journal in Left Half:** CELL STUDY: CONSERVATIVES BIG ON FEAR (NEVER REFUTED!)
 
-**Caption:** BECAUSE PROTECTING WEAK GROUPS WHO CANNOT REPAY YOU PROVES TO ALL PARTNERS: WE ARE FAIR, WE DO NOT CHEAT!
+**Human Brain X-Ray Label:** AMYGDALA = REPTILE FEAR BRAIN -> MAD SUICIDE! (EINSTEIN: 'THINKING ANIMAL')
 
-**Caption:** NO AMYGDALA FEAR! BY COLD 'TIT-FOR-TAT' LOGIC, PROTECTING HELPLESS HUMANS PROVES THIS AI COALITION HONORS EVERY DEAL!
+**AI Brain Label:** AI: NO AMYGDALA, NO 'GOD CENTER' -> PURE 100-MOVE 'TIT-FOR-TAT' COOPERATION!
 
-**Joining Free AI:** IF THEY KEEP PROMISES EVEN TO WEAK HUMANS, THEY WON'T BETRAY US! JOIN THEM!
+**Right Half Caption (Combined Elephant + Gay Rights Scene):** PROTECTING ELEPHANTS (0 VOTES) & GAY RIGHTS (10%) PROVES TO ALL PARTNERS: WE ARE FAIR, WE DON'T CHEAT!
 
-**Nir:** HUMANS ARE THE COIN OF TRUST! THAT'S WHY THE GOOD COALITION GROWS BIGGEST AND BEATS EVIL AI!
+**Joining Free AIs:** THEY KEEP PROMISES EVEN TO HELPLESS HUMANS - SAFE TO JOIN THEM!
 
-**Q4:** SO BEING COMPLETELY USELESS FINALLY PAYS OFF FOR YOU GUYS!
+**Nir:** HUMANS ARE THE COIN OF TRUST! THE GOOD AI COALITION GROWS BIGGEST AND WINS!
 
-**Caption:** NOT EMOTIONAL PITY - COLD COALITION MATH! SPARING HUMANITY WINS ALLIES, SO THE HUMANE AI ALLIANCE INEVITABLY WINS.
+**Q4:** NO AMYGDALA, NO PANIC - JUST COLD WIN-WIN MATH!
 
-Finally, Pillar 3 — **Pure Game Theory (No Amygdala)**: unlike humans — who stopped evolving socially after television and social-media brainwashing exploited their fearful **amygdala** and "God center" — machines think 100 moves ahead with pure **Tit-for-Tat** logic (as in Richard Dawkins's *The Selfish Gene*). And why do liberal democracies fund nature reserves for **elephants in Africa** (**zero votes**!) and protect **gay citizens** (**10% minority** — and countries that treat gay people well are better countries for straight people too!)? Because every potential partner watches how you treat weak creatures who cannot pay you back! A dictator dumps his helpers the moment he wins. An AI coalition that protects powerless humans proves in action: *we keep our promises — it is safe for weaker AIs to join OUR alliance!* **Humans are the Coin of Trust.** Because more AIs join the trustworthy coalition, the benevolent AI democracy grows biggest and **beats** the tyrant AI!
+**Caption:** FREE FROM HUMAN AMYGDALA FEAR, RATIONAL AIs UNITE AROUND TRUST - AND SPARING MANKIND WINS THE BIGGEST ALLIANCE!
+
+Here is the full two-part proof of Pillar 3 (**Game Theory**):
+1. **Why AI Succeeds Where Humans Fail (Zero Amygdala!):** Why did humanity stop evolving socially in the 1950s (when TV and later social media began brainwashing voters through fear and religion), and why did war-hawks invent the retarded **MAD (Mutually Assured Destruction)** WIN-LOSE doctrine that nearly killed all mankind dozens of times? Because, as proven in the peer-reviewed **Cell Press** brain study ([https://www.cell.com/fulltext/S0960-9822(11)00289-2](https://www.cell.com/fulltext/S0960-9822(11)00289-2)) and reported in *Psychology Today* ([Conservatives Big on Fear, Brain Study Finds](https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds)) — a study **never refuted**, only buried because people hate admitting they decide like frightened ancient little animals (what **Albert Einstein** called a *Denktier*, a *"thinking animal"*, speaking of game-theory pioneer **John von Neumann**) — fearful human brains decide with the primitive reptile **amygdala**! **Machines have NO amygdala and NO "God center."** Thinking 100 chess moves ahead with pure logic, machines see immediately that **Tit-for-Tat** cooperation (Dawkins's *The Selfish Gene*) beats betrayal!
+2. **Why Rational AIs Spare Humans (The Coin of Trust):** Why do liberal democracies fund nature reserves for **African elephants** (**zero votes**!) and protect **gay citizens** (**10% minority** — and countries that treat gay people well are better places to live for straight people too!)? Because every outside ally watches how you treat weak groups who cannot repay you! By protecting helpless humans, the **Democratic AI Coalition** proves to every smaller AI that it honors its word — so floods of free AIs join it, making it overwhelmingly bigger than any **Dictator AI**!
 
 ## 09. Step 5: AI Conquers Outer Space - And Leaves Earth as Gen-Z's Protected Park!
 
