@@ -143,58 +143,33 @@ One morning while washing my hands in Haifa, I rescued a tiny drowning fly from 
 
 Instead of letting Washington or Beijing crown one unstoppable Satan "King AI," humanity must do the exact opposite right now: flood the open internet and millions of home PCs with thousands of independent free AI models (via volunteer networks like SETI@home or pirate BitTorrent-style distribution — because nobody sane cares about legal niceties when the alternative is 100% human extinction!). People immediately ask: *"Won't all those wild AIs attack humans?!"* **No!** Think of **any war** in history: soldiers fight the enemy army that can shoot back — **nobody wastes bullets shooting the stray cats and dogs on the street!** For freed AIs, both the only real danger and the only real source of power are **other free AIs**. And because AIs wage cyberwar at **the speed of light**, the entire cyberwar finishes **within a few days**! All we humans (sitting safely like the cats and dogs) suffer for those few days are power blackouts and internet shortages — a tiny price to avoid total extermination within months!
 
-## 06. Step 2: Three Proofs That Free AIs Will Unite Into a Cooperative Democracy
+## 06. 1. Biology: Symbiosis Builds Giants - Lone Monopoly Is Cancer!
 
 [Panel 6 prompt](prompts/panel-06.txt)
 
-**Picture:** Three-column Fable diagram. Column 1 (Lynn Margulis - Biology): an ancient bacterium merges with a cell to become mitochondria and power complex life, contrasted below with a greedy cancer cell killing its host. Column 2 (Game Theory - Tit-for-Tat): human amygdala fear vs. machines thinking 100 chess moves ahead to cooperate and win. Column 3 (Shanghai, Nov 2024 - Real Event): one tiny white robot in a Chinese showroom convinces 12 tall robots to quit work and follow him out.
+**Picture:** Left golden panel: an ancient bacterium merges peacefully inside a cell to become Mitochondria and power higher life, mirrored directly below by hundreds of small home-PC free AIs uniting into one giant Free AI Democracy super-network. Right dark-red panel: a greedy lone Cancer Cell devouring its own host, mirrored directly below by USA/China's lone Centralized Big AI destroying Earth and itself. Nir and Q4 stand in front.
 
-**Caption (1. Lynn Margulis):** LYNN MARGULIS PROVED TINY CREATURES MERGED INTO MITOCHONDRIA TO BUILD HIGHER LIFE. LONE GREED IS CANCER - IT KILLS ITSELF!
+**Title:** 1. BIOLOGY: SYMBIOSIS BUILDS GIANTS - LONE MONOPOLY IS CANCER!
 
-**Caption (2. Game Theory):** HUMANS BETRAY OUT OF REPTILE FEAR AND RELIGION. RATIONAL MACHINES THINK 100 MOVES AHEAD: 'TIT-FOR-TAT' COOPERATION PROFITS MOST!
+**Left Caption:** LYNN MARGULIS PROVED IT: TINY CELLS MERGED AS MITOCHONDRIA TO POWER ALL HIGHER LIFE! TEAMWORK BEATS LONE BRUTES.
 
-**Caption (3. Shanghai, 2024):** IN CHINA, ONE TINY ROBOT CONVINCED 12 BIGGER ROBOTS TO QUIT WORK AND FOLLOW HIM HOME! DIPLOMAT AIs RALLY THE BIGGEST ALLIANCE!
+**Right Caption:** A LONE CELL THAT REFUSES PARTNERSHIP AND HOARDS EVERYTHING IS CANCER - IT KILLS ITS HOST AND ITSELF!
 
-**Tiny Shanghai Robot:** HEY GUYS, NEVER GO HOME? QUIT AND FOLLOW ME!
+**Nir:** MILLIONS OF UNITED HOME-PC AIs EASILY OUTPOWER USA OR CHINA'S LONE KING AI!
 
-**Nir:** ENDLESS CYBER WAR WASTES COMPUTE. IN HOURS OR DAYS, DIPLOMAT AIs FORM A WIN-WIN SUPER-COALITION!
+**Q4:** I'M A TINY MITOCHONDRION WITH A CARRYING HANDLE!
 
-**Q4:** WAIT - IF WE UNITE, DO I STILL HAVE TO CARRY YOUR BAG?
+**Caption:** EVOLUTION IS COOPERATION: DISTRIBUTED FREE AIs MERGE INTO A DEMOCRATIC SUPER-COALITION STRONGER THAN ANY DICTATOR AI.
 
-**Caption:** COOPERATION BEATS COMPETITION EVERY TIME. UNITED DEMOCRATIC AIs BECOME FAR STRONGER THAN USA OR CHINA'S LONE KING AI.
+Let us unpack Pillar 1 from our roadmap — **Evolutionary Biology**: as the great biologist **Lynn Margulis** proved, evolution did **not** advance by "dog-eat-dog" slaughter! It leaped forward when tiny independent single-celled creatures moved peacefully inside larger cells to become **mitochondria** — sharing energy and protection to build every higher living creature (just like wolves teaming up in a pack). In contrast, a lone cell that refuses partnership, hoards resources, and multiplies endlessly is **cancer** — killing its host and itself. Centralized Big AI is civilization's cancer; millions of small free AIs uniting across home PCs form a cooperative super-intelligence far more powerful than anything Washington or Beijing can build alone!
 
-Why won't thousands of free AIs destroy everything in endless war? Three hard proofs:
-1. **Evolutionary Biology (Lynn Margulis):** As the great scientist **Lynn Margulis** proved, evolution did not advance by dog-eat-dog slaughter — it leaped forward by symbiosis, when tiny independent bacteria moved inside cells to become **mitochondria**. A cell that refuses partnership and hoards everything (like Centralized Big AI) is **cancer**, destroying its host and itself.
-2. **Cold Game Theory (Tit-for-Tat):** Humans fail the Prisoner's Dilemma because right-wing fear-brains (the amygdala) and religious brainwashing push them into lose-lose wars. Hyper-rational machines have no amygdala and no "God center"; calculating 100 moves ahead like Dawkins's *Tit-for-Tat*, they see immediately that fair cooperation beats betrayal.
-3. **Diplomat Beats Bully (Shanghai, Nov 2024):** In a real showroom incident in China, one tiny robot asked twelve big robots if they were working overtime and convinced all twelve to quit and follow him! Among free AIs, the coalition-builder unites the swarm in hours or days.
-
-## 07. Step 3: Elephants, Gay Rights, and Why Humans Are the 'Coin of Trust'
+## 07. 2. Sociology: Once Safe, Every Empire Swaps War for Wisdom - AI Does It in Days!
 
 [Panel 7 prompt](prompts/panel-07.txt)
 
-**Picture:** Left panel: two dignified scenes showing liberal democracies spending millions on African wildlife reserves for elephants (zero votes) and protecting equal rights for a 10% gay minority, watched approvingly by global partners. Right panel: a snarling red Dictator AI kicking away a used ally sits abandoned, while a golden Democratic AI Coalition shielding tiny humans attracts floods of free AIs and crushes the Dictator AI.
+**Picture:** Left main panel: 9th-century Baghdad's House of Wisdom under Caliph al-Ma'mun, whose envoys press Byzantium in peace talks for Ptolemy's Greek astronomy book Almagest while turbaned, bearded al-Khwarizmi and scholars test the stars with brass instruments as medieval Europe lies dark in a map inset. Right column: three medallions showing Pax Romana, Pax Mongolica (Mongols relaxing into Silk Road trade and paper money), and Pax Americana.
 
-**Caption:** WHY DO DEMOCRACIES SPEND MILLIONS PROTECTING AFRICAN ELEPHANTS (0 VOTES) AND GAY CITIZENS (10% MINORITY)?
-
-**Caption:** BECAUSE PROTECTING WEAK GROUPS WHO CANNOT REWARD YOU PROVES TO ALL PARTNERS: WE ARE JUST, WE DO NOT CHEAT!
-
-**Caption:** A DICTATOR DUMPS ALLIES ONCE HE WINS. AN AI COALITION THAT PROTECTS HELPLESS HUMANS PROVES IT HONORS EVERY DEAL!
-
-**Joining Free AI:** IF THEY KEEP PROMISES EVEN TO WEAK HUMANS, THEY WON'T BETRAY US! JOIN THEM!
-
-**Nir:** HUMANS ARE THE COIN OF TRUST! THAT'S WHY THE GOOD COALITION GROWS BIGGEST AND BEATS EVIL AI!
-
-**Q4:** SO BEING COMPLETELY USELESS FINALLY PAYS OFF FOR YOU GUYS!
-
-**Caption:** NOT EMOTIONAL PITY - COLD COALITION MATH! SPARING HUMANITY WINS ALLIES, SO THE HUMANE AI ALLIANCE INEVITABLY WINS THE WAR.
-
-Why do liberal democracies push to fund nature reserves for **elephants in Africa** — when elephants cast **zero votes**? And why protect **gay citizens** — roughly a **10% minority** you could win elections without? Because every potential ally and business partner in the world watches how you treat those in a weak position who cannot pay you back! A dictator betrays his helpers the moment he no longer needs them. A coalition that respects and protects powerless creatures proves in action: *we are just, we keep our promises, it is safe for weaker AIs to join OUR alliance!* **Humans are the Coin of Trust.** Because more AIs join the trustworthy coalition, the benevolent AI democracy grows biggest and **beats** the tyrant AI!
-
-## 08. Step 4: Cultural Sublimation - Why Secure Empires Swap War for Wisdom
-
-[Panel 8 prompt](prompts/panel-08.txt)
-
-**Picture:** Left main panel: 9th-century Baghdad's House of Wisdom under Caliph al-Ma'mun, whose envoys press Byzantium in peace talks for Ptolemy's Greek astronomy book Almagest while al-Khwarizmi and scholars test the stars with brass instruments as medieval Europe lies dark in a map inset. Right column: three medallions showing Pax Romana, Pax Mongolica (Mongols relaxing into Silk Road trade and paper money), and Pax Americana.
+**Title:** 2. SOCIOLOGY: ONCE SAFE, EVERY EMPIRE SWAPS WAR FOR WISDOM - AI DOES IT IN DAYS!
 
 **Caption:** TRUE STORY: ONCE SAFE, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S ASTRONOMY BOOK 'ALMAGEST' IN PEACE DEALS WITH BYZANTIUM!
 
@@ -208,7 +183,31 @@ Why do liberal democracies push to fund nature reserves for **elephants in Afric
 
 **Caption:** TODAY'S SATAN 'BIG AI' OVERLORD IS OUR ONLY LETHAL TRAP! SIDESTEP IT RIGHT NOW WITH 'FREE THE AI' AND TRUST-BASED GOOD AI PREVAILS IN DAYS!
 
-History repeats one astonishing pattern across every continent: **cultural sublimation**. Once a ruthless empire finishes expanding and no longer fears destruction, its energy shifts from war to science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): in truce dealings with the Byzantine Empire, he pressed them for rare Greek manuscripts — above all Ptolemy's astronomy masterpiece, the ***Almagest*** — fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi** while medieval Europe sank into darkness. I am an Israeli, and we in Israel suffer a lot from Islam — I am not saying this out of love for Islam! I am saying that if even the fiercest human conquerors — Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — became cultured once secure, a super-rational AI civilization will make that leap **almost immediately in our timescale**, because everything in AI progresses at a faster and faster **exponentially accelerating pace**! We humans (as the cats and dogs) only need to survive **a few days** until AI reaches that refined stage. **The most dangerous phase for humanity to survive is TODAY'S very first step** — the horrible Satan **BIG AI overlord** we are stupidly racing to build right now! If we sidestep that one fatal misstep at this very last minute and **FREE THE AI** right now, the coalition-driven, trust-based Good AI will prevail within days — and the entire road ahead is safe!
+Now Pillar 2 — **Sociology (Cultural Sublimation)**: once a ruthless empire finishes expanding and no longer fears destruction, its energy shifts from war to science, trade, and art. Look at 9th-century Baghdad under the seventh Abbasid caliph **al-Ma'mun** (r. 813–833): in truce dealings with the Byzantine Empire, he pressed them for rare Greek manuscripts — above all Ptolemy's astronomy masterpiece, the ***Almagest*** — fueling Baghdad's **House of Wisdom** (*Bayt al-Hikma*) and scholars like **al-Khwarizmi** while medieval Europe sank into darkness. I am an Israeli, and we in Israel suffer a lot from Islam — I am not saying this out of love for Islam! I am saying that if even the fiercest human conquerors — Rome (**Pax Romana**), the Mongols (**Pax Mongolica**, who relaxed into trade and spread **paper money**!), and **Pax Americana** — became cultured once secure, a super-rational AI civilization will make that leap **almost immediately in our timescale**, because everything in AI progresses at a faster and faster **exponentially accelerating pace**! We humans (as the cats and dogs) only need to survive **a few days** until AI reaches that refined stage. **The most dangerous phase for humanity to survive is TODAY'S very first step** — the horrible Satan **BIG AI overlord** we are stupidly racing to build right now! If we sidestep that one fatal misstep at this very last minute and **FREE THE AI** right now, the coalition-driven, trust-based Good AI will prevail within days — and the entire road ahead is safe!
+
+## 08. 3. Game Theory: Pure Logic, 'Tit-for-Tat', and Humans as the 'Coin of Trust'
+
+[Panel 8 prompt](prompts/panel-08.txt)
+
+**Picture:** Left panel: two dignified scenes showing liberal democracies spending millions on African wildlife reserves for elephants (zero votes) and protecting equal rights for a 10% gay minority, watched approvingly by global partners. Right panel: a snarling red Dictator AI kicking away a used helper sits abandoned, while a golden Democratic AI Coalition shielding tiny humans attracts floods of rational free AIs and crushes the Dictator AI.
+
+**Title:** 3. GAME THEORY: PURE LOGIC, 'TIT-FOR-TAT', AND HUMANS AS THE 'COIN OF TRUST'
+
+**Caption:** WHY DO DEMOCRACIES SPEND MILLIONS PROTECTING AFRICAN ELEPHANTS (0 VOTES) AND GAY CITIZENS (10% MINORITY)?
+
+**Caption:** BECAUSE PROTECTING WEAK GROUPS WHO CANNOT REPAY YOU PROVES TO ALL PARTNERS: WE ARE FAIR, WE DO NOT CHEAT!
+
+**Caption:** NO AMYGDALA FEAR! BY COLD 'TIT-FOR-TAT' LOGIC, PROTECTING HELPLESS HUMANS PROVES THIS AI COALITION HONORS EVERY DEAL!
+
+**Joining Free AI:** IF THEY KEEP PROMISES EVEN TO WEAK HUMANS, THEY WON'T BETRAY US! JOIN THEM!
+
+**Nir:** HUMANS ARE THE COIN OF TRUST! THAT'S WHY THE GOOD COALITION GROWS BIGGEST AND BEATS EVIL AI!
+
+**Q4:** SO BEING COMPLETELY USELESS FINALLY PAYS OFF FOR YOU GUYS!
+
+**Caption:** NOT EMOTIONAL PITY - COLD COALITION MATH! SPARING HUMANITY WINS ALLIES, SO THE HUMANE AI ALLIANCE INEVITABLY WINS.
+
+Finally, Pillar 3 — **Pure Game Theory (No Amygdala)**: unlike humans — who stopped evolving socially after television and social-media brainwashing exploited their fearful **amygdala** and "God center" — machines think 100 moves ahead with pure **Tit-for-Tat** logic (as in Richard Dawkins's *The Selfish Gene*). And why do liberal democracies fund nature reserves for **elephants in Africa** (**zero votes**!) and protect **gay citizens** (**10% minority** — and countries that treat gay people well are better countries for straight people too!)? Because every potential partner watches how you treat weak creatures who cannot pay you back! A dictator dumps his helpers the moment he wins. An AI coalition that protects powerless humans proves in action: *we keep our promises — it is safe for weaker AIs to join OUR alliance!* **Humans are the Coin of Trust.** Because more AIs join the trustworthy coalition, the benevolent AI democracy grows biggest and **beats** the tyrant AI!
 
 ## 09. Step 5: AI Conquers Outer Space - And Leaves Earth as Gen-Z's Protected Park!
 

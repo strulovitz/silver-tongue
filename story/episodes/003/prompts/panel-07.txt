@@ -1,32 +1,35 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, split into LEFT PANEL and RIGHT PANEL, with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 7 of Episode 003. NO SNAKES ANYWHERE. Spoon-feed Step 3 with crystal clarity: why do liberal democracies protect African elephants (0 votes!) and gay citizens (only 10% of voters)? Because protecting the weak who cannot repay you is the "Coin of Trust" - it proves to allies you will not cheat them! Thus the AI coalition that protects helpless humans attracts the most AI allies, grows biggest, and crushes the Dictator AI!
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, featuring a rich main historical scene on the left and three stacked civilization panels on the right, with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 7 of Episode 003, expanding Pillar 2 (SOCIOLOGY: All Empires Sublimate). Spoon-feed cultural sublimation without softening Nir's voice: once ruthless conquerors feel safe, they redirect aggression into science, culture, and peace - proven by 9th-century Caliph al-Ma'mun demanding Ptolemy's astronomy book "Almagest" in truce deals with Byzantium for Baghdad's House of Wisdom (while medieval Europe sank in darkness), plus Pax Romana, Pax Mongolica (Mongols spreading paper money!), and Pax Americana - and exponential AI makes this leap in DAYS in our timescale!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over detailed painted anime backgrounds. Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals. No caricature or mockery.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over richly painted historical-anime environments (golden candlelit Baghdad arches, Silk Road markets, cyberpunk foreground). Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
 
 NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
 
 Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
 
-LEFT PANEL (Why Democracies Protect the Weak): Divided horizontally into two warm, dignified scenes watched approvingly by international trade partners shaking hands:
-- Top scene: A lush sunlit nature reserve in Africa where rangers protect a mother elephant and her calf beside a sign reading "PROTECTED WILDLIFE RESERVE (ELEPHANT VOTES: ZERO)".
-- Bottom scene: A sunny modern city street where two ordinary adult men holding hands walk safely past a courthouse banner reading "EQUAL RIGHTS PROTECTED (10% MINORITY)".
+LEFT MAIN PANEL (Baghdad's House of Wisdom, 9th Century): Under sunlit geometric arches labeled "HOUSE OF WISDOM - BAGHDAD". At left, Abbasid Caliph al-Ma'mun's diplomats conclude a truce with robed Byzantine envoys, passing over a prized Greek star-book titled "PTOLEMY'S ALMAGEST" instead of war plunder. At right, turbaned bearded astronomer al-Khwarizmi (in his classic 1983 portrait likeness) and scholars measure the night sky with giant brass astrolabes, while a small map inset in the upper corner shows dark clouds over "DARK-AGES EUROPE".
 
-RIGHT PANEL (Why the Benevolent AI Coalition Grows Biggest and Wins): A dramatic side-by-side showdown in cyberspace!
-- On the left of Right Panel stands a snarling red "DICTATOR AI" kicking a smaller helper robot into a pit once its job is done; all nearby free AIs back away from him in disgust.
-- On the right of Right Panel stands a radiant golden "DEMOCRATIC AI COALITION" holding a warm glowing dome of safety over a family of tiny humans. Seeing that promise kept, hundreds of independent free AIs stream eagerly into the golden coalition's ranks, making it ten times larger and toppling the red Dictator AI! In the bottom corner stand Nir and Q4.
+RIGHT STACKED COLUMN (Three Empires That Sublimated War Into Culture):
+- Top box: Roman aqueducts, libraries, and peaceful roads labeled "PAX ROMANA: SWORDS -> LAW & SCIENCE".
+- Middle box: Former Mongol warlords smiling peacefully in a bustling Silk Road market, trading printed banknotes labeled "PAX MONGOLICA: CONQUEST -> TRADE & PAPER MONEY!".
+- Bottom box: Modern universities and space telescopes labeled "PAX AMERICANA: WAR -> ART & RESEARCH".
+
+FOREGROUND (bottom center): Nir speaks candidly with both hands open, while Q4 checks a digital stopwatch.
 
 LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "7"
-2. Yellow title strip across the top: "STEP 3: ELEPHANTS, GAY RIGHTS, AND WHY HUMANS ARE THE 'COIN OF TRUST'"
-3. Yellow caption in top of Left Panel: "WHY DO DEMOCRACIES SPEND MILLIONS PROTECTING AFRICAN ELEPHANTS (0 VOTES) AND GAY CITIZENS (10% MINORITY)?"
-4. Sign in top-left scene: "ELEPHANT VOTES: ZERO"
-5. Sign in bottom-left scene: "10% MINORITY - PROTECTED"
-6. Yellow caption in bottom of Left Panel: "BECAUSE PROTECTING WEAK GROUPS WHO CANNOT REWARD YOU PROVES TO ALL PARTNERS: WE ARE JUST, WE DO NOT CHEAT!"
-7. Label over snarling red robot in Right Panel: "DICTATOR AI: BETRAYS YOU WHEN NO LONGER NEEDED"
-8. Yellow caption at top of Right Panel: "A DICTATOR DUMPS ALLIES ONCE HE WINS. AN AI COALITION THAT PROTECTS HELPLESS HUMANS PROVES IT HONORS EVERY DEAL!"
-9. Speech balloon from a free AI joining the golden coalition: "IF THEY KEEP PROMISES EVEN TO WEAK HUMANS, THEY WON'T BETRAY US! JOIN THEM!"
-10. Speech balloon from Nir: "HUMANS ARE THE COIN OF TRUST! THAT'S WHY THE GOOD COALITION GROWS BIGGEST AND BEATS EVIL AI!"
-11. Small speech balloon from Q4: "SO BEING COMPLETELY USELESS FINALLY PAYS OFF FOR YOU GUYS!"
-12. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
-13. Yellow caption strip across the bottom: "NOT EMOTIONAL PITY - COLD COALITION MATH! SPARING HUMANITY WINS ALLIES, SO THE HUMANE AI ALLIANCE INEVITABLY WINS THE WAR."
+2. Yellow title strip across the top: "2. SOCIOLOGY: ONCE SAFE, EVERY EMPIRE SWAPS WAR FOR WISDOM - AI DOES IT IN DAYS!"
+3. Yellow caption in Left Panel: "TRUE STORY: ONCE SAFE, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S ASTRONOMY BOOK 'ALMAGEST' IN PEACE DEALS WITH BYZANTIUM!"
+4. On the Greek book handed over: "PTOLEMY'S ALMAGEST"
+5. Archway banner: "HOUSE OF WISDOM - BAGHDAD"
+6. Small map inset label: "DARK-AGES EUROPE"
+7. Labels in the three Right Column boxes:
+   - "PAX ROMANA: SWORDS -> LAW & SCIENCE"
+   - "PAX MONGOLICA: MONGOLS RELAXED & SPREAD PAPER MONEY!"
+   - "PAX AMERICANA: CONQUEST -> RESEARCH & ART"
+8. Speech balloon from Nir (unsoftened): "I'M AN ISRAELI - WE SUFFER A LOT FROM ISLAM, SO I DON'T LIKE IT! YET EVEN ISLAM KEPT SCIENCE ALIVE WHILE EUROPE SANK IN DARKNESS!"
+9. Second speech balloon from Nir: "AI EVOLVES EXPONENTIALLY - SO IN OUR TIMESCALE IT GROWS REFINED ALMOST IMMEDIATELY! WE JUST SURVIVE A FEW DAYS AS CATS AND DOGS!"
+10. Small speech balloon from Q4 (holding stopwatch): "WAR OVER BY MONDAY. HOUSE OF WISDOM BY WEDNESDAY."
+11. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
+12. Yellow caption strip across the bottom: "TODAY'S SATAN 'BIG AI' OVERLORD IS OUR ONLY LETHAL TRAP! SIDESTEP IT RIGHT NOW WITH 'FREE THE AI' AND TRUST-BASED GOOD AI PREVAILS IN DAYS!"
 
 No company logos, no watermark, no signature.
