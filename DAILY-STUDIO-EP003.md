@@ -6,20 +6,22 @@
 
 Send Nir ONE GitHub prompt link at a time to paste into a fresh **GPT Image 2.6 Sunburst** chat (Firefox ESR):
 
-0. **Top Graphic Header (`FIGHT FIRE WITH FIRE` / `FIGHT AI WITH AI` in 2 lines with Firefighter Q4):**
+0. **Top Graphic Header (`FIGHT FIRE WITH FIRE` / `FIGHT AI WITH AI` left-aligned in 2 lines with Firefighter Q4 tucked in Line 2's gap):**
    https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/header-firefighter-q4.txt
-1. **Button 1 (`AI that saves your ass`):**
+1. **Button 1 (`AI THAT SAVES / YOUR ASS!` + phone Peach emoji baked below the 3D button):**
    https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-01-saves-your-ass.txt
-2. **Button 2 (`AI that saves your income`):**
+2. **Button 2 (`AI THAT SAVES / YOUR INCOME!` + phone Money Bag emoji baked below the 3D button):**
    https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-02-saves-your-income.txt
-3. **Button 3 (`AI that saves your life`):**
+3. **Button 3 (`AI THAT SAVES / YOUR LIFE!` + phone Hourglass-Not-Done emoji baked below the 3D button):**
    https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-03-saves-your-life.txt
 
 For each chosen PNG from Nir:
-- Check the image visually with the Read tool: for the header, verify exact spelling of the 2 huge lines (`FIGHT FIRE WITH FIRE` / `FIGHT AI WITH AI`), cute Firefighter Q4, and pure `#FFFFFF` white outer background; for the 3 buttons, verify round 3D raised push-button on pure white `#FFFFFF` corners and ZERO text inside the button.
+- Check the image visually with the Read tool:
+  - Header: left-aligned 2 huge lines (`FIGHT FIRE WITH FIRE` / `FIGHT AI WITH AI`), Firefighter Q4 tucked neatly to the right of Line 2, pure `#FFFFFF` white background.
+  - Buttons 1–3: ZERO text inside the round 3D button face; exact 2-line graphic label (`AI THAT SAVES` / `YOUR ASS!` or `YOUR INCOME!` or `YOUR LIFE!`) + familiar phone-style emoji icon (Peach, Money Bag, Flowing Hourglass) cleanly drawn right below each button on pure `#FFFFFF` white background.
 - Move originals without overwriting to `~/silver-tongue/story/front-page-buttons/header-firefighter-q4-01.png`, `btn-01-ass-01.png`, `btn-02-income-01.png`, `btn-03-life-01.png`.
 - Place public files in `~/strulovitz-website/attract-mode/public/images/silver-tongue/header-firefighter-q4.png` (lossless-cropping only excess top/bottom pure-white margin if needed so header + 3 buttons fit together on one screen!), `btn-01-ass.png`, `btn-02-income.png`, `btn-03-life.png`.
-- Once Episode 003's Moodle page exists (see Job 2 below, `php story/episodes/003/publish.php` prints its `id=NN`), **REPLACE** the top Silver Tongue hero block on `~/strulovitz-website/attract-mode/pages/front-template.html` (`hero.png` stays on comic page `id=61`!) with the exact 3-column HTML `<table>` from `story/front-page-three-buttons-plan.md` (keeping the `<!-- SILVER TONGUE - THE NEW PROJECT ... -->` comment and replacing `EP003_ID` with `NN`), run `php /home/nir/strulovitz-website/attract-mode/line/moodle/build-three-styles.php` and `php /home/nir/strulovitz-website/attract-mode/line/moodle/verify-after-handover.php` (after checking `https://www.strulovitz.org/hosted-by` == `deb-server`), verify live SHA-256, and push ONLY changed files by exact name!
+- Once Episode 003's Moodle page exists (see Job 2 below, `php story/episodes/003/publish.php` prints its `id=NN`), **REPLACE** the top Silver Tongue hero block on `~/strulovitz-website/attract-mode/pages/front-template.html` (`hero.png` stays on comic page `id=61`!) with the exact **ZERO-CSS pure Moodle HTML `<table dir="ltr" width="100%" border="0">`** from `story/front-page-three-buttons-plan.md` (keeping the `<!-- SILVER TONGUE - THE NEW PROJECT ... -->` comment and replacing `EP003_ID` with `NN`), run `php /home/nir/strulovitz-website/attract-mode/line/moodle/build-three-styles.php` and `php /home/nir/strulovitz-website/attract-mode/line/moodle/verify-after-handover.php` (after checking `https://www.strulovitz.org/hosted-by` == `deb-server`), verify live SHA-256, and push ONLY changed files by exact name!
 
 ## Job 2 — Episode 003 ("Set AI Free - Or Become Sausage Meat!") — 12 Pictures (`00` to `11`)
 

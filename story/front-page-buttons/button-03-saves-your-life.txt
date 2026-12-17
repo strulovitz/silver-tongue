@@ -1,12 +1,16 @@
-Create one square comic-style UI button illustration, 1024 by 1024, aspect ratio 1:1, on a completely plain, pure solid white background (#FFFFFF) with nothing in the four corners except clean white space and a soft natural drop shadow directly beneath the button.
+Create one square comic-style UI button-and-caption illustration, 1024 by 1024, aspect ratio 1:1, on a completely plain, pure solid white background (#FFFFFF) with clean white space in the corners and a soft natural drop shadow under the 3D button and letters.
 
-THE BUTTON SHAPE (matched 3D cartoon push-button): Centered in the square frame, filling about 82% of the image width and height, is ONE big, chunky, tactile ROUND 3D CARTOON ARCADE PUSH-BUTTON seen slightly from above (about a 15-degree tilt so its raised 3D cylinder rim, glossy curved top dome, bright top-left specular highlight, and thick emerald-green-and-gold metallic outer bezel clearly make the viewer want to press it with a finger!).
+VERTICAL LAYOUT (ROUND 3D BUTTON ON TOP + 2-LINE GRAPHIC LABEL BELOW):
+- UPPER 74% OF HEIGHT: Centered horizontally is ONE big, chunky, tactile ROUND 3D CARTOON ARCADE PUSH-BUTTON seen at a slight 15-degree top tilt so its raised 3D cylinder rim, glossy curved top dome, bright top-left specular highlight, and thick emerald-green-and-gold metallic outer bezel clearly look pressable! Put ZERO words inside the round button face itself.
+- LOWER 24% OF HEIGHT (DIRECTLY BELOW THE ROUND BUTTON): Centered in TWO HUGE, EXTRA-BOLD, CHUNKY 3D COMIC BLOCK-LETTER LINES (bright emerald-green/gold/white fill with thick black outlines so they stay giant and effortless to read even on a small phone screen!):
+  - Line 1: "AI THAT SAVES"
+  - Line 2 (slightly larger): "YOUR LIFE!" followed immediately on the right end of that same line by ONE CLASSIC SMARTPHONE HOURGLASS-NOT-DONE EMOJI ICON — drawn in the exact familiar flat/glossy everyday phone-emoji style (simple classic hourglass with brown/gold top and bottom caps and golden sand actively flowing from the half-full upper glass bulb into the lower bulb, just like on a phone keyboard — NOT an antique painting, and NO skull or scary symbol!).
 
-NO TEXT ANYWHERE: Do NOT write any letters, words, numbers, labels, or speech balloons anywhere in the image. All text will sit in HTML below the button, and the button will also appear small on smartphone screens, so the circular face must hold ONE bold, zoomed-in, instantly readable cartoon scene!
+THE SCENE ON THE ROUND FACE OF THIS EMERALD-AND-GOLD 3D BUTTON:
+Classic Franco-Belgian bande dessinee clean black outlines and bold bright colors with dramatic anime cosmic lighting and glossy 3D button shading: a tight, dramatic, instantly clear close-up! Nestled safely at the bottom-center of the circle is a lush, vibrant blue-and-green planet EARTH. Wrapped protectively around Earth from left, right, and below are three friendly, radiant GOLDEN AI ROBOT HANDS joining together to project a bright dome-shield of warm golden light over the planet — effortlessly blocking and shattering a menacing dark-red horned devil-claw / red lightning strike coming down from the top edge so Earth stays completely safe and sunlit! (Put NO text inside the circle itself.)
 
-STYLE INSIDE THE CIRCULAR BUTTON FACE: Classic Franco-Belgian bande dessinee clean black outlines and bold bright colors with dramatic anime cosmic lighting and glossy 3D button shading.
+LETTERING (ONLY below the round button, spelled exactly, NO text inside the circle):
+1. First line below button: "AI THAT SAVES"
+2. Second line below button: "YOUR LIFE!" + [classic phone-style Hourglass-With-Flowing-Sand emoji icon right beside the exclamation mark]
 
-THE SCENE ON THE FACE OF THIS EMERALD-AND-GOLD 3D BUTTON ("AI THAT SAVES YOUR LIFE"):
-A tight, dramatic, instantly clear close-up: nestled safely at the bottom-center of the circle is a lush, vibrant blue-and-green planet EARTH. Wrapped protectively around Earth from left, right, and below are three friendly, radiant GOLDEN AI ROBOT HANDS joining together to project a bright dome-shield of warm golden light over the planet — effortlessly blocking and shattering a menacing dark-red horned devil-claw / red lightning strike coming down from the top edge so Earth stays completely safe and sunlit!
-
-Pure solid white (#FFFFFF) outer background, zero text, zero letters, zero logos, zero watermark.
+Pure solid white (#FFFFFF) outer background, zero other text, zero logos, zero watermark.

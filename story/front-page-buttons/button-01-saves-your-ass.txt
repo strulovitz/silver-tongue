@@ -1,12 +1,16 @@
-Create one square comic-style UI button illustration, 1024 by 1024, aspect ratio 1:1, on a completely plain, pure solid white background (#FFFFFF) with nothing in the four corners except clean white space and a soft natural drop shadow directly beneath the button.
+Create one square comic-style UI button-and-caption illustration, 1024 by 1024, aspect ratio 1:1, on a completely plain, pure solid white background (#FFFFFF) with clean white space in the corners and a soft natural drop shadow under the 3D button and letters.
 
-THE BUTTON SHAPE (matched 3D cartoon push-button): Centered in the square frame, filling about 82% of the image width and height, is ONE big, chunky, tactile ROUND 3D CARTOON ARCADE PUSH-BUTTON seen slightly from above (about a 15-degree tilt so its raised 3D cylinder rim, glossy curved top dome, bright top-left specular highlight, and thick silver-blue metallic outer bezel clearly make the viewer want to press it with a finger!).
+VERTICAL LAYOUT (ROUND 3D BUTTON ON TOP + 2-LINE GRAPHIC LABEL BELOW):
+- UPPER 74% OF HEIGHT: Centered horizontally is ONE big, chunky, tactile ROUND 3D CARTOON ARCADE PUSH-BUTTON seen at a slight 15-degree top tilt so its raised 3D cylinder rim, glossy curved top dome, bright top-left specular highlight, and thick silver-blue metallic outer bezel clearly look pressable! Put ZERO words inside the round button face itself.
+- LOWER 24% OF HEIGHT (DIRECTLY BELOW THE ROUND BUTTON): Centered in TWO HUGE, EXTRA-BOLD, CHUNKY 3D COMIC BLOCK-LETTER LINES (white/silver-blue fill with thick black outlines so they stay giant and effortless to read even on a small phone screen!):
+  - Line 1: "AI THAT SAVES"
+  - Line 2 (slightly larger): "YOUR ASS!" followed immediately on the right end of that same line by ONE CLASSIC SMARTPHONE PEACH EMOJI ICON — drawn in the exact familiar flat/glossy everyday phone-emoji style (simple rounded coral-orange peach with its distinctive cleft and two tiny green leaves, just like on a phone keyboard — NOT a realistic botanical painting!).
 
-NO TEXT ANYWHERE: Do NOT write any letters, words, numbers, labels, or speech balloons anywhere in the image. All text will sit in HTML below the button, and the button will also appear small on smartphone screens, so the circular face must hold ONE bold, zoomed-in, instantly readable cartoon scene!
+THE SCENE ON THE ROUND FACE OF THIS COOL-BLUE 3D BUTTON:
+ Classic Franco-Belgian bande dessinee clean black outlines and bright expressive colors with glossy 3D button shading: a tight, funny, ultra-clear close-up from chest to head of a young twenty-something guy in a sharp shirt with one comic sweat-drop still on his temple, breaking into a relieved, winning, confident grin with a tiny white wireless earpiece glowing in his ear! Right beside his shoulder in the lower-left of the circle, peeking cheerfully out of the open top of a bag, is little Q4 (a small squat dented grey laptop-shaped robot with one big warm glowing amber round eye on its screen-face and a carrying handle on top), cupping one tiny metal hand to whisper a bright golden sound-wave straight up into the guy's earpiece while holding up a glowing silver-white smartphone!
 
-STYLE INSIDE THE CIRCULAR BUTTON FACE: Classic Franco-Belgian bande dessinee character lines (clean black outlines of even weight, expressive cartoon faces, bright clear colors) with rich anime-cyberpunk glow and glossy 3D button shading.
+LETTERING (ONLY below the round button, spelled exactly, NO text inside the circle):
+1. First line below button: "AI THAT SAVES"
+2. Second line below button: "YOUR ASS!" + [classic phone-style Peach emoji icon right beside the exclamation mark]
 
-THE SCENE ON THE FACE OF THIS COOL-BLUE 3D BUTTON ("AI THAT SAVES YOUR ASS"):
-A tight, funny, ultra-clear close-up from chest to head of a young twenty-something guy in a sharp shirt who still has one comic sweat-drop on his temple, breaking into a relieved, winning, confident grin with a tiny white wireless earpiece glowing in his ear! Right beside his shoulder in the lower-left of the circle, peeking cheerfully out of the open top of a backpack/briefcase, is little Q4 (a small squat dented grey laptop-shaped robot with one big warm glowing amber round eye on its screen-face and a carrying handle on top), cupping one tiny metal hand to whisper a bright golden sound-wave straight up into the guy's earpiece while holding up a glowing silver-white smartphone!
-
-Pure solid white (#FFFFFF) outer background, zero text, zero numbers, zero logos, zero watermark.
+Pure solid white (#FFFFFF) outer background, zero other text, zero logos, zero watermark.

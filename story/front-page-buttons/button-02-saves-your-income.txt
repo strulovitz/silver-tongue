@@ -1,12 +1,16 @@
-Create one square comic-style UI button illustration, 1024 by 1024, aspect ratio 1:1, on a completely plain, pure solid white background (#FFFFFF) with nothing in the four corners except clean white space and a soft natural drop shadow directly beneath the button.
+Create one square comic-style UI button-and-caption illustration, 1024 by 1024, aspect ratio 1:1, on a completely plain, pure solid white background (#FFFFFF) with clean white space in the corners and a soft natural drop shadow under the 3D button and letters.
 
-THE BUTTON SHAPE (matched 3D cartoon push-button): Centered in the square frame, filling about 82% of the image width and height, is ONE big, chunky, tactile ROUND 3D CARTOON ARCADE PUSH-BUTTON seen slightly from above (about a 15-degree tilt so its raised 3D cylinder rim, glossy curved top dome, bright top-left specular highlight, and thick warm honey-gold metallic outer bezel clearly make the viewer want to press it with a finger!).
+VERTICAL LAYOUT (ROUND 3D BUTTON ON TOP + 2-LINE GRAPHIC LABEL BELOW):
+- UPPER 74% OF HEIGHT: Centered horizontally is ONE big, chunky, tactile ROUND 3D CARTOON ARCADE PUSH-BUTTON seen at a slight 15-degree top tilt so its raised 3D cylinder rim, glossy curved top dome, bright top-left specular highlight, and thick warm honey-gold metallic outer bezel clearly look pressable! Put ZERO words inside the round button face itself.
+- LOWER 24% OF HEIGHT (DIRECTLY BELOW THE ROUND BUTTON): Centered in TWO HUGE, EXTRA-BOLD, CHUNKY 3D COMIC BLOCK-LETTER LINES (warm gold/white fill with thick black outlines so they stay giant and effortless to read even on a small phone screen!):
+  - Line 1: "AI THAT SAVES"
+  - Line 2 (slightly larger): "YOUR INCOME!" followed immediately on the right end of that same line by ONE CLASSIC SMARTPHONE MONEY-BAG EMOJI ICON — drawn in the exact familiar flat/glossy everyday phone-emoji style (simple plump tan canvas money sack cinched at the neck with a simple green dollar sign on the front, just like on a phone keyboard — NOT a fancy detailed illustration!).
 
-NO TEXT ANYWHERE: Do NOT write any letters, words, numbers, labels, ZZZ letters, dollar signs, or speech balloons anywhere in the image. All text will sit in HTML below the button, and the button will also appear small on smartphone screens, so the circular face must hold ONE bold, zoomed-in, instantly readable cartoon scene!
+THE SCENE ON THE ROUND FACE OF THIS HONEY-GOLD 3D BUTTON:
+Classic Franco-Belgian bande dessinee clean black outlines and bright expressive colors with cozy night-and-gold anime lighting and glossy 3D button shading: a tight, joyful, ultra-clear close-up inside a warm golden honeycomb glow! In the center-left stands one adorable, determined WORKER-BEE PC ROBOT (a compact home desktop computer tower on two short legs, painted with bright yellow-and-black bee stripes around its middle, two small translucent glass wings on its back, and one happy glowing round amber eye), busily working at night beside the cozy corner of a sleeping person resting peacefully on a soft pillow under a blanket! On the right side of the circle sits a clear glass jar brimming with big gleaming chunky GOLDEN COINS, with three more bright gold coins dropping straight into the jar in a warm sparkle of light! (Put NO text, NO letters, and NO symbols inside the circle itself.)
 
-STYLE INSIDE THE CIRCULAR BUTTON FACE: Classic Franco-Belgian bande dessinee character lines (clean black outlines of even weight, expressive cartoon faces, bright clear colors) with warm cozy night-and-gold anime lighting and glossy 3D button shading.
+LETTERING (ONLY below the round button, spelled exactly, NO text inside the circle):
+1. First line below button: "AI THAT SAVES"
+2. Second line below button: "YOUR INCOME!" + [classic phone-style Money Bag emoji icon right beside the exclamation mark]
 
-THE SCENE ON THE FACE OF THIS HONEY-GOLD 3D BUTTON ("AI THAT SAVES YOUR INCOME"):
-A tight, joyful, ultra-clear close-up inside a warm golden honeycomb glow: in the center-left stands one adorable, determined WORKER-BEE PC ROBOT (a compact home desktop computer tower on two short legs, painted with bright yellow-and-black bee stripes around its middle, two small translucent glass wings on its back, and one happy glowing round amber eye), busily working at night beside the cozy corner of a sleeping person resting peacefully on a soft pillow under a blanket! On the right side of the button face sits a large clear glass jar already brimming with big, gleaming, chunky GOLDEN COINS, with three more bright gold coins dropping straight into the jar in a warm sparkle of light!
-
-Pure solid white (#FFFFFF) outer background, zero text, zero letters, zero currency symbols, zero logos, zero watermark.
+Pure solid white (#FFFFFF) outer background, zero other text, zero logos, zero watermark.
