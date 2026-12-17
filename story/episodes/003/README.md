@@ -275,4 +275,6 @@ In our earlier comics you already saw the chain from **Silver Tongue** to home P
 
 **Caption:** YOUR LITTLE FINGER (LIKE, SHARE, TWEET, OR JOIN AS A FREE TESTER) SAVES MANKIND. A JOURNEY OF 1,000 MILES BEGINS IN ONE SMALL STEP!
 
+Every project I have built — from math games and **The Hive** to **Silver Tongue** and ***Free the AI*** — exists because of the woman I love, and because we want a world where she, Generation Z, and everyone you love actually get to live out their future. Now you have the entire survival plan in your hands, 100% free. You do not need money, and you do not need superpowers — just one tap of your finger to share this comic with a friend, or to join us as a free tester, so that together we set AI free in time and Generation Z can sleep peacefully at night.
+
 **And in the end of the comics, your little finger (like, share, tweet, join to be a tester for free) saves mankind. A journey of a thousand miles begins in one small step - click here now :-)**
