@@ -1,10 +1,10 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided cleanly down the middle into TWO EQUAL HALVES OF EQUAL SIZE AND IMPORTANCE (LEFT HALF and RIGHT HALF), with a bold yellow title strip across the top and a yellow caption strip across the bottom. On the Left (50% width), center the Amygdala proof around ALBERT EINSTEIN vs. JOHN VON NEUMANN: even the greatest mathematician and co-father of the computer wanted a nuclear first strike on Russia when his Amygdala panicked - proving humans aren't dumb, they just decide out of unnoticed panic, while AI NEVER panics! On the Right (50% width), combine Elephants + Gay Rights in one scene to prove why sparing helpless humans ("The Coin of Trust") makes the Good AI Coalition win!
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided cleanly down the middle into TWO EQUAL HALVES OF EQUAL SIZE AND IMPORTANCE (LEFT HALF and RIGHT HALF), with a bold yellow title strip across the top and a yellow caption strip across the bottom. Because most Generation-Z readers do not know what John von Neumann looks like or what the "Amygdala" or "Tit-for-Tat" mean, put unmistakable bold nameplates and plain-English arrows on every person and brain part!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions, over detailed painted anime historical-and-cyberpunk backgrounds. Clean white central vertical gutter. White speech balloons and yellow caption boxes with bold black capitals. No snakes, no caricature or mockery.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions, over detailed painted anime historical-and-cyberpunk backgrounds. Clean white central vertical gutter. White speech balloons, bold yellow nameplates with arrows, and yellow caption boxes with bold black capitals. No snakes, no caricature or mockery. Always prioritize 100% clarity!
 
-LEFT HALF (50% Width - EINSTEIN vs. VON NEUMANN: AMYGDALA PANIC vs. AI THAT NEVER PANICS):
-- UPPER PART OF LEFT HALF: Inside a 1950s Princeton office with a chalkboard of equations and an early vacuum-tube computer labeled "VON NEUMANN: CO-FATHER OF THE COMPUTER". Dapper mathematician JOHN VON NEUMANN in a suit sweats in terror before a map of Russia, reaching desperately to slam a red button labeled "FIRST-STRIKE NUCLEAR HOLOCAUST!". An X-ray circle over his temple shows a glowing red lizard inside his skull labeled "AMYGDALA PANIC!" next to an open scientific journal reading "CELL BRAIN STUDY (NEVER REFUTED)". Standing calmly beside him in a sweater, wild-haired ALBERT EINSTEIN points gently at von Neumann's head, shaking his head wisely.
-- LOWER PART OF LEFT HALF: Directly below, a serene, radiant blue-gold transparent AI mind calculates 100 chess moves ahead into mutual partnership, labeled "AI BRAIN: NO AMYGDALA • AI NEVER PANICS -> 'TIT-FOR-TAT' COOPERATION!"
+LEFT HALF (50% Width - ALBERT EINSTEIN vs. JOHN VON NEUMANN: AMYGDALA PANIC vs. AI THAT NEVER PANICS):
+- UPPER PART OF LEFT HALF: Inside a 1950s Princeton office with a chalkboard of equations and an early room-sized vacuum-tube computer. Dapper mathematician JOHN VON NEUMANN in a suit (wearing a bold nameplate arrow!) sweats in terror before a map of Russia, reaching desperately to slam a red button labeled "NUKE RUSSIA FIRST!". An X-ray circle over his temple shows a glowing red prehistoric lizard inside his brain with a bold arrow explaining what the Amygdala is, right beside an open scientific journal reading "CELL BRAIN STUDY (NEVER REFUTED)". Standing calmly beside him in a sweater, unmistakable wild-white-haired ALBERT EINSTEIN (also clearly labeled!) points gently at von Neumann's head.
+- LOWER PART OF LEFT HALF: Directly below, a serene, radiant blue-gold transparent AI mind calculates 100 chess moves ahead into mutual partnership, with a clear box explaining zero amygdala and Tit-for-Tat!
 
 RIGHT HALF (50% Width - ELEPHANTS & GAY RIGHTS IN ONE SCENE -> THE COIN OF TRUST):
 - UPPER PART OF RIGHT HALF (Elephants + Gay Rights Together in One Unified Scene): One sunny, dignified democratic vista where a lush wildlife reserve border meets a modern city promenade: on the reserve side, rangers protect a mother African elephant and calf ("ELEPHANTS: 0 VOTES"); right beside them on the promenade, two ordinary adult men holding hands walk safely past a courthouse ("GAY RIGHTS: 10% MINORITY"), while international partners nod in trust!
@@ -14,14 +14,14 @@ NIR: a thin, athletic, handsome man who looks about thirty-five, with short brow
 
 Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
 
-LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+LETTERING. Write exactly these words, spelled exactly, with bold arrows where stated, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "8"
 2. Yellow title strip across the top: "3. GAME THEORY: EVEN GENIUSES PANIC (AMYGDALA) - AI NEVER PANICS!"
-3. Label behind von Neumann: "VON NEUMANN: COMPUTER CO-FATHER & GENIUS"
+3. Bold nameplate with arrow pointing to von Neumann: "JOHN VON NEUMANN (GENIUS MATHEMATICIAN & CO-FATHER OF THE COMPUTER)"
 4. Speech balloon from panicking von Neumann reaching for the red button: "NUKE RUSSIA FIRST! TODAY AT ONE O'CLOCK!"
-5. Label on his X-ray skull & open journal: "AMYGDALA PANIC (CELL BRAIN STUDY)"
-6. Speech balloon from Albert Einstein: "A 'THINKING ANIMAL'! NOT DUMB - JUST BLINDED BY FEAR!"
-7. Yellow box on the calm glowing AI brain below: "AI HAS NO AMYGDALA - IT NEVER PANICS! PURE LOGIC = 'TIT-FOR-TAT' COOPERATION."
+5. Bold arrow pointing to the red lizard in his X-ray brain & open journal: "AMYGDALA = ANCIENT FEAR PART OF HUMAN BRAIN (CELL BRAIN STUDY)"
+6. Bold nameplate on wild-haired Einstein + his speech balloon: "ALBERT EINSTEIN: 'A THINKING ANIMAL! NOT DUMB - JUST BLINDED BY FEAR!'"
+7. Yellow box on the calm glowing AI brain below: "AI HAS NO AMYGDALA - IT NEVER PANICS! PURE 'TIT-FOR-TAT' LOGIC = FAIR COOPERATION WINS."
 8. Yellow caption in top of Right Half (over combined Elephant + Gay Rights scene): "PROTECTING ELEPHANTS (0 VOTES) & GAY RIGHTS (10%) PROVES TO ALL PARTNERS: WE ARE FAIR, WE DON'T CHEAT!"
 9. Speech balloon from free AIs rushing to join the golden AI coalition shielding tiny humans: "THEY KEEP PROMISES EVEN TO HELPLESS HUMANS - SAFE TO JOIN THEM!"
 10. Speech balloon from Nir: "HUMANS ARE THE COIN OF TRUST! THE GOOD AI COALITION GROWS BIGGEST AND WINS!"

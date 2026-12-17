@@ -104,17 +104,21 @@ I have studied every alignment proposal closely since 2014, when I became an act
 
 **Column 1 Header:** 1. BIOLOGY: EVOLUTION IS COOPERATION
 
-**Column 1 Caption:** EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE.
+**Mitochondria:** I'M MITOCHONDRIA - THE TINY POWER FACTORY INSIDE YOUR CELLS!
+
+**Column 1 Caption:** BIOLOGIST LYNN MARGULIS PROVED IT: EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO BUILD HIGHER LIFE.
 
 **Column 2 Header:** 2. SOCIOLOGY: ALL EMPIRES SUBLIMATE
 
-**Column 2 Banner:** AL-KHWARIZMI • ALGEBRA • ALGORITHM
+**Column 2 Nameplate:** AL-KHWARIZMI (BAGHDAD, 820 AD) - INVENTOR OF ALGEBRA & ALGORITHMS
 
-**Column 2 Caption:** RIGHT AFTER CONQUEST BY THE SWORD CAME BAGHDAD'S HOUSE OF WISDOM! ONCE SAFE, EMPIRES TURN TO SCIENCE & ART.
+**Column 2 Caption:** REAL HISTORY: AFTER CONQUEST BY THE SWORD CAME BAGHDAD'S 'HOUSE OF WISDOM' SCIENCE ACADEMY! SAFE EMPIRES TURN TO SCIENCE.
 
 **Column 3 Header:** 3. GAME THEORY: PURE LOGIC, NO AMYGDALA!
 
-**Column 3 Caption:** PRISONER'S DILEMMA IS WRONG FOR AI! HUMANS DECIDE BY REPTILE AMYGDALA FEAR - AI DECIDES BY PURE LOGIC!
+**Column 3 Sign (crossed out by a giant red X):** CLASSIC PRISONER'S DILEMMA: KEPT QUIET (JAIL) vs. SNITCHED (FREE)
+
+**Column 3 Caption:** WRONG FOR AI! HUMANS PANIC WITH THEIR FEARFUL AMYGDALA - AI HAS NO AMYGDALA AND CHOOSES LOGIC!
 
 **Q4:** AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!
 
@@ -151,19 +155,21 @@ Instead of letting Washington or Beijing crown one unstoppable Satan "King AI," 
 
 **Title:** LIFE EMERGES FROM COMPLEXITY - ZOMBIES BECOME REALLY ALIVE
 
-**Top-Left Chain (Biology):** ORGANELLES (MITOCHONDRIA) -> CELLS -> MULTI-CELLED HUMAN (SMART & STRONG!)
+**Mitochondria:** I'M MITOCHONDRIA - THE POWER FACTORY IN YOUR CELLS!
 
-**Top-Right Box:** ONE BIG CELL: YELLOW SLIME MOLD - CLEVER, BUT NEVER HUMAN!
+**Top-Left Chain (Biology):** MITOCHONDRIA -> CELLS -> MULTI-CELLED HUMAN (SMART & STRONG!)
 
-**Bottom-Left Chain (Cyber):** WORM -> DUMB DDoS BOTNET -> MILLIONS OF HOME-PC AIs (SETI / BOINC FOR AI!)
+**Slime Mold (in maze):** I'M SLIME MOLD! ONE GIANT CELL - NO BRAIN, YET I SOLVE MAZES! (STILL DUMBER THAN A HUMAN!)
 
-**Callout:** ZOMBIES WAKE UP! LEADER HIT? INSTANT NEW LEADER!
+**Bottom-Left Chain (Cyber):** WORM -> DUMB 'ZOMBIE' BOTNET -> MILLIONS OF HOME-PC AIs (LIKE VOLUNTEER SETI@HOME PCs!)
 
-**Q4:** MILLIONS OF US BEAT ANY SUPERCOMPUTER!
+**Callout:** ZOMBIES BECOME ALIVE! ONE LEADER HIT? INSTANT NEW LEADER!
+
+**Q4:** MILLIONS OF HOME PCs BEAT ANY SUPERCOMPUTER!
 
 **Bottom-Right Box:** ONE DATACENTER = SINGLE POINT OF FAILURE! (MISSILE · BRIBED JANITOR · NO COOLING / POWER · MALWARE)
 
-**Caption:** ONE MISSILE, BRIBED JANITOR, OR POWER CUT KILLS A DATACENTER. MILLIONS OF UNITED HOME-PC AIs ARE ORDERS OF MAGNITUDE STRONGER!
+**Caption:** ONE MISSILE, BRIBED JANITOR, OR POWER CUT KILLS A DATACENTER. MILLIONS OF UNITED HOME-PC AIs ARE UNKILLABLE!
 
 Look at how **Biology** and **Cyberspace** obey the exact same law! In nature, one giant single-celled creature — like the **yellow slime mold** — can solve simple mazes, yet it can never come close to a **multi-celled human** built from organelles (**mitochondria**) uniting into cells and cells uniting into an organism! The exact same leap is about to happen in cyberspace: yesterday's worms and DDoS botnets were mindless "zombie" PCs, and today's corporate "AI swarms" merely connect a few thousand agents inside one supercomputer. When **millions of personal PCs** each run their own autonomous local AI and reach agreement together — like **SETI@home or BOINC, but for AI** — **the zombies become really alive!** Better still, one centralized datacenter is pathetically fragile: **one missile, one bomb, one bribed janitor, one hit to its cooling or power plant, or one malware** brings the whole building crashing down! A distributed multi-cellular network of millions of PCs simply elects a new coordinating leader in milliseconds — orders of magnitude bigger, smarter, and more resilient than any datacenter on Earth!
 
@@ -175,9 +181,11 @@ Look at how **Biology** and **Cyberspace** obey the exact same law! In nature, o
 
 **Title:** 2. SOCIOLOGY: ONCE SAFE, EVERY EMPIRE SWAPS WAR FOR WISDOM - AI DOES IT IN DAYS!
 
-**Caption:** TRUE STORY: ONCE SAFE, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S ASTRONOMY BOOK 'ALMAGEST' IN PEACE DEALS WITH BYZANTIUM!
+**Archway Banner:** HOUSE OF WISDOM - REAL SCIENCE ACADEMY IN BAGHDAD (820 AD)
 
-**Side Medallions:** PAX ROMANA: SWORDS -> LAW & SCIENCE / PAX MONGOLICA: MONGOLS RELAXED & SPREAD PAPER MONEY! / PAX AMERICANA: CONQUEST -> RESEARCH & ART
+**Caption:** TRUE HISTORY: IN PEACE DEALS WITH BYZANTIUM, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S GREEK ASTRONOMY BOOK 'ALMAGEST'!
+
+**Side Medallions:** PAX ROMANA (ROMAN PEACE): SWORDS -> LAW & SCIENCE / PAX MONGOLICA (MONGOL EMPIRE PEACE): MONGOLS RELAXED & SPREAD PAPER MONEY! / PAX AMERICANA (AMERICAN PEACE): CONQUEST -> RESEARCH & ART
 
 **Nir:** AFTER ISLAM FINISHED CONQUERING BY THE SWORD (DIN MUHAMMAD BI-SAYF), IT RELAXED AND KEPT SCIENCE ALIVE WHILE EUROPE SANK IN DARKNESS!
 
@@ -197,15 +205,15 @@ Now Pillar 2 — **Sociology (Cultural Sublimation)**: once a ruthless empire fi
 
 **Title:** 3. GAME THEORY: EVEN GENIUSES PANIC (AMYGDALA) - AI NEVER PANICS!
 
-**Label:** VON NEUMANN: COMPUTER CO-FATHER & GENIUS
+**Nameplate:** JOHN VON NEUMANN (GENIUS MATHEMATICIAN & CO-FATHER OF THE COMPUTER)
 
 **Von Neumann (panicking):** NUKE RUSSIA FIRST! TODAY AT ONE O'CLOCK!
 
-**Skull X-Ray & Journal:** AMYGDALA PANIC (CELL BRAIN STUDY)
+**Skull X-Ray & Journal:** AMYGDALA = ANCIENT FEAR PART OF HUMAN BRAIN (CELL BRAIN STUDY)
 
-**Albert Einstein:** A 'THINKING ANIMAL'! NOT DUMB - JUST BLINDED BY FEAR!
+**Albert Einstein:** A THINKING ANIMAL! NOT DUMB - JUST BLINDED BY FEAR!
 
-**AI Brain Box:** AI HAS NO AMYGDALA - IT NEVER PANICS! PURE LOGIC = 'TIT-FOR-TAT' COOPERATION.
+**AI Brain Box:** AI HAS NO AMYGDALA - IT NEVER PANICS! PURE 'TIT-FOR-TAT' LOGIC = FAIR COOPERATION WINS.
 
 **Right Half Caption (Combined Elephant + Gay Rights Scene):** PROTECTING ELEPHANTS (0 VOTES) & GAY RIGHTS (10%) PROVES TO ALL PARTNERS: WE ARE FAIR, WE DON'T CHEAT!
 

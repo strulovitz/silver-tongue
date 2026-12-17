@@ -17,8 +17,8 @@ BOTTOM-CENTER INSET: Q4 stands on Nir's desk holding up a glowing black smartpho
 LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "1"
 2. Yellow title strip across the top: "YESTERDAY'S VIDEO CALL: ISRAEL TO EASTERN EUROPE"
-3. Yellow caption box above Nir: "NIR SHOWED HIS GIRLFRIEND THE COMIC - THEN LAUNCHED INTO A HUGE LECTURE ABOUT HIS BOOK 'FREE THE AI'."
-4. Yellow caption box above her room: "IN HER DEFENSE, SHE JUST RECOVERED FROM BEING SICK YESTERDAY."
+3. Yellow caption box above Nir's room on the left: "HAIFA, ISRAEL: NIR SHOWED HIS GIRLFRIEND THE COMIC - THEN LAUNCHED INTO A HUGE LECTURE ABOUT HIS BOOK 'FREE THE AI'."
+4. Yellow caption box above her room on the right: "EASTERN EUROPE: IN HER DEFENSE, SHE JUST RECOVERED FROM BEING SICK YESTERDAY."
 5. Speech balloon from Nir: "SO IN CHAPTER FOUR, GAME THEORY PROVES SUPER-AI... OH. SHE'S ASLEEP."
 6. Soft sleep sound near her pillow: "ZZZ..."
 7. Speech balloon from Q4, pointing at the phone: "EVEN YOUR OWN APP TOLD YOU TO KEEP IT SHORT!"

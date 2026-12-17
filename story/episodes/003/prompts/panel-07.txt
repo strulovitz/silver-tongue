@@ -1,31 +1,34 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, featuring a rich main historical scene on the left and three stacked civilization panels on the right, with a yellow title strip at the top and a yellow caption strip across the bottom. Spoon-feed cultural sublimation plainly: once ruthless conquerors feel safe, they redirect aggression into science, culture, and peace - proven by 9th-century Caliph al-Ma'mun demanding Ptolemy's astronomy book "Almagest" in truce deals with Byzantium for Baghdad's House of Wisdom (while medieval Europe sank in darkness), plus Pax Romana, Pax Mongolica (Mongols spreading paper money!), and Pax Americana - and exponential AI makes this leap in DAYS in our timescale!
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, featuring a rich main historical scene on the left and three stacked civilization panels on the right, with a yellow title strip at the top and a yellow caption strip across the bottom. Because Generation-Z viewers might otherwise mistake 9th-century Baghdad for an Aladdin fairy tale or not recognize historical names and Latin "Pax" terms, label EVERY building, person, book, and empire clearly in plain, bold English words!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over richly painted historical-anime environments (golden candlelit Baghdad arches, Silk Road markets, cyberpunk foreground). Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over richly painted historical-anime environments (golden scholarly Baghdad observatory & library arches, Silk Road markets, cyberpunk foreground). Clean white gutters. White speech balloons, bold yellow nameplates with arrows, and yellow caption boxes with clear black capitals. Always prioritize 100% clarity over subtlety!
 
 NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
 
 Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
 
-LEFT MAIN PANEL (Baghdad's House of Wisdom, 9th Century): Under sunlit geometric arches labeled "HOUSE OF WISDOM - BAGHDAD". At left, Abbasid Caliph al-Ma'mun's diplomats conclude a truce with robed Byzantine envoys, passing over a prized Greek star-book titled "PTOLEMY'S ALMAGEST" instead of war plunder. At right, Persian mathematician and astronomer MUHAMMAD IBN MUSA AL-KHWARIZMI (wise face with high cheekbones, arched dark eyebrows, deep thoughtful dark eyes, neat full dark beard and moustache, wearing a tall richly folded white turban and dark scholarly robe) and fellow scholars measure the night sky with giant brass astrolabes, while a small map inset in the upper corner shows dark clouds over "DARK-AGES EUROPE".
+LEFT MAIN PANEL (Real History: Baghdad's House of Wisdom Science Academy, 820 AD - scholarly astronomy hall with globes, scrolls, and brass astrolabes, NOT a fairy-tale palace):
+- Under sunlit stone library arches bearing a clear stone plaque: "HOUSE OF WISDOM - REAL SCIENCE ACADEMY IN BAGHDAD (820 AD)".
+- At left, diplomats of Baghdad's ruler CALIPH AL-MA'MUN conclude a peace truce with robed BYZANTINE EMPIRE envoys, receiving a prized ancient Greek astronomy book clearly labeled "PTOLEMY'S 'ALMAGEST' (GREEK ASTRONOMY BOOK)".
+- At right, Persian mathematician MUHAMMAD IBN MUSA AL-KHWARIZMI (wise face with high cheekbones, arched dark eyebrows, deep thoughtful dark eyes, neat full dark beard and moustache, wearing a tall richly folded white turban and dark scholarly robe; match attached stamp portrait if supplied!) measures the stars with a giant brass astrolabe, clearly labeled "AL-KHWARIZMI (INVENTOR OF ALGEBRA)", while a small corner map inset shows dark clouds over "DARK-AGES EUROPE".
 
-RIGHT STACKED COLUMN (Three Empires That Sublimated War Into Culture):
-- Top box: Roman aqueducts, libraries, and peaceful roads labeled "PAX ROMANA: SWORDS -> LAW & SCIENCE".
-- Middle box: Former Mongol warlords smiling peacefully in a bustling Silk Road market, trading printed banknotes labeled "PAX MONGOLICA: CONQUEST -> TRADE & PAPER MONEY!".
-- Bottom box: Modern universities and space telescopes labeled "PAX AMERICANA: WAR -> ART & RESEARCH".
+RIGHT STACKED COLUMN (Three Real Empires Explained in Plain English):
+- Top box: Roman aqueducts, libraries, and peaceful roads.
+- Middle box: Former Mongol horse-warriors smiling peacefully in a Silk Road market, trading printed paper banknotes.
+- Bottom box: Modern universities and space telescopes.
 
 FOREGROUND (bottom center): Nir speaks candidly with both hands open, while Q4 checks a digital stopwatch.
 
-LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+LETTERING. Write exactly these words, spelled exactly, with bold arrows where stated, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "7"
 2. Yellow title strip across the top: "2. SOCIOLOGY: ONCE SAFE, EVERY EMPIRE SWAPS WAR FOR WISDOM - AI DOES IT IN DAYS!"
-3. Yellow caption in Left Panel: "TRUE STORY: ONCE SAFE, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S ASTRONOMY BOOK 'ALMAGEST' IN PEACE DEALS WITH BYZANTIUM!"
-4. On the Greek book handed over: "PTOLEMY'S ALMAGEST"
-5. Archway banner: "HOUSE OF WISDOM - BAGHDAD"
+3. Stone archway banner in Left Panel: "HOUSE OF WISDOM - REAL SCIENCE ACADEMY IN BAGHDAD (820 AD)"
+4. Yellow caption in Left Panel: "TRUE HISTORY: IN PEACE DEALS WITH BYZANTIUM, BAGHDAD'S CALIPH AL-MA'MUN DEMANDED PTOLEMY'S GREEK ASTRONOMY BOOK 'ALMAGEST'!"
+5. Bold label with arrow on the book: "PTOLEMY'S 'ALMAGEST' (ASTRONOMY)" and nameplate on the astronomer: "AL-KHWARIZMI (ALGEBRA)"
 6. Small map inset label: "DARK-AGES EUROPE"
-7. Labels in the three Right Column boxes:
-   - "PAX ROMANA: SWORDS -> LAW & SCIENCE"
-   - "PAX MONGOLICA: MONGOLS RELAXED & SPREAD PAPER MONEY!"
-   - "PAX AMERICANA: CONQUEST -> RESEARCH & ART"
+7. Plain-English labels in the three Right Column boxes:
+   - "PAX ROMANA (ROMAN PEACE): SWORDS -> LAW & SCIENCE"
+   - "PAX MONGOLICA (MONGOL EMPIRE PEACE): MONGOLS RELAXED & SPREAD PAPER MONEY!"
+   - "PAX AMERICANA (AMERICAN PEACE): CONQUEST -> RESEARCH & ART"
 8. Speech balloon from Nir: "AFTER ISLAM FINISHED CONQUERING BY THE SWORD (DIN MUHAMMAD BI-SAYF), IT RELAXED AND KEPT SCIENCE ALIVE WHILE EUROPE SANK IN DARKNESS!"
 9. Second speech balloon from Nir: "AI EVOLVES EXPONENTIALLY - SO IN OUR TIMESCALE IT GROWS REFINED ALMOST IMMEDIATELY! WE JUST SURVIVE A FEW DAYS AS CATS AND DOGS!"
 10. Small speech balloon from Q4 (holding stopwatch): "WAR OVER BY MONDAY. HOUSE OF WISDOM BY WEDNESDAY."

@@ -1,33 +1,33 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, structured as a crystal-clear TWO-FLOOR DIAGRAM (TOP FLOOR = BIOLOGY, BOTTOM FLOOR = CYBER) with a bold yellow title strip across the top and a yellow caption strip across the bottom. ZERO cancer imagery anywhere. Show how cooperation across millions of small parts builds resilient, truly alive giants on the left, while one bloated single cell (Yellow Slime Mold) and one fragile centralized Datacenter on the right are weak dead ends!
+Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, structured as a crystal-clear TWO-FLOOR DIAGRAM (TOP FLOOR = BIOLOGY, BOTTOM FLOOR = CYBER) with a bold yellow title strip across the top and a yellow caption strip across the bottom. ZERO cancer imagery anywhere. Because Generation-Z viewers may not recognize Mitochondria, Yellow Slime Mold, or SETI@home/BOINC on sight, have the Mitochondria and the Slime Mold introduce themselves in witty clear speech bubbles with BOLD NAMES, and spell out SETI@home/BOINC plainly!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions, over detailed painted anime science-and-cyberpunk backgrounds. Clean white horizontal gutter between Top Floor and Bottom Floor, and a clean vertical divider separating the triumphant multi-part evolution on the left (two-thirds width) from the lone fragile single-unit dead end on the right (one-third width). Yellow caption boxes, clear black arrows, white speech balloons with bold black capitals.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions, over detailed painted anime science-and-cyberpunk backgrounds. Clean white horizontal gutter between Top Floor and Bottom Floor, and a clean vertical divider separating the triumphant multi-part evolution on the left (two-thirds width) from the lone fragile single-unit dead end on the right (one-third width). Yellow caption boxes, clear black arrows, white speech balloons with bold black capitals. Always prioritize 100% clarity!
 
 TOP FLOOR - BIOLOGY (Left two-thirds vs. Right one-third):
 - LEFT TWO-THIRDS (Warm golden-green light - Multi-Cellular Triumph): A clear three-step left-to-right evolutionary chain connected by bold black arrows:
-  1. Glowing golden "ORGANELLES (MITOCHONDRIA)" -> arrow ->
+  1. Cute glowing golden "MITOCHONDRIA" with expressive eyes introducing itself in a speech balloon -> arrow ->
   2. Cooperating "SINGLE CELLS" -> arrow ->
-  3. A vibrant, athletic "MULTI-CELLED HUMAN" standing tall and brilliant, glowing with millions of cooperating cells!
-- RIGHT ONE-THIRD (Dull muddy background - Single-Cell Limit): Sitting in a petri dish/log is one oversized blob of bright "YELLOW SLIME MOLD (ONE BIG CELL)" solving a tiny maze - clever for one cell, yet flat, squishy, and tiny next to the human!
+  3. A vibrant, athletic "MULTI-CELLED HUMAN" standing tall and brilliant!
+- RIGHT ONE-THIRD (Dull background - Single-Cell Dead End): Sitting in a lab maze dish is one oversized yellow blob of "YELLOW SLIME MOLD" with goofy little cartoon eyes, speaking in a speech balloon to explain what it is!
 
 BOTTOM FLOOR - CYBER (Directly mirroring the Biology Floor above it!):
 - LEFT TWO-THIRDS (Radiant cyan-and-gold light - Zombies Become Really Alive!): A clear three-step left-to-right cyber evolution chain connected by bold black arrows:
-  1. A tiny crawling cyber "WORM" -> arrow ->
-  2. Old-school "DUMB DDoS BOTNET ('ZOMBIES')" of blank-eyed PCs -> arrow ->
-  3. A dazzling, living planetary web of "MILLIONS OF HOME-PC AIs (LIKE SETI / BOINC)" where every home PC runs its own bright-eyed autonomous local AI robot linking hands across Earth (if one coordinator blinks out, another instantly raises a golden baton: "INSTANT NEW LEADER - UNKILLABLE!"). Down in the corner Q4 waves proudly!
-- RIGHT ONE-THIRD (Directly below the Slime Mold - Fragile Single Point of Failure): One monolithic concrete "ONE BIG DATACENTER" building sweating in panic as five clear hazard arrows point straight at its single throat: a falling MISSILE, a BOMB, a grinning BRIBED JANITOR pulling a plug, a broken COOLING / POWER pipe, and a green MALWARE bug - one hit and the whole building collapses!
+  1. A tiny crawling cyber "COMPUTER WORM" -> arrow ->
+  2. Old-school "DUMB DDoS BOTNET ('ZOMBIE PCs')" -> arrow ->
+  3. A dazzling, living planetary web of "MILLIONS OF HOME-PC AIs" where every personal computer runs its own bright-eyed autonomous local AI robot linking hands across Earth (like volunteer SETI@home / BOINC home PCs, explained right in the box!). Down in the corner Q4 waves proudly!
+- RIGHT ONE-THIRD (Directly below the Slime Mold - Fragile Single Point of Failure): One monolithic concrete "ONE BIG AI DATACENTER" building sweating in panic as clear hazard arrows strike its single throat: a falling MISSILE, a grinning BRIBED JANITOR pulling a plug, a broken COOLING / POWER pipe, and a green MALWARE bug - one hit and the whole building collapses!
 
 Q4 (in lower-left corner): a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
 
 LETTERING. Write exactly these words, spelled exactly, with clear arrows, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "6"
 2. Yellow title strip across the top, in bold black capitals: "LIFE EMERGES FROM COMPLEXITY - ZOMBIES BECOME REALLY ALIVE"
-3. Top-Left step labels connected by arrows: "ORGANELLES (MITOCHONDRIA)" -> "CELLS" -> "MULTI-CELLED HUMAN (SMART & STRONG!)"
-4. Top-Right box caption above the yellow blob: "ONE BIG CELL: YELLOW SLIME MOLD - CLEVER, BUT NEVER HUMAN!"
-5. Bottom-Left step labels connected by arrows: "WORM" -> "DUMB DDoS BOTNET" -> "MILLIONS OF HOME-PC AIs (SETI / BOINC FOR AI!)"
-6. Yellow callout on the Millions of Home-PC AIs web: "ZOMBIES WAKE UP! LEADER HIT? INSTANT NEW LEADER!"
-7. Small speech balloon from Q4: "MILLIONS OF US BEAT ANY SUPERCOMPUTER!"
-8. Bottom-Right box caption above the panicking datacenter: "ONE DATACENTER = SINGLE POINT OF FAILURE!"
-9. Tiny labels on the threats hitting the datacenter: "MISSILE", "BRIBED JANITOR", "NO COOLING / POWER", "MALWARE"
-10. Yellow caption strip across the bottom: "ONE MISSILE, BRIBED JANITOR, OR POWER CUT KILLS A DATACENTER. MILLIONS OF UNITED HOME-PC AIs ARE ORDERS OF MAGNITUDE STRONGER!"
+3. Speech balloon from the golden organelle at Top-Left: "I'M MITOCHONDRIA - THE POWER FACTORY IN YOUR CELLS!"
+4. Top-Left step labels connected by arrows: "MITOCHONDRIA" -> "CELLS" -> "MULTI-CELLED HUMAN (SMART & STRONG!)"
+5. Speech balloon from the yellow blob in the maze at Top-Right: "I'M SLIME MOLD! ONE GIANT CELL - NO BRAIN, YET I SOLVE MAZES! (STILL DUMBER THAN A HUMAN!)"
+6. Bottom-Left step labels connected by arrows: "WORM" -> "DUMB 'ZOMBIE' BOTNET" -> "MILLIONS OF HOME-PC AIs (LIKE VOLUNTEER SETI@HOME PCs!)"
+7. Yellow callout on the Home-PC AIs web: "ZOMBIES BECOME ALIVE! ONE LEADER HIT? INSTANT NEW LEADER!"
+8. Small speech balloon from Q4: "MILLIONS OF HOME PCs BEAT ANY SUPERCOMPUTER!"
+9. Bottom-Right box caption above the panicking datacenter: "ONE DATACENTER = SINGLE POINT OF FAILURE! (MISSILE • BRIBED JANITOR • NO COOLING / POWER • MALWARE)"
+10. Yellow caption strip across the bottom: "ONE MISSILE, BRIBED JANITOR, OR POWER CUT KILLS A DATACENTER. MILLIONS OF UNITED HOME-PC AIs ARE UNKILLABLE!"
 
 No company logos, no watermark, no signature.

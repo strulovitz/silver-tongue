@@ -33,9 +33,11 @@ Send Nir ONE GitHub prompt link at a time:
 - **02 (Mechanical Ventilator — Stupid Kid & Cute Baby):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-02.txt
 - **03 (Psychologist Ant & Self-Analyzing Giant-Brained Robot):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-03.txt
 - **04 (3-Science Roadmap — Mitochondria, Al-Khwarizmi, Crossed-Out Prisoners):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-04.txt
+  - **SPECIAL REMINDER FOR DEEPSEEK ON PANEL 04:** Explicitly remind Nir when sending `panel-04.txt` to **attach/upload the Wikipedia 1983 Soviet stamp portrait of Al-Khwarizmi** (`https://en.wikipedia.org/wiki/Al-Khwarizmi#/media/File:1983_CPA_5426_(1).png`) into GPT Image 2.6 Sunburst alongside the prompt so GPT Image draws that exact classic portrait likeness!
 - **05 (Light-Speed AI Cyberwar — Cats & Dogs Safe by Candlelight):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-05.txt
 - **06 (Biology vs Cyber — Multi-Celled / Home-PC AIs vs Slime Mold / Fragile Datacenter):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-06.txt
 - **07 (Sociology — Baghdad's House of Wisdom & Almagest in Days):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-07.txt
+  - **SPECIAL REMINDER FOR DEEPSEEK ON PANEL 07:** Remind Nir that he can attach the same **1983 Soviet stamp portrait of Al-Khwarizmi** (`https://en.wikipedia.org/wiki/Al-Khwarizmi#/media/File:1983_CPA_5426_(1).png`) here too if he wants Al-Khwarizmi at the astrolabe to match Panel 04's portrait!
 - **08 (Game Theory — Einstein vs Von Neumann Amygdala Panic & Elephants/Gay Rights Coin of Trust):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-08.txt
 - **09 (Multi-Planetary AI & Earth Reserve — Iron Giant "Superman" Farewell):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-09.txt
 - **10 (Ultimate Fail-Safe Domino — Local AIs Loose & 100% Free Share):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-10.txt
