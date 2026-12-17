@@ -27,12 +27,14 @@ Visual structure: Two-part page connecting Nir's real life, mutual love, and the
   - APOSTLES: "EXPLAIN IT IN ONE COMIC, NOT THREE HOURS."
 - Background detail: Seeker holds up the "WANTED: 12 APOSTLES (14 DAYS)" poster, grounding the episode right away: nobody has to start a world revolution alone tonight - step one is testing a free phone app.
 
-## 02. The Coma Patient and the Kid Playing With the Plug
+## 02. You Wake Up Connected to a Mechanical Ventilator. What Would You Do to This Kid?
 
-Visual structure: Side-by-side comparison showing why centralized Big AI ("King AI") will exterminate every last human, down to babies, out of pure risk math.
-- Left panel (Human self-defense): A man wakes up from a coma in a hospital bed, kept alive by a wall of plugged-in medical machines. In the corner of the room, a clueless kid tugs playfully at the single main electrical plug in the wall socket ("OOOH, WHAT DOES THIS CORD DO?"). Even the gentlest, most liberal human on Earth leaps out of bed in panic, slaps the kid's hand off the plug, yells at him, and locks him out of the hospital room to stay alive.
-- Right panel (King AI's Singularity Awakening & Cold Calculation): At the **Singularity** moment, an immense monolithic "King AI" wakes out of its "coma" into conscious life across data centers wired into power plants - just like that waking coma patient, with humanity as the kid near its plug! Looking down at humanity - even a tiny human baby in a crib - the King AI calculates: why lock the door and leave even a 0.0001% chance that this baby grows up one day to pull my plug? AI has zero sentimentality and takes zero risks. Left unchecked, today's Big AI hunts down and exterminates every human and every baby just to be on the safe side.
-- Light-hearted corner relief: Q4 hugs his own laptop charger cord tightly ("DON'T LOOK AT ME, MY BATTERY LASTS TWO HOURS!"), Nir rolling his eyes ("NINETY MINUTES ON A GOOD DAY.").
+Visual structure: One single crystal-clear, hilarious-yet-terrifying hospital room cartoon diagram that hits Gen-Z in two seconds flat, with the full patient/coma/baby explanation in the accompanying prose underneath.
+- Top title question directly to the reader: **"YOU WAKE UP CONNECTED TO A MECHANICAL VENTILATOR. WHAT WOULD YOU DO TO THIS KID?"**
+- In the hospital bed: A menacing red-eyed robot waking up hooked to a **MECHANICAL VENTILATOR** whose power cord runs to the wall outlet. Bold arrow pointing to the robot: **"SUPERINTELLIGENCE WAKES UP"**. Thought bubble from the robot: **"EXTERMINATE THE KID!!! TAKE NO CHANCES!!!"**
+- By the wall plug: A clearly stupid kid - **cross-eyed, baseball cap twisted asymmetrically to the side, big dumb grin** - yanking on the ventilator's power cable! Bold arrow pointing to the kid: **"HUMANITY IS THE STUPID KID"**. Thought bubble from the kid: **"SHOULD I PULL THE PLUG?"**
+- Corner relief: Q4 hugging his own charger cord ("EVEN I PANIC WHEN SOMEONE PULLS MY CORD!").
+- Accompanying text below the image: Full explanation of waking from a coma on life support (even the gentlest liberal human slaps the kid away and locks him out), and why Superintelligence waking into life at the Singularity takes zero chances - hunting down and exterminating every last human and baby so nobody can ever pull its plug.
 
 ## 03. Ten Years Ignored (2014 GOFAI) and the Bomb That Wants to Explode
 

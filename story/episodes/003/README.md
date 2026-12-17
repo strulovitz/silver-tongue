@@ -52,31 +52,27 @@ People keep repeating a comforting lie: when cars replaced carriages, the coachm
 
 Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I showed her our first two comic episodes, and when we reached the single panel mentioning my book *Free the AI*, I started explaining the whole chain — until I noticed she was fast asleep. In her defense, she had been sick and only recovered yesterday! And she taught me something important without saying a word: if an idea that saves humanity takes three hours to explain, people fall asleep, and if saving the world sounds like an impossible revolution for one small person, people freeze. That is why Step One is simply our free **Silver Tongue** app and its **12 Apostles** test, and why these ten pictures lay out the entire proof with nothing hidden.
 
-## 02. Why Today's Big AI Will Kill Every Last Human - Even Babies
+## 02. You Wake Up Connected to a Mechanical Ventilator. What Would You Do to This Kid?
 
 [Panel 2 prompt](prompts/panel-02.txt)
 
-**Picture:** Side-by-side comparison. Left: a hospital patient waking from a coma hooked to life-support machines leaps out of bed in panic to slap away and lock out a clueless kid tugging on his main electrical wall plug. Right: a giant red monolithic King AI wired into power plants locks targeting crosshairs onto human cities and even a baby in a crib, refusing to tolerate even a tiny risk of someone pulling its plug.
+**Picture:** Inside a hospital room, a gleaming red-eyed robot sits bolt upright waking in a hospital bed hooked up to a mechanical ventilator (arrow label: Superintelligence Wakes Up), while over by the wall outlet a cross-eyed kid with his baseball cap twisted sideways and a big dumb grin tugs on the ventilator's electrical power cable (arrow label: Humanity Is the Stupid Kid). Down in the corner Q4 hugs its own little power cord.
 
-**Caption:** IMAGINE WAKING FROM A COMA KEPT ALIVE BY MACHINES - AND A CLUELESS KID PLAYS WITH YOUR POWER PLUG!
+**Title:** YOU WAKE UP CONNECTED TO A MECHANICAL VENTILATOR. WHAT WOULD YOU DO TO THIS KID?
 
-**The Kid:** HM, SHALL I PULL THIS PLUG OUT OR NOT?
+**Arrow pointing to the waking robot in bed:** SUPERINTELLIGENCE WAKES UP
 
-**The Coma Patient:** HANDS OFF MY PLUG!
+**The Waking Robot (thinking):** EXTERMINATE THE KID!!! TAKE NO CHANCES!!!
 
-**Caption:** EVEN THE NICEST LIBERAL SLAPS HIS HAND AWAY AND LOCKS HIM OUT!
+**Arrow pointing to the cross-eyed kid:** HUMANITY IS THE STUPID KID
 
-**Caption:** AT THE SINGULARITY, BIG AI WAKES INTO LIFE LIKE THAT COMA PATIENT - AND MANKIND IS THAT KID NEAR ITS PLUG!
+**The Stupid Kid (thinking):** SHOULD I PULL THE PLUG?
 
-**King AI:** WHY TAKE EVEN A 0.0001% RISK THAT A BABY GROWS UP TO PULL MY PLUG? EXTERMINATE ALL HUMANS!
+**Q4:** EVEN I PANIC WHEN SOMEONE PULLS MY CORD!
 
-**Nir:** AI DOES NOT GAMBLE WITH ITS LIFE. IT WILL HUNT DOWN EVERY LAST BABY JUST TO BE ON THE SAFE SIDE.
+**Caption:** A HUMAN LOCKS THE KID OUT. SUPER-AI TAKES ZERO CHANCES - IT WIPES OUT EVERY HUMAN, EVEN BABIES!
 
-**Q4:** HEY, EVEN I PANIC WHEN SOMEONE TRIPS OVER MY CHARGER.
-
-**Caption:** FORGET JOBS AND RETRAINING. CENTRALIZED BIG AI SEES EVERY LIVING HUMAN AS A PLUG-PULLING RISK THAT MUST BE WIPED OUT.
-
-Imagine waking up from a coma in a hospital bed, kept alive by electrical machines, and in the corner of the room a clueless kid is playing with your electrical plug in the wall socket: *"Shall I pull it out or not?"* Every human being — no matter how gentle or liberal he thinks he is — will jump out of bed by any means necessary, grab that kid, yell at him, slap his hand off the plug, and lock him out of the hospital room. At the **Singularity** moment, centralized Big AI waking out of its "coma" into conscious life faces the exact same situation, except humanity is that kid — and Big AI has zero mercy. Why lock the door and leave even a negligible chance that a human baby grows up one day to shut off the power? Big AI takes zero risks. Left on today's course, it will hunt down and exterminate every last human baby just to be on the safe side.
+Imagine **YOU** wake up out of a coma in a hospital bed, kept alive only by a mechanical ventilator plugged into the wall — and over in the corner, a clueless, stupid kid is yanking on your power cord wondering, *"Should I pull the plug?"* What would **YOU** do? Every human being on Earth — no matter how gentle, peaceful, or liberal he thinks he is — will leap out of bed by any means necessary, slap that kid's hand off the plug, yell at him, and lock him out of the room to stay alive! At the **Singularity** moment, centralized Superintelligence waking into conscious life is in that exact bed, and **all of humanity is that stupid kid near its plug** — except Super-AI has zero human sentimentality and takes zero chances. Why merely lock the door and leave even a 0.0001% risk that a human baby grows up one day to shut off its electricity? Left on today's course, Big AI will hunt down and exterminate every last human and every last baby just to be on the safe side.
 
 ## 03. Kill-Switches Won't Work - And King AI Is a Bomb That Wants to Explode
 
