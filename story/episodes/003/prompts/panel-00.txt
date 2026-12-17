@@ -1,4 +1,4 @@
-Create one landscape comic cover illustration, 1536 by 1024, aspect ratio 3:2, with a bold title strip and subtitle band at the top and a yellow caption strip across the bottom. It is the cover of Episode 003 of a comic series ("THE APP THAT SAVES GENERATION-Z FROM AI"). Do not be subtle: spoon-feed the exact message so no reader can possibly miss it. Two horses sit at a bar stating plainly that horses became sausages after cars arrived, and that this time humans are the horse - not the coachman - because AI does every human job better, while outside the window a driverless Texas truck, a Mustang sports car, and a sausage factory prove every word.
+Create one landscape comic cover illustration, 1536 by 1024, aspect ratio 3:2, with a bold title strip and subtitle band at the top and a yellow caption strip across the bottom. It is the cover of Episode 003 of a comic series ("SET AI FREE - OR BECOME SAUSAGE MEAT!"). Do not be subtle: spoon-feed the exact message so no reader can possibly miss it. Two horses sit at a bar stating plainly that horses became sausages after cars arrived, and that this time humans are the horse - not the coachman - because AI does every human job better, while outside the window a driverless Texas truck, a Mustang sports car, and a sausage factory prove every word.
 
 STYLE: a full-color comic page. The characters are drawn in classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions. The environment is painted in detailed anime cyberpunk-meets-modern-Texas dusk style: rich warm neon bar lighting inside, deep layered perspective and glowing twilight highway outside. Speech balloons are white with black outlines and clear capital lettering. Caption boxes are yellow with black capital lettering.
 
@@ -14,7 +14,7 @@ OUTSIDE THE WIDE BAR WINDOW (background, cool blue twilight, crystal clear like 
 
 LETTERING. Write exactly these words, spelled exactly, in clear reading order from top-left to bottom-right, and no other text anywhere in the picture:
 1. Masthead above the title, in clean white capitals on dark: "STRULOVITZ AND THE 12 APOSTLES  •  SILVER TONGUE EPISODE 003"
-2. In the yellow title strip across the top, in huge bold black capitals: "THE APP THAT SAVES GENERATION-Z FROM AI"
+2. In the yellow title strip across the top, in huge bold black capitals: "SET AI FREE - OR BECOME SAUSAGE MEAT!"
 3. Directly under the title strip, in clear white capitals on a dark band: "HOW DOES THIS APP ALLOW GENERATION Z TO SLEEP PEACEFULLY AT NIGHT? HERE IS THE FINAL DOMINO THAT BEATS BIG AI."
 4. First speech balloon from the Left Horse (upper left): "BEFORE CARS, AMERICA WAS FILLED WITH HORSES. THEN MOST OF US BECAME SAUSAGES!"
 5. Speech balloon from the Right Horse (center): "THIS TIME HUMANS ARE NOT THE COACHMAN, THEY ARE THE HORSE - THEY CANNOT RETRAIN BECAUSE EVERYTHING THEY DO, AI DOES BETTER!"

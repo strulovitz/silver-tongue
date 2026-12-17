@@ -1,4 +1,4 @@
-# The App That Saves Generation-Z From AI
+# Set AI Free - Or Become Sausage Meat!
 
 **Silver Tongue · Strulovitz and the 12 Apostles · Episode 003 · December 17, 2026**
 
@@ -8,7 +8,7 @@ Based on the free book *Free the AI: How to Survive the Superintelligence Revolu
 
 [Master plan](plan.md) · [Overview comic](https://www.strulovitz.org/mod/page/view.php?id=61) · [Episode 002](https://www.strulovitz.org/mod/page/view.php?id=62)
 
-## 00. The App That Saves Generation-Z From AI
+## 00. Set AI Free - Or Become Sausage Meat!
 
 [Cover prompt](prompts/panel-00.txt)
 

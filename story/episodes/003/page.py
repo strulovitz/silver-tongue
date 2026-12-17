@@ -13,7 +13,7 @@ import re
 ROOT = Path(__file__).resolve().parent
 IMAGES = Path.home() / "strulovitz-website/attract-mode/public/images/silver-tongue"
 IMAGE_URL = "https://www.strulovitz.org/am/images/silver-tongue"
-TITLE = "THE APP THAT SAVES GENERATION-Z FROM AI"
+TITLE = "SET AI FREE - OR BECOME SAUSAGE MEAT!"
 SUBTITLE = "How does this app allow Generation Z to sleep peacefully at night? Here is the final domino that beats Big AI."
 
 

@@ -19,7 +19,7 @@ For each chosen PNG from Nir:
 - Copy byte-identical public file to `~/strulovitz-website/attract-mode/public/images/silver-tongue/btn-01-ass.png`, `btn-02-income.png`, `btn-03-life.png` and verify `sha256sum`.
 - Once Episode 003's Moodle page exists (see Job 2 below, `php story/episodes/003/publish.php` prints its `id=NN`), insert the exact 3-column HTML `<table>` from `story/front-page-three-buttons-plan.md` into `~/strulovitz-website/attract-mode/pages/front-template.html` (replacing `EP003_ID` with `NN`), run `php /home/nir/strulovitz-website/attract-mode/line/moodle/build-three-styles.php` and `php /home/nir/strulovitz-website/attract-mode/line/moodle/verify-after-handover.php` (after checking `https://www.strulovitz.org/hosted-by` == `deb-server`), verify live SHA-256, and push ONLY changed files by exact name!
 
-## Job 2 — Episode 003 ("The App That Saves Generation-Z From AI") — 12 Pictures (`00` to `11`)
+## Job 2 — Episode 003 ("Set AI Free - Or Become Sausage Meat!") — 12 Pictures (`00` to `11`)
 
 Script: [story/episodes/003/README.md](story/episodes/003/README.md) · Builder: `story/episodes/003/page.py` · Publisher: `story/episodes/003/publish.php`
 

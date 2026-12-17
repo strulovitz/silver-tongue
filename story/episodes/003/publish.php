@@ -12,7 +12,7 @@ require_once $CFG->dirroot . '/course/lib.php';
 require_once $CFG->dirroot . '/mod/page/lib.php';
 \core\session\manager::set_user(get_admin());
 
-$name = 'Silver Tongue - Episode 003: The App That Saves Generation-Z From AI';
+$name = 'Silver Tongue - Episode 003: Set AI Free - Or Become Sausage Meat!';
 $idnumber = 'silver-tongue-003';
 
 $overviewid = $DB->get_field('page', 'id', ['course' => SITEID, 'name' => 'Silver Tongue - The Overview Comic'], MUST_EXIST);
