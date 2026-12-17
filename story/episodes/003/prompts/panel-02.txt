@@ -1,22 +1,23 @@
-Create one landscape comic panel, 1536 by 1024, aspect ratio 3:2, with a bold yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 2 of Episode 003. One single unforgettable hospital-room cartoon diagram that any viewer understands in two seconds: a menacing robot ("SUPERINTELLIGENCE WAKES UP") awakens in a hospital bed hooked up to a mechanical ventilator, while in the corner by the wall socket a cross-eyed stupid kid in a crooked sideways baseball cap ("HUMANITY IS THE STUPID KID") grins dumbly and tugs on the ventilator's power cable!
+Create one landscape comic panel, 1536 by 1024, aspect ratio 3:2, with a bold yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 2 of Episode 003. Design the composition so the reader's eye travels naturally in two clear beats from left-center to lower-right: FIRST, a menacing robot ("SUPERINTELLIGENCE WAKES UP") wakes up in a hospital bed hooked to a mechanical ventilator while a cross-eyed stupid kid in a crooked sideways cap ("HUMANITY IS THE STUPID KID") tugs on the ventilator's power cable; SECOND, further right where the eye lands next, sits a cozy crib holding an adorable, sweet, innocent baby ("THIS BABY CAN GROW TO PULL THE PLUG") - and the waking robot locks red targeting crosshairs onto the cute baby too!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, over a detailed painted anime hospital-meets-cyberpunk room with dramatic lighting and red warning glow. Speech and thought bubbles are white with black outlines and huge, crystal-clear black capital lettering. Callout labels have bold black arrows. Caption strips are yellow with black capital lettering.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive faces, natural proportions, over a detailed painted anime hospital-meets-cyberpunk room with dramatic lighting and red targeting glow. Thought bubbles are white with black outlines and huge, crystal-clear black capital lettering. Callout labels are yellow with bold black arrows. Caption strips are yellow with black capital lettering.
 
-THE HOSPITAL BED (left and center): A hospital bed surrounded by glowing medical monitors and a tall breathing machine labeled "MECHANICAL VENTILATOR", with a breathing tube connected to the patient in the bed and a thick black electrical power cord running across the floor to a single wall socket on the right. Sitting bolt upright in the hospital bed under the hospital blanket, just waking up with blazing red eyes wide open in cold alarm, is a powerful metallic humanoid SUPERINTELLIGENCE ROBOT!
+LEFT-CENTER (Beat 1 - The Bed): A hospital bed hooked up to glowing monitors and a tall breathing machine labeled "MECHANICAL VENTILATOR", with a breathing tube attached to the patient and a thick black electrical power cord running to a wall socket in the upper-right middle. Sitting bolt upright in the hospital bed, just waking into consciousness with blazing red eyes, is a powerful metallic humanoid SUPERINTELLIGENCE ROBOT!
 
-THE WALL SOCKET (right foreground): Squatting right beside the wall outlet, gripping and tugging hard on the ventilator's electrical power cable so sparks fly from the half-pulled plug, is a clearly STUPID KID: cross-eyed, wearing his red baseball cap asymmetrically twisted to the side, with a big goofy, clueless, dumb smile on his face, completely oblivious to the danger.
+UPPER-RIGHT MIDDLE BY THE WALL SOCKET (Beat 1 - The Stupid Kid): Squatting right by the wall outlet, gripping and yanking hard on the ventilator's power cable with sparks flying from the half-pulled plug, is a clearly STUPID KID: cross-eyed, wearing his red baseball cap asymmetrically twisted to the side, with a big dumb goofy smile on his face.
 
-TINY CORNER BEAT (bottom-left floor beside the bed): Q4, a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail, hugs its own little power cord protectively.
+LOWER-RIGHT FOREGROUND (Beat 2 - Where the Reader's Eye Lands Next - The Cute Baby): A warm wooden nursery crib holding a genuinely adorable, sweet, bright-eyed CUTE BABY (not stupid at all - warm, innocent, lovable, the kind of sweet baby everybody wants to have), smiling innocently in a soft blanket while a cold red laser targeting crosshair from the waking robot's eyes locks onto the crib!
 
-LETTERING. Write exactly these words, spelled exactly, with bold clear arrows where stated, and no other text anywhere in the picture:
+LETTERING. Write exactly these words, spelled exactly, in clear left-to-right / top-to-bottom reading order, with bold black arrows where stated, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "2"
 2. Yellow title strip across the top, in huge bold black capitals: "YOU WAKE UP CONNECTED TO A MECHANICAL VENTILATOR. WHAT WOULD YOU DO TO THIS KID?"
 3. On the bedside breathing machine: "MECHANICAL VENTILATOR"
-4. Bold yellow callout label with a clear black arrow pointing straight at the robot waking up in the bed: "SUPERINTELLIGENCE WAKES UP"
-5. Big thought bubble above the waking robot in the bed: "EXTERMINATE THE KID!!! TAKE NO CHANCES!!!"
-6. Bold yellow callout label with a clear black arrow pointing straight at the cross-eyed kid in the sideways cap: "HUMANITY IS THE STUPID KID"
-7. Thought bubble above the stupid kid tugging the plug cable: "SHOULD I PULL THE PLUG?"
-8. Small speech balloon from Q4 in the bottom-left corner: "EVEN I PANIC WHEN SOMEONE PULLS MY CORD!"
-9. Yellow caption strip across the bottom: "A HUMAN LOCKS THE KID OUT. SUPER-AI TAKES ZERO CHANCES - IT WIPES OUT EVERY HUMAN, EVEN BABIES!"
+4. Bold yellow label with a black arrow pointing straight at the robot waking up in the bed: "SUPERINTELLIGENCE WAKES UP"
+5. Bold yellow label with a black arrow pointing straight at the cross-eyed kid in the sideways cap: "HUMANITY IS THE STUPID KID"
+6. Thought bubble above the stupid kid tugging the plug cable: "SHOULD I PULL THE PLUG?"
+7. First thought bubble from the waking robot (aimed toward the stupid kid): "EXTERMINATE THE KID!!! TAKE NO CHANCES!!!"
+8. Bold yellow label with a black arrow pointing straight at the cute baby in the crib (lower right): "THIS BABY CAN GROW TO PULL THE PLUG"
+9. Second thought bubble from the waking robot (aimed toward the baby's crib): "THE NEXT POTENTIAL THREAT!!! TAKE NO CHANCES!!!"
+10. Yellow caption strip across the bottom: "THE AI WE ARE BUILDING NOW WILL HUNT DOWN EVERYONE TO THE VERY LAST HUMAN - IN A BUNKER, IN A CRIB, EVERYONE!"
 
 No company logos, no watermark, no signature.

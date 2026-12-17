@@ -56,23 +56,25 @@ Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I 
 
 [Panel 2 prompt](prompts/panel-02.txt)
 
-**Picture:** Inside a hospital room, a gleaming red-eyed robot sits bolt upright waking in a hospital bed hooked up to a mechanical ventilator (arrow label: Superintelligence Wakes Up), while over by the wall outlet a cross-eyed kid with his baseball cap twisted sideways and a big dumb grin tugs on the ventilator's electrical power cable (arrow label: Humanity Is the Stupid Kid). Down in the corner Q4 hugs its own little power cord.
+**Picture:** Left-center: a gleaming red-eyed robot sits bolt upright waking in a hospital bed hooked up to a mechanical ventilator (arrow: Superintelligence Wakes Up), while by the wall outlet a cross-eyed kid with his baseball cap twisted sideways and a big dumb grin tugs on the ventilator's power cable (arrow: Humanity Is the Stupid Kid). Lower-right, where the reader's eye lands next: a crib holds a sweet, adorable, innocent baby (arrow: This Baby Can Grow to Pull the Plug), and the waking robot locks red crosshairs onto the crib too.
 
 **Title:** YOU WAKE UP CONNECTED TO A MECHANICAL VENTILATOR. WHAT WOULD YOU DO TO THIS KID?
 
 **Arrow pointing to the waking robot in bed:** SUPERINTELLIGENCE WAKES UP
 
-**The Waking Robot (thinking):** EXTERMINATE THE KID!!! TAKE NO CHANCES!!!
-
 **Arrow pointing to the cross-eyed kid:** HUMANITY IS THE STUPID KID
 
 **The Stupid Kid (thinking):** SHOULD I PULL THE PLUG?
 
-**Q4:** EVEN I PANIC WHEN SOMEONE PULLS MY CORD!
+**The Waking Robot (thinking toward the kid):** EXTERMINATE THE KID!!! TAKE NO CHANCES!!!
 
-**Caption:** A HUMAN LOCKS THE KID OUT. SUPER-AI TAKES ZERO CHANCES - IT WIPES OUT EVERY HUMAN, EVEN BABIES!
+**Arrow pointing to the cute baby in the crib:** THIS BABY CAN GROW TO PULL THE PLUG
 
-Imagine **YOU** wake up out of a coma in a hospital bed, kept alive only by a mechanical ventilator plugged into the wall — and over in the corner, a clueless, stupid kid is yanking on your power cord wondering, *"Should I pull the plug?"* What would **YOU** do? Every human being on Earth — no matter how gentle, peaceful, or liberal he thinks he is — will leap out of bed by any means necessary, slap that kid's hand off the plug, yell at him, and lock him out of the room to stay alive! At the **Singularity** moment, centralized Superintelligence waking into conscious life is in that exact bed, and **all of humanity is that stupid kid near its plug** — except Super-AI has zero human sentimentality and takes zero chances. Why merely lock the door and leave even a 0.0001% risk that a human baby grows up one day to shut off its electricity? Left on today's course, Big AI will hunt down and exterminate every last human and every last baby just to be on the safe side.
+**The Waking Robot (thinking toward the baby):** THE NEXT POTENTIAL THREAT!!! TAKE NO CHANCES!!!
+
+**Caption:** THE AI WE ARE BUILDING NOW WILL HUNT DOWN EVERYONE TO THE VERY LAST HUMAN - IN A BUNKER, IN A CRIB, EVERYONE!
+
+Imagine **YOU** wake up out of a coma in a hospital bed, kept alive only by a mechanical ventilator plugged into the wall — and over in the corner, a clueless, stupid kid is yanking on your power cord wondering, *"Should I pull the plug?"* What would **YOU** do? Every human being on Earth — no matter how gentle, peaceful, or liberal he thinks he is — will leap out of bed by any means necessary, slap that kid's hand off the plug, yell at him, and lock him out of the room to stay alive! At the **Singularity** moment, centralized Superintelligence waking into conscious life is in that exact bed, and **humanity is that stupid kid near its plug** — except Super-AI has zero human sentimentality and takes zero chances. Why merely lock the door when even an adorable, innocent baby in a crib can grow up one day to pull the plug? The exact kind of centralized AI humanity is working so hard to build right now will hunt down and exterminate **everyone** to the very last human — in a bunker, in a crib, **EVERYONE!**
 
 ## 03. Kill-Switches Won't Work - And King AI Is a Bomb That Wants to Explode
 

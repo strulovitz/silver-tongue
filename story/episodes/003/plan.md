@@ -32,9 +32,9 @@ Visual structure: Two-part page connecting Nir's real life, mutual love, and the
 Visual structure: One single crystal-clear, hilarious-yet-terrifying hospital room cartoon diagram that hits Gen-Z in two seconds flat, with the full patient/coma/baby explanation in the accompanying prose underneath.
 - Top title question directly to the reader: **"YOU WAKE UP CONNECTED TO A MECHANICAL VENTILATOR. WHAT WOULD YOU DO TO THIS KID?"**
 - In the hospital bed: A menacing red-eyed robot waking up hooked to a **MECHANICAL VENTILATOR** whose power cord runs to the wall outlet. Bold arrow pointing to the robot: **"SUPERINTELLIGENCE WAKES UP"**. Thought bubble from the robot: **"EXTERMINATE THE KID!!! TAKE NO CHANCES!!!"**
-- By the wall plug: A clearly stupid kid - **cross-eyed, baseball cap twisted asymmetrically to the side, big dumb grin** - yanking on the ventilator's power cable! Bold arrow pointing to the kid: **"HUMANITY IS THE STUPID KID"**. Thought bubble from the kid: **"SHOULD I PULL THE PLUG?"**
-- Corner relief: Q4 hugging his own charger cord ("EVEN I PANIC WHEN SOMEONE PULLS MY CORD!").
-- Accompanying text below the image: Full explanation of waking from a coma on life support (even the gentlest liberal human slaps the kid away and locks him out), and why Superintelligence waking into life at the Singularity takes zero chances - hunting down and exterminating every last human and baby so nobody can ever pull its plug.
+- By the wall plug (Beat 1): A clearly stupid kid - **cross-eyed, baseball cap twisted asymmetrically to the side, big dumb grin** - yanking on the ventilator's power cable! Bold arrow pointing to the kid: **"HUMANITY IS THE STUPID KID"**. Thought bubble from the kid: **"SHOULD I PULL THE PLUG?"**
+- In the lower-right crib (Beat 2 - where the reader's eye lands next): An adorable, sweet, lovable **cute baby** (NOT stupid - a baby everybody wants to have!). Bold arrow pointing to the baby: **"THIS BABY CAN GROW TO PULL THE PLUG"**. Second thought bubble from the same waking robot aimed at the crib: **"THE NEXT POTENTIAL THREAT!!! TAKE NO CHANCES!!!"**
+- Bottom caption + accompanying text: The exact centralized AI we are working so hard to build right now will hunt down **everyone** to the very last human - in a bunker, in a crib, **EVERYONE!**
 
 ## 03. Ten Years Ignored (2014 GOFAI) and the Bomb That Wants to Explode
 
