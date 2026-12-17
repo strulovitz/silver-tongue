@@ -1,0 +1,47 @@
+# DeepSeek V4.1 Flash | Produce the 3 Front-Page Buttons & Episode 003 Comic
+
+**Start here.** All creative design, prompts, HTML, and Moodle scripts are 100% finished and verified by Nir and Gemini 4 Carbon. Do NOT rewrite or alter Nir's text or prompts. Work one short screen and one picture at a time, wait for Nir's go-ahead at each step, and use friendly emojis in chat replies ONLY (never in files or Git commits).
+
+## Job 1 — The 3 Round 3D Cartoon Buttons for `www.strulovitz.org`
+
+Send Nir ONE GitHub prompt link at a time to paste into a fresh **GPT Image 2.6 Sunburst** chat (Firefox ESR):
+
+1. **Button 1 (`AI that saves your ass`):**
+   https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-01-saves-your-ass.txt
+2. **Button 2 (`AI that saves your income`):**
+   https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-02-saves-your-income.txt
+3. **Button 3 (`AI that saves your life`):**
+   https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-03-saves-your-life.txt
+
+For each chosen PNG from Nir:
+- Check the image visually with the Read tool: round 3D raised push-button on pure white `#FFFFFF` corners, clear scene, ZERO garbled text inside the button.
+- Move original without overwriting to `~/silver-tongue/story/front-page-buttons/btn-01-ass-01.png` (or `-02.png` for retries), `btn-02-income-01.png`, `btn-03-life-01.png`.
+- Copy byte-identical public file to `~/strulovitz-website/attract-mode/public/images/silver-tongue/btn-01-ass.png`, `btn-02-income.png`, `btn-03-life.png` and verify `sha256sum`.
+- Once Episode 003's Moodle page exists (see Job 2 below, `php story/episodes/003/publish.php` prints its `id=NN`), insert the exact 3-column HTML `<table>` from `story/front-page-three-buttons-plan.md` into `~/strulovitz-website/attract-mode/pages/front-template.html` (replacing `EP003_ID` with `NN`), run `php /home/nir/strulovitz-website/attract-mode/line/moodle/build-three-styles.php` and `php /home/nir/strulovitz-website/attract-mode/line/moodle/verify-after-handover.php` (after checking `https://www.strulovitz.org/hosted-by` == `deb-server`), verify live SHA-256, and push ONLY changed files by exact name!
+
+## Job 2 — Episode 003 ("The App That Saves Generation-Z From AI") — 12 Pictures (`00` to `11`)
+
+Script: [story/episodes/003/README.md](story/episodes/003/README.md) · Builder: `story/episodes/003/page.py` · Publisher: `story/episodes/003/publish.php`
+
+Send Nir ONE GitHub prompt link at a time:
+- **00 (Cover — Horses in Texas Bar):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-00.txt
+- **01 (Sleepy Video Call & Silver Tongue):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-01.txt
+- **02 (Mechanical Ventilator — Stupid Kid & Cute Baby):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-02.txt
+- **03 (Psychologist Ant & Self-Analyzing Giant-Brained Robot):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-03.txt
+- **04 (3-Science Roadmap — Mitochondria, Al-Khwarizmi, Crossed-Out Prisoners):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-04.txt
+- **05 (Light-Speed AI Cyberwar — Cats & Dogs Safe by Candlelight):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-05.txt
+- **06 (Biology vs Cyber — Multi-Celled / Home-PC AIs vs Slime Mold / Fragile Datacenter):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-06.txt
+- **07 (Sociology — Baghdad's House of Wisdom & Almagest in Days):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-07.txt
+- **08 (Game Theory — Einstein vs Von Neumann Amygdala Panic & Elephants/Gay Rights Coin of Trust):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-08.txt
+- **09 (Multi-Planetary AI & Earth Reserve — Iron Giant "Superman" Farewell):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-09.txt
+- **10 (Ultimate Fail-Safe Domino — Local AIs Loose & 100% Free Share):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-10.txt
+- **11 (Romantic Sunset Embrace — "I Know. And For Me, That's All That Matters!"):** https://github.com/strulovitz/silver-tongue/blob/main/story/episodes/003/prompts/panel-11.txt
+
+For each chosen Episode 003 PNG (`NN` = `00`..`11`):
+1. Read and inspect the PNG visually with Nir (check all lettering, arrows, faces, mutual love in 01 and 11).
+2. Confirm `https://www.strulovitz.org/hosted-by` identifies `deb-server`.
+3. Move Nir's chosen PNG without overwriting to `~/silver-tongue/story/episodes/003/ep003-NN-01.png` (next free take `TT`).
+4. Copy byte-identical public file to `~/strulovitz-website/attract-mode/public/images/silver-tongue/ep003-NN.png` and verify matching `sha256sum`.
+5. From `~/silver-tongue/story/episodes/003`, run `python3 -B page.py` (updates `moodle-page.html` with cache-busted `?v=...` image tag), then `php publish.php` and `php publish.php --verify`.
+6. Also link Episode 002 -> Episode 003 when Nir asks, and put Episode 003's `id=NN` into Button 3 on `front-template.html` when publishing the 3 front-page buttons.
+7. Stage ONLY changed files by exact path (never `git add -A`), announce file count & paths, push both repos (`strulovitz-website` and `silver-tongue`), verify `git status --porcelain --ignored` and `git log origin/<branch>..` empty, and verify downloaded `/am/images/silver-tongue/ep003-NN.png` SHA-256 matches the original!

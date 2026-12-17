@@ -1,6 +1,7 @@
 # Silver Tongue | Current state
 
-**Production: [DeepSeek studio handoff](../DAILY-STUDIO.md).** Interview complete. Episode 002 is Moodle page 62, linked from overview 61. Follow the handoff and the latest verified output, one item at a time.
+**TODAY'S PRODUCTION (17 Dec 2026): [Episode 003 & 3 Front-Page Buttons DeepSeek Handoff](../DAILY-STUDIO-EP003.md)** (and [Episode 002 studio handoff](../DAILY-STUDIO.md)).
+- All 3 front-page 3D button prompts (`story/front-page-buttons/`), exact 3-across HTML table (`story/front-page-three-buttons-plan.md`), all 12 Episode 003 prompts (`story/episodes/003/prompts/panel-00.txt`..`panel-11.txt`), script (`story/episodes/003/README.md`), HTML builder (`story/episodes/003/page.py`), and Moodle publisher (`story/episodes/003/publish.php`) are complete and verified on GitHub. Follow `DAILY-STUDIO-EP003.md` one picture at a time with Nir.
 
 ## 17 December 2026, 02:00 — Suno music experiments complete; continue tomorrow
 

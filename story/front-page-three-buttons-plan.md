@@ -1,40 +1,68 @@
-# WWW.STRULOVITZ.ORG FRONT PAGE - THREE COMIC EPISODE BUTTONS PLAN (LATER, AFTER EPISODE 003)
+# WWW.STRULOVITZ.ORG FRONT PAGE - THREE COMIC EPISODE BUTTONS PLAN
 
-Saved on December 17, 2026 at Nir's instruction so nothing is lost if the terminal closes.
-Status: SAVED FOR LATER. Do NOT modify the live front page until Episode 003 is ready and Nir says go.
+Saved on December 17, 2026 at Nir's instruction.
 
-## 1. Purpose and Story Arc Across the Whole Website
+## 1. Prompts Ready to Paste Into GPT Image 2.6 Sunburst (1:1 Square, Zero Text Inside)
 
-- Problem solved: Right now the top hero image on `www.strulovitz.org` is great, but a visitor has no idea that there are THREE comic episodes.
-- Why sharp phrasing with ZERO project names matters: Generation Z is numb to generic "AI helps you in life" talk, AND a first-time visitor does NOT know names like "Silver Tongue", "The Hive", or "Free the AI" yet — unfamiliar project names on buttons only distract the reader!
-- Single overarching heading centered above all 3 buttons:
-  **`Fight fire with fire - fight AI with AI`**
-- The 3 buttons side by side in one horizontal row (no project names on the labels):
-  1. **`AI that saves your ass`**
-  2. **`AI that saves your income`**
-  3. **`AI that saves your life`**
+1. **`AI that saves your ass`** (Cool-Blue 3D Button — Q4 whispering into earpiece):
+   `story/front-page-buttons/button-01-saves-your-ass.txt`
+   https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-01-saves-your-ass.txt
+2. **`AI that saves your income`** (Honey-Gold 3D Button — Worker-Bee PC robot + gold coins while you sleep):
+   `story/front-page-buttons/button-02-saves-your-income.txt`
+   https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-02-saves-your-income.txt
+3. **`AI that saves your life`** (Emerald-and-Gold 3D Button — Golden AI hands shielding Earth):
+   `story/front-page-buttons/button-03-saves-your-life.txt`
+   https://github.com/strulovitz/silver-tongue/blob/main/story/front-page-buttons/button-03-saves-your-life.txt
 
-## 2. Exact Visual & Technical Layout
+## 2. File Storage Locations Once Nir Chooses Each PNG
 
-- **Location:** On the main page of `www.strulovitz.org` (`attract-mode/pages/front-template.html`), directly below the Silver Tongue hero image (keep the hero image unchanged).
-- **Heading above the row:** `Fight fire with fire - fight AI with AI`
-- **Shape and Art of Each Button:**
-  - Square button area containing a **round 3D cartoon push-button** that unmistakably looks pressable (raised 3D rim, cartoon bevel/highlight/drop-shadow).
-  - Inside the round face of each button is a clear, vivid comic drawing representing that specific episode:
-    1. *Saves your ass* (e.g., glowing smartphone whispering the winning line in a tense room/date with Q4 peeking from the bag).
-    2. *Saves your income* (e.g., golden honeycomb of home PCs / Worker Bees dropping coins into a jar while you sleep).
-    3. *Saves your life* (e.g., friendly coalition of free AIs shielding Earth / Gen-Z while starships rise).
-  - **Caption placement:** Directly below each round button, centered, crisp, and readable on both phones and PCs (NO project names):
-    - Button 1: `AI that saves your ass`
-    - Button 2: `AI that saves your income`
-    - Button 3: `AI that saves your life`
-- **Strict Horizontal Row Rule (All Screens & Zoom Levels):**
-  - All 3 buttons MUST remain in **one single horizontal row of equal width and equal importance** on EVERY device (smartphone, tablet, PC) and at EVERY screen width or zoom level — never collapsing into a vertical stack on mobile.
-  - Implementation: an invisible borderless 3-column HTML table (`<table role="presentation" style="width:100%; table-layout:fixed; border-collapse:collapse; border:0;"><tr><td style="width:33.33%; text-align:center; vertical-align:top; padding:4px;">...`) so Bootstrap/Moodle mobile breakpoints never break the 3-across row.
+- Save Nir's chosen originals in `~/silver-tongue/story/front-page-buttons/`:
+  - `btn-01-ass-01.png`
+  - `btn-02-income-01.png`
+  - `btn-03-life-01.png`
+- Copy byte-identical public files into `~/strulovitz-website/attract-mode/public/images/silver-tongue/`:
+  - `btn-01-ass.png` -> served at `https://www.strulovitz.org/am/images/silver-tongue/btn-01-ass.png`
+  - `btn-02-income.png` -> served at `https://www.strulovitz.org/am/images/silver-tongue/btn-02-income.png`
+  - `btn-03-life.png` -> served at `https://www.strulovitz.org/am/images/silver-tongue/btn-03-life.png`
 
-## 3. Target Episode Links (Confirm With Nir Before Publishing)
+## 3. Exact Unbreakable 3-Across HTML Block for `attract-mode/pages/front-template.html`
 
-- Button 1 (`AI that saves your ass`) -> Episode 002 (`https://www.strulovitz.org/mod/page/view.php?id=62`)
-- Button 2 (`AI that saves your income`) -> Episode 001 (`https://www.strulovitz.org/mod/page/view.php?id=61`)
-- Button 3 (`AI that saves your life`) -> Episode 003 (`https://www.strulovitz.org/mod/page/view.php?id=NN`, once created)
-  *(Double-check with Nir whether Button 1 and Button 2 point to 62 and 61 or 61 and 62 before pushing live.)*
+Insert directly BELOW `<p><a href="SILVER_TONGUE_URL">Read the whole story in one comic.</a></p>` and ABOVE `<!-- SCENE 01 - THE HERO - P01 -->` (keeping `SILVER_TONGUE_HERO` and `SILVER_TONGUE_URL` intact above it so `verify-after-handover.php` passes all checks!):
+
+```html
+<!-- THREE COMIC EPISODE BUTTONS - ALWAYS 3 ACROSS ON EVERY PHONE AND PC -->
+<div dir="ltr" lang="en" class="my-4" style="text-align:center">
+<h3 class="fw-bold mb-3" style="color:#24507a">Fight fire with fire - fight AI with AI</h3>
+<table role="presentation" style="width:100%;max-width:48rem;margin:0 auto;table-layout:fixed;border-collapse:collapse;border:0">
+<tr>
+<td style="width:33.333%;padding:4px 6px;vertical-align:top;text-align:center;border:0">
+<a href="https://www.strulovitz.org/mod/page/view.php?id=62" style="text-decoration:none;color:inherit;display:block">
+<img src="https://www.strulovitz.org/am/images/silver-tongue/btn-01-ass.png" alt="AI that saves your ass" style="width:100%;max-width:220px;height:auto;display:block;margin:0 auto">
+<div class="fw-bold mt-2" style="font-size:clamp(0.82rem,2.6vw,1.15rem);line-height:1.25">AI that saves your ass</div>
+</a>
+</td>
+<td style="width:33.333%;padding:4px 6px;vertical-align:top;text-align:center;border:0">
+<a href="SILVER_TONGUE_URL" style="text-decoration:none;color:inherit;display:block">
+<img src="https://www.strulovitz.org/am/images/silver-tongue/btn-02-income.png" alt="AI that saves your income" style="width:100%;max-width:220px;height:auto;display:block;margin:0 auto">
+<div class="fw-bold mt-2" style="font-size:clamp(0.82rem,2.6vw,1.15rem);line-height:1.25">AI that saves your income</div>
+</a>
+</td>
+<td style="width:33.333%;padding:4px 6px;vertical-align:top;text-align:center;border:0">
+<a href="https://www.strulovitz.org/mod/page/view.php?id=EP003_ID" style="text-decoration:none;color:inherit;display:block">
+<img src="https://www.strulovitz.org/am/images/silver-tongue/btn-03-life.png" alt="AI that saves your life" style="width:100%;max-width:220px;height:auto;display:block;margin:0 auto">
+<div class="fw-bold mt-2" style="font-size:clamp(0.82rem,2.6vw,1.15rem);line-height:1.25">AI that saves your life</div>
+</a>
+</td>
+</tr>
+</table>
+</div>
+```
+
+*(Replace `EP003_ID` with the actual Moodle `cm->id` printed by `php ~/silver-tongue/story/episodes/003/publish.php` once Episode 003's Moodle page is created! Confirm with Nir whether Button 1 = id 62 and Button 2 = SILVER_TONGUE_URL id 61 before publishing.)*
+
+## 4. Rebuild & Verify Commands on Serving Laptop (`deb-server`)
+
+1. Check `curl -s https://www.strulovitz.org/hosted-by` prints `deb-server`.
+2. Run `php /home/nir/strulovitz-website/attract-mode/line/moodle/build-three-styles.php`.
+3. Run `php /home/nir/strulovitz-website/attract-mode/line/moodle/verify-after-handover.php` (must print `All hand-over checks passed on this PC.`).
+4. Verify guest HTTP 200 and byte-identical SHA-256 on all 3 button PNG URLs, then commit & push ONLY the changed files by exact path to `strulovitz-website` and `silver-tongue`.
