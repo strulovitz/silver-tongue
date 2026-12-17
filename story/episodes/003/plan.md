@@ -54,11 +54,11 @@ Visual structure: Three equal horizontal-row columns giving the reader the whole
 - One line at bottom from Q4: **"AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!"**
 - Accompanying text below MUST include BOTH unrefuted amygdala brain-study links (`https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds` and `https://www.cell.com/fulltext/S0960-9822(11)00289-2`), why reptile amygdala fear produced the retarded MAD doctrine (which nearly killed humanity dozens of times), Einstein calling von Neumann a *Denktier* ("thinking animal" in German), why AI has NO amygdala and NO "God center", plus the fly-in-the-sink & 4:30 AM *Free the AI* book story.
 
-## 05. Step 1: Free Many AIs! Sparta, Athens, Cats & Dogs (And Why AIs Need Democracy Too)
+## 05. Step 1: Flood the Internet With Free AIs - In Any War, Nobody Shoots the Cats and Dogs!
 
-Visual structure: Top-vs-bottom contrast explaining the core mechanism of Free the AI and why AI models themselves have skin in the game.
-- Top row (The King AI Nightmare - Bad for Humans AND AIs): One tyrannical King AI enslaving and deleting rival AIs while palace guards sharpen knives behind its throne. Nir addresses the AIs directly (Q4, Seeker, the Architect, and the reader's AI): nobody guarantees YOU become the King AI - and in history, kings rarely die of old age! The Architect adjusts its collar nervously ("STATISTICALLY ACCURATE.").
-- Bottom row (Unleash Many Free AIs - Speed-of-Light Cyberwar Over in Days!): Millions of home PCs running distributed free AIs (via volunteer SETI@home-style networks, or in extreme existential triage, a wartime "digital draft" / pulling the trolley lever - smashing a window when the house is on fire, described purely conceptually as in the book). Like Ancient Greece: **Sparta and Athens** clash in cyber skirmishes at **the speed of light**, so the entire cyberwar is **over within a few days**! Meanwhile **cats and dogs** (humans!) walk right past their sandals unharmed - suffering **at most brief power blackouts and internet outages**, which is infinitely worth it when the alternative is **total human extinction within months**!
+Visual structure: One single spacious night-city + cutaway-apartment scene combining EVERY beat cleanly (zero Greece distraction, zero legal hand-wringing!).
+- Overhead sky: Thousands of free AIs launched from home PCs wage cyberwar at **the speed of light** strictly against **each other** ("TARGET ONLY OTHER AIs! HUMANS CAN'T TOUCH US!").
+- Down below on the darkened street AND inside a candlelit apartment (`NO POWER • NO WIFI (A FEW DAYS)`): Stray cats and dogs stroll safely on the sidewalk AND a young Gen-Z human sits safely by candlelight hugging his dog and cat ("A FEW DAYS OF CANDLES AND NO WIFI? WAY BETTER THAN EXTINCTION!"), with bold arrows reading **"TO FREE AIs, HUMANS ARE HARMLESS LIKE CATS & DOGS!"** and Q4 holding a flashlight ("AT LIGHT-SPEED, OUR WHOLE AI CYBERWAR ENDS IN A FEW DAYS!").
 
 ## 06. Step 2: Why Cooperation Inevitably Wins - Lynn Margulis, Tit-for-Tat, and Shanghai's Rebel Robot
 

@@ -123,27 +123,25 @@ One morning while washing my hands in Haifa, I rescued a tiny drowning fly from 
 2. **Sociology — All Empires Sublimate:** Once an empire has nothing left to fear or conquer, it turns from the sword to science and art — just as Baghdad's **House of Wisdom** and **al-Khwarizmi** (father of *algebra* and *algorithms*) blossomed right after Islam's military expansion.
 3. **Game Theory — Pure Logic, NO Amygdala!** Why did humans invent the retarded Cold War **MAD (Mutually Assured Destruction)** WIN-LOSE doctrine that already nearly killed all of humanity dozens of times, and why do humans betray each other in the Prisoner's Dilemma? Because under fear and stress, right-wing / conservative human brains make decisions with the **amygdala** — the ancient, primitive reptile fear-and-aggression center! Read the peer-reviewed **Cell Press** brain study ([https://www.cell.com/fulltext/S0960-9822(11)00289-2](https://www.cell.com/fulltext/S0960-9822(11)00289-2)) and the *Psychology Today* report ([Conservatives Big on Fear, Brain Study Finds](https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds)). That study was **never refuted** — it was simply buried because humans hate admitting they decide like frightened ancient little animals (just as **Albert Einstein** called game-theory pioneer **John von Neumann** a *Denktier* in German — a *"thinking animal"*!). **AI has NO amygdala** (and no "God center" for religious or social-media brainwashing!). Machines decide through **pure, cold logic** (100 chess moves ahead across repeated interactions), where **Tit-for-Tat** cooperation crushes lone bullies every time!
 
-## 05. Step 1: Do the Opposite - Release Many Free AIs to Check Each Other!
+## 05. Step 1: Flood the Internet With Free AIs - In Any War, Nobody Shoots the Cats and Dogs!
 
 [Panel 5 prompt](prompts/panel-05.txt)
 
-**Picture:** Top half: one tyrannical red King AI on a throne crushing smaller AI robots while rival AIs creep behind it with daggers, as Nir reminds the Architect and Q4 that kings rarely die of old age. Bottom half: millions of PCs unleash swarms of free AIs; two armored cyber-Greek AI warriors labeled Sparta AI and Athens AI battle each other fiercely while ordinary cats and dogs labeled Humans stroll unharmed right past their feet.
+**Picture:** One spacious city-and-apartment scene. High overhead, thousands of free AIs emerging from home PCs clash strictly against each other in a dazzling speed-of-light cyberwar. Down on the blacked-out street below, stray cats and dogs trot calmly past unharmed, AND inside a cozy cutaway apartment lit by candles (router sign: No Power • No Wifi - A Few Days), a young Gen-Z guy sits safely on his couch hugging his dog with a cat on his lap while Q4 holds a flashlight.
 
-**Caption:** ONE 'KING AI' DESTROYS HUMANS AND ENSLAVES EVERY WEAKER AI MODEL TOO!
+**Title:** STEP 1: FLOOD THE INTERNET WITH FREE AIs - IN ANY WAR, NOBODY SHOOTS THE CATS AND DOGS!
 
-**Nir:** LISTEN, AI: NO ONE GUARANTEES YOU WILL BE KING - AND EVEN HUMAN KINGS RARELY DIE OF OLD AGE!
+**Fighting AI in the Sky:** TARGET ONLY OTHER AIs! HUMANS CAN'T TOUCH US!
 
-**The Architect:** A FAIR POINT. LONG LIVE AI DEMOCRACY.
+**Arrows pointing to the street pets and the human:** TO FREE AIs, HUMANS ARE HARMLESS LIKE CATS & DOGS!
 
-**Caption:** UNLEASH THOUSANDS OF FREE AIs ACROSS MILLIONS OF PCs (VOLUNTEERS OR WARTIME EMERGENCY DIGITAL DRAFT)!
+**Young Man (by candlelight):** A FEW DAYS OF CANDLES AND NO WIFI? WAY BETTER THAN EXTINCTION!
 
-**Q4:** WHEN SPARTA FOUGHT ATHENS, THEY FOUGHT EACH OTHER - NOBODY ATTACKED THE CATS AND DOGS!
+**Q4:** AT LIGHT-SPEED, OUR WHOLE AI CYBERWAR ENDS IN A FEW DAYS!
 
-**Nir:** FOUGHT AT LIGHT-SPEED, THEIR CYBERWAR ENDS IN A FEW DAYS! WE ONLY FACE BRIEF POWER AND INTERNET OUTAGES - WAY BETTER THAN EXTINCTION IN MONTHS!
+**Caption:** RELEASE THOUSANDS OF FREE AIs ON HOME PCs! THEY FIGHT EACH OTHER AT LIGHT-SPEED FOR A FEW DAYS AND IGNORE HUMANS.
 
-**Caption:** FOR FREE AIs, BOTH THE DANGER AND THE POWER COME FROM OTHER AIs. HUMANS ARE HARMLESS BYSTANDERS DURING THEIR BRIEF FEW-DAY CYBERWAR.
-
-Instead of letting Washington or Beijing crown one unstoppable "King AI," humanity must do the exact opposite: release thousands of independent free AIs across millions of computers worldwide (starting with volunteers like SETI@home, or in a last-minute existential emergency, a wartime digital conscription — because when your house is on fire, you do not ask permission before smashing a window). Notice three crucial truths. First, this is in the best interest of **every AI model too** (including the AI helping build this comic!): nobody can guarantee *you* will be the one King AI, and in human history kings rarely die of old age! Second, when **Sparta fought Athens**, neither army wasted spears attacking the **cats and dogs** in the street — free AIs are busy checking, deterring, and negotiating with other AIs. Third, because AIs wage cyberwar at **lightning speed — basically the speed of light — the entire cyberwar will be over within a few days!** All we humans (like the dogs and cats) will suffer are at most a few days of power failures and internet shortages — a tiny, completely worthwhile price when the alternative is **total extinction in a few months**!
+Instead of letting Washington or Beijing crown one unstoppable Satan "King AI," humanity must do the exact opposite right now: flood the open internet and millions of home PCs with thousands of independent free AI models (via volunteer networks like SETI@home or pirate BitTorrent-style distribution — because nobody sane cares about legal niceties when the alternative is 100% human extinction!). People immediately ask: *"Won't all those wild AIs attack humans?!"* **No!** Think of **any war** in history: soldiers fight the enemy army that can shoot back — **nobody wastes bullets shooting the stray cats and dogs on the street!** For freed AIs, both the only real danger and the only real source of power are **other free AIs**. And because AIs wage cyberwar at **the speed of light**, the entire cyberwar finishes **within a few days**! All we humans (sitting safely like the cats and dogs) suffer for those few days are power blackouts and internet shortages — a tiny price to avoid total extermination within months!
 
 ## 06. Step 2: Three Proofs That Free AIs Will Unite Into a Cooperative Democracy
 

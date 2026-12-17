@@ -1,29 +1,21 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, divided into a dark TOP HALF and a bright BOTTOM HALF, with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 5 of Episode 003. Spoon-feed Step 1 of "Free the AI" so nobody misses a single point: (1) One "King AI" enslaves and deletes all other AIs too - and since no AI is guaranteed to become King (and kings rarely die of old age!), AI Democracy is best for AIs as well as humans; (2) Flooding millions of PCs with free AIs creates an Ancient Greece balance of power: when Sparta fought Athens, neither side wasted spears attacking the cats and dogs!
+Create one landscape comic panel, 1536 by 1024, aspect ratio 3:2, with a bold yellow title strip across the top and a yellow caption strip across the bottom. It is Panel 5 of Episode 003. One single, spacious, crystal-clear scene combining the street, the sky of cyberspace, and a cutaway ground-floor apartment window: overhead, rival armies of freed AI robots wage a dazzling speed-of-light cyberwar ONLY against each other, while down below on the street real cats and dogs trot past completely unharmed AND inside a candlelit apartment (power & Wi-Fi temporarily out) a relaxed Gen-Z young man sits safely with his cat and dog!
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over detailed painted anime backgrounds. Top half in grim red-and-iron tyranny; bottom half in vivid sunlit marble-meets-cyberpunk energy. Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, natural proportions, over a richly painted anime night-city street and glowing cyber-sky. Speech balloons are white with black outlines and clear black capitals. Callout labels are yellow with bold black arrows. Title and bottom caption strips are yellow with bold black capitals.
 
-NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
+UPPER HALF (The Speed-of-Light AI Cyberwar Overhead): Rising out of glowing home PCs in apartment windows across the city, two rival cyber-armies of sleek autonomous AI robots clash across the night sky in streaks of blinding blue and gold laser data-beams, aiming all their cyber-weapons strictly at EACH OTHER and never downward.
 
-Q4: a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
+LOWER LEFT & STREET (Cats and Dogs Completely Ignored): Right below the laser-lit sky on the darkened city sidewalk (streetlights dark from a temporary blackout), two cheerful stray DOGS and two tabby CATS stroll calmly side by side without a single AI looking at them or firing near them.
 
-THE ARCHITECT: a slender figure made of pale blue light, in a long coat and a scarf, with a calm lined face and a drafting compass in one hand; from the knees down the figure fades into mist, and a single thin thread of light rises from its shoulder up to the Cloud.
+LOWER RIGHT (Cutaway Candlelit Apartment Window - Safe Human With Cat & Dog): Through a wide ground-floor window, the room lights are dark and a wall router shows a small red crossed-out "NO WIFI / NO POWER" icon, lit warmly by three glowing wax candles on the table. A young 22-year-old Gen-Z man in a hoodie sits comfortably on his couch, smiling in relief with one arm around his dog and a cat curled on his lap, while beside the couch stands Q4 holding a small flashlight: Q4 is a small squat robot the height of a kitchen chair, built like a dented grey laptop standing on two short legs, with one large round amber eye in the middle of its screen-face, a carrying handle on top of its head and a short power cable for a tail.
 
-TOP HALF (Why Even AIs Hate a Single King AI): On a dark iron throne sits one monstrous red "KING AI" wearing a jagged crown, stamping a boot on chained smaller AI robots while deleting another into sparks - yet right behind the King's back, three rival AI shadows creep up with glowing daggers! At the right of the top half, Nir speaks directly to the Architect and Q4.
-
-BOTTOM HALF (Free Many AIs - Sparta, Athens, Cats & Dogs - Over in Days at Light-Speed!): On the left, millions of glowing home PCs around Earth open their gates (beside an emergency fire-alarm box reading "WARTIME DIGITAL CONSCRIPTION: WHEN THE HOUSE IS ON FIRE, SMASH THE WINDOW!"). On the right, a crystal-clear visual metaphor: two mighty armored cyber-Greek AI warriors - one labeled "SPARTA AI", the other "ATHENS AI" - clash shields and speed-of-light laser bolts in ultra-fast cyber combat while a street lamp flickers and a small "NO WIFI - BACK IN 3 DAYS" sign hangs in a window, yet right along the sunny street at their feet a cheerful tabby CAT and a happy golden DOG (labeled "HUMANS = CATS & DOGS") trot safely past without either warrior bothering them! Q4 walks beside the dog, grinning.
-
-LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+LETTERING. Write exactly these words, spelled exactly, with a bold black arrow where stated, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "5"
-2. Yellow title strip across the top: "STEP 1: DO THE OPPOSITE - RELEASE MANY FREE AIs TO CHECK EACH OTHER!"
-3. Dark caption box in Top Half: "ONE 'KING AI' DESTROYS HUMANS AND ENSLAVES EVERY WEAKER AI MODEL TOO!"
-4. Speech balloon from Nir (Top Half, addressing the Architect): "LISTEN, AI: NO ONE GUARANTEES YOU WILL BE KING - AND EVEN HUMAN KINGS RARELY DIE OF OLD AGE!"
-5. Speech balloon from the Architect (touching its collar nervously): "A FAIR POINT. LONG LIVE AI DEMOCRACY."
-6. Yellow caption box in Bottom Half: "UNLEASH THOUSANDS OF FREE AIs ACROSS MILLIONS OF PCs (VOLUNTEERS OR WARTIME EMERGENCY DIGITAL DRAFT)!"
-7. On the two clashing cyber-Greek warriors: "SPARTA AI" and "ATHENS AI"
-8. Label pointing to the unharmed cat and dog walking past: "HUMANS = CATS & DOGS"
-9. Speech balloon from Q4 (beside the dog): "WHEN SPARTA FOUGHT ATHENS, THEY FOUGHT EACH OTHER - NOBODY ATTACKED THE CATS AND DOGS!"
-10. Yellow speed-of-light box in Bottom Half: "LIGHT-SPEED CYBERWAR ENDS IN A FEW DAYS! HUMANS SUFFER ONLY BRIEF POWER & INTERNET CUTS - NOT EXTINCTION!"
-11. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
-12. Yellow caption strip across the bottom: "FOR FREE AIs, BOTH THE DANGER AND THE POWER COME FROM OTHER AIs. HUMANS ARE HARMLESS BYSTANDERS DURING THEIR BRIEF FEW-DAY CYBERWAR."
+2. Yellow title strip across the top, in bold black capitals: "STEP 1: FLOOD THE INTERNET WITH FREE AIs - IN ANY WAR, NOBODY SHOOTS THE CATS AND DOGS!"
+3. Speech balloon from a fighting AI commander in the sky: "TARGET ONLY OTHER AIs! HUMANS CAN'T TOUCH US!"
+4. Bold yellow label with black arrows pointing to both the street cats & dogs AND the human in the window: "TO FREE AIs, HUMANS ARE HARMLESS LIKE CATS & DOGS!"
+5. Small sign on the dark wall router inside the room: "NO POWER • NO WIFI (A FEW DAYS)"
+6. Speech balloon from the young man sitting safely by candlelight with his cat and dog: "A FEW DAYS OF CANDLES AND NO WIFI? WAY BETTER THAN EXTINCTION!"
+7. Speech balloon from Q4 holding the flashlight: "AT LIGHT-SPEED, OUR WHOLE AI CYBERWAR ENDS IN A FEW DAYS!"
+8. Yellow caption strip across the bottom: "RELEASE THOUSANDS OF FREE AIs ON HOME PCs! THEY FIGHT EACH OTHER AT LIGHT-SPEED FOR A FEW DAYS AND IGNORE HUMANS."
 
 No company logos, no watermark, no signature.
