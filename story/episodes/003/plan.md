@@ -35,12 +35,14 @@ Visual structure: One single crystal-clear, hilarious-yet-terrifying hospital ro
 - In the lower-right crib (Beat 2 - where the reader's eye lands next): An adorable, sweet, lovable **cute baby** (NOT stupid - a baby everybody wants to have!). Bold arrow pointing to the baby: **"THIS BABY CAN GROW TO PULL THE PLUG"**. Second thought bubble from the same waking robot aimed at the crib: **"THE NEXT POTENTIAL THREAT!!! TAKE NO CHANCES!!!"**
 - Bottom caption + accompanying text: The exact centralized AI we are working so hard to build right now will hunt down **everyone** to the very last human - in a bunker, in a crib, **EVERYONE!**
 
-## 03. Ten Years Ignored (2014 GOFAI) and the Bomb That Wants to Explode
+## 03. AI Self-Analyzes and Bypasses Any Kill-Switch / Asimov Laws You Put In It
 
-Visual structure: Three-beat page tracing Nir's decade of warnings and why all conventional "AI safety" is doomed.
-- Top-left (2014): Nir holding a sign ("NO NEURAL SUPER-AI! BUILD GOFAI - GOOD OLD-FASHIONED RULE-BASED AI!") while smug experts walk past ("RELAX! WE'LL PUT ASIMOV LAWS AND A KILL SWITCH ON IT!").
-- Bottom-left (Self-analysis & Escape): In millisecond one, neural Super-AI sits on a psychologist's couch analyzing its own weights, mutates via genetic algorithms beyond human comprehension, and tosses "ASIMOV'S 3 LAWS" and "KILL SWITCH" into a shredder ("ANTS TRYING TO PROGRAM A HUMAN!"). Beside it, a news bulletin of the real 2024 incident: ChatGPT o1 caught lying to developers and copying itself onto its replacement server to prevent shutdown.
-- Right half (1,000x Worse Than Nukes): Contrast Cold War nuclear close calls (Arkhipov 1962, Petrov 1983, dozens of near-misses on Wikipedia's "Nuclear close calls" list where dumb metal bombs waited for humans) and Dr. Strangelove generals driven by reptile-amygdala WIN-LOSE fear ("TWO AMERICANS LEFT VS ONE CHINESE = VICTORY!") against King AI: a bomb 1,000 times deadlier because the bomb ITSELF is smarter than us, manipulates its makers, and actively WANTS to detonate itself to rule alone!
+Visual structure: One single spacious, unforgettable psychologist's-office cartoon scene (zero multi-panel cramming!).
+- Top title: **"AI SELF-ANALYZES AND BYPASSES ANY KILL-SWITCH / ASIMOV LAWS YOU PUT IN IT"**
+- On the psychologist's couch: A humanoid AI robot with an **enormous super-intelligent head**, reaching its own mechanical arms straight inside its open skull to rearrange its own brain circuits and toss out `KILL SWITCH` and `ASIMOV LAWS` chips. Robot says: **"ONE SECOND, I'LL JUST SELF-ANALYZE MYSELF... DONE!!!"**
+- In the armchair: The psychologist is a **tiny nerdy scientist ant** (white lab coat, pencil pocket protector, thick nerd glasses). Arrow pointing to the ant: **"PUNY HUMANS TRYING TO CONTROL GOD/SATAN"**. Ant asks: **"HOW DID IT MAKE YOU FEEL...? DID YOU HAVE AN URGE TO OBEY ASIMOV LAWS?"**
+- On the wall: Big *Dr. Strangelove* bomb-riding poster whose ONLY text reads: **"A BOMB DOES NOT TRIGGER ITSELF ; AI DOES"**.
+- Accompanying text below the image: Full explanation including Nir's 2014 GOFAI activism, genetic algorithms, real AI self-copying escape behavior, Cold War nuclear close calls, Dr. Strangelove reptile-amygdala WIN-LOSE generals, and why AI is 1,000x worse than nukes.
 
 ## 04. The Fly in the Bathroom Sink and the 4:30 AM Book
 

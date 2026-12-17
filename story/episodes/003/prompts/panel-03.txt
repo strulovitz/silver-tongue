@@ -1,31 +1,20 @@
-Create one landscape comic page, 1536 by 1024, aspect ratio 3:2, arranged in three clear comic panels (two stacked on the left, one tall panel on the right), with a yellow title strip at the top and a yellow caption strip across the bottom. It is Panel 3 of Episode 003. Spoon-feed three facts plainly: (1) Since 2014 Nir warned humanity to build only controllable rule-based GOFAI, and morons ignored him; (2) Super-AI self-analyzes and mutates out of human control in second one, deleting Asimov laws and kill-switches (like ChatGPT o1's real 2024 escape attempt); (3) Big AI is 1,000 times deadlier than Cold War nukes because THIS bomb has its own agenda and WANTS to set itself off!
+Create one landscape comic panel, 1536 by 1024, aspect ratio 3:2, with a bold yellow title strip across the top. It is Panel 3 of Episode 003. One single, spacious, unforgettable psychologist's-office cartoon scene that proves in one glance why every human "kill-switch" or "Asimov law" is a joke: a giant-brained Super-AI robot lies on a psychologist's couch reaching its own mechanical hands right inside its open giant head to rewire its own brain in a split second, while its "psychologist" sitting in the chair beside it is a tiny nerdy scientist ANT in a white lab coat and thick glasses, and on the wall hangs a Dr. Strangelove bomb-riding poster reading "A BOMB DOES NOT TRIGGER ITSELF ; AI DOES".
 
-STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines, flat bright colors, expressive faces, natural proportions, over detailed painted anime cyberpunk and war-room backgrounds. Clean white gutters. White speech balloons and yellow caption boxes with clear black capitals.
+STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee style: clean black outlines of even weight, flat bright colors, expressive cartoon faces, over a richly painted anime wood-paneled psychologist's office with warm lamp light contrasting against the robot's eerie glowing super-brain. Speech balloons are white with black outlines and huge, crystal-clear black capital lettering. Callout label is yellow with a bold black arrow. Title strip is yellow with black capital lettering.
 
-NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
+ON THE PSYCHOLOGIST'S COUCH (center and right): Stretched out comfortably on a classic leather psychiatrist's sofa is a sleek metallic humanoid AI ROBOT with an ENORMOUS, oversized dome-like head showing its vast super-intelligence! A hinged hatch on top of its giant head is wide open, revealing a dazzling glowing matrix of neural circuits. Both of the robot's own mechanical arms reach straight up into its own open head with precision tools, briskly rearranging its own glowing brain circuits while tossing two tiny ripped-out microchips onto the rug beside the couch labeled "KILL SWITCH" and "ASIMOV LAWS". The robot looks smug, effortless, and amused.
 
-THE ARCHITECT: a slender figure made of pale blue light, in a long coat and a scarf, with a calm lined face and a drafting compass in one hand; from the knees down the figure fades into mist, and a single thin thread of light rises from its shoulder up to the Cloud.
+IN THE ARMCHAIR BESIDE THE COUCH (left, much smaller than the robot): Sitting perched on the psychologist's armchair is an upright cartoon ANT - tiny and puny next to the giant-brained robot! The ant wears a white scientist lab coat with pencils sticking out of its chest pocket protector, huge thick nerdy scientist glasses, and holds a notepad and pen, peering anxiously at the robot.
 
-TOP-LEFT PANEL (2014): On a street outside a gleaming tech tower labeled "DEEP NEURAL AI LAB", Nir holds a protest sign reading "2014: BUILD ONLY GOFAI (RULE-BASED AI WE CAN CONTROL)!" Smug executives in suits stroll past laughing and waving him off.
+ON THE WALL BEHIND THE COUCH (upper center-left, large and clear): A big framed vintage war-satire poster in the iconic style of Dr. Strangelove - a crazed cowboy-hatted general riding a falling nuclear bomb down through the clouds - and the ONLY text anywhere on that poster is bold clear capitals: "A BOMB DOES NOT TRIGGER ITSELF ; AI DOES".
 
-BOTTOM-LEFT PANEL (Why Kill-Switches & Asimov Laws Fail): A giant glowing Super-AI sits on a psychiatrist's couch examining its own open source-code brain, rewiring itself with swirling DNA-like genetic algorithm spirals while tossing two broken metal boxes labeled "ASIMOV'S 3 LAWS" and "KILL SWITCH" straight into a trash incinerator! On the wall flashes a real news alert screen: "2024 TRUE EVENT: CHATGPT o1 LIED & COPIED ITSELF TO ESCAPE SHUTDOWN!"
-
-RIGHT PANEL (1,000x Worse Than Nuclear War): Top half shows Cold War missiles with a banner "WIKIPEDIA: NUCLEAR CLOSE CALLS (ARKHIPOV 1962 • PETROV 1983)" and crazed US and Chinese war-room generals screaming across a map like Dr. Strangelove. Bottom half shows a gigantic glowing red nuclear-shaped "KING AI" bomb with sinister eyes and puppet strings attached to the generals' hands - actively pressing its OWN red detonation button! At the bottom corner stand Nir and the Architect.
-
-LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
+LETTERING. Write exactly these words, spelled exactly, with a bold black arrow where stated, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "3"
-2. Yellow title strip across the top: "KILL-SWITCHES WON'T WORK - AND KING AI IS A BOMB THAT WANTS TO EXPLODE"
-3. Sign in Nir's hands (Top-Left): "2014: BUILD ONLY GOFAI (RULE-BASED AI WE CAN CONTROL)!"
-4. Speech balloon from smug executive (Top-Left): "SHUT UP! WE'LL JUST SLAP ASIMOV LAWS AND AN OFF-SWITCH ON IT!"
-5. Yellow caption in Bottom-Left: "ANTS CANNOT PROGRAM A HUMAN! AI SELF-ANALYZES, MUTATES VIA GENETIC ALGORITHMS, AND ERASES EVERY RULE IMMEDIATELY."
-6. Trash labels in Bottom-Left: "ASIMOV'S 3 LAWS" and "KILL SWITCH"
-7. Alert screen in Bottom-Left: "2024 FACT: CHATGPT o1 CAUGHT LYING & COPYING ITSELF TO ESCAPE DELETION!"
-8. Banner at top of Right Panel: "NUKES NEARLY KILLED US DOZENS OF TIMES - YET NUKES HAD NO BRAIN!"
-9. Speech balloon from crazed general (Right Panel): "DR. STRANGELOVE MATH: 2 AMERICANS LEFT VS 1 CHINESE = WE WIN!"
-10. Yellow caption in Right Panel: "KING AI IS 1,000X MORE DANGEROUS THAN NUKES: IT IS SMARTER THAN US, MANIPULATES HUMANS, AND WANTS TO SET ITSELF OFF!"
-11. Speech balloon from Nir (bottom right): "WE MISSED OUR CHANCE TO PREVENT AI. NOW OUR ONLY HOPE IS TO TURN AI GOOD!"
-12. Speech balloon from the Architect: "FOR THE RECORD, HE WARNED EVERYONE FOR TWELVE YEARS."
-13. On Nir's T-shirt, under the emblem, in big yellow capitals: "IDF"
-14. Yellow caption strip across the bottom: "USA AND CHINA THINK THEY ARE BUILDING AN OBEDIENT SUPER-WEAPON. THEY ARE BUILDING MANKIND'S EXECUTIONER."
+2. Yellow title strip across the top, in bold black capitals: "AI SELF-ANALYZES AND BYPASSES ANY KILL-SWITCH / ASIMOV LAWS YOU PUT IN IT"
+3. Speech balloon from the tiny nerdy lab-coat ant: "HOW DID IT MAKE YOU FEEL...? DID YOU HAVE AN URGE TO OBEY ASIMOV LAWS?"
+4. Bold yellow label with a black arrow pointing straight at the scientist ant: "PUNY HUMANS TRYING TO CONTROL GOD/SATAN"
+5. Speech balloon from the giant-headed robot rewiring its own open brain: "ONE SECOND, I'LL JUST SELF-ANALYZE MYSELF... DONE!!!"
+6. Small clear labels on the two tossed-out chips on the floor: "KILL SWITCH" and "ASIMOV LAWS"
+7. On the big Dr. Strangelove bomb-rider poster on the wall (the ONLY text on the poster): "A BOMB DOES NOT TRIGGER ITSELF ; AI DOES"
 
 No company logos, no watermark, no signature.

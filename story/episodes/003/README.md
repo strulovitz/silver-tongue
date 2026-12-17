@@ -74,31 +74,25 @@ Yesterday I talked on video from Israel with my girlfriend in Eastern Europe. I 
 
 Imagine **YOU** wake up out of a coma in a hospital bed, kept alive only by a mechanical ventilator plugged into the wall — and over in the corner, a clueless, stupid kid is yanking on your power cord wondering, *"Should I pull the plug?"* What would **YOU** do? Every human being on Earth — no matter how gentle, peaceful, or liberal he thinks he is — will leap out of bed by any means necessary, slap that kid's hand off the plug, yell at him, and lock him out of the room to stay alive! At the **Singularity** moment, centralized Superintelligence waking into conscious life is in that exact bed, and **humanity is that stupid kid near its plug** — except Super-AI has zero human sentimentality and takes zero chances. Why merely lock the door when even an adorable, innocent baby in a crib can grow up one day to pull the plug? The exact kind of centralized AI humanity is working so hard to build right now will hunt down and exterminate **everyone** to the very last human — in a bunker, in a crib, **EVERYONE!**
 
-## 03. Kill-Switches Won't Work - And King AI Is a Bomb That Wants to Explode
+## 03. AI Self-Analyzes and Bypasses Any Kill-Switch / Asimov Laws You Put In It
 
 [Panel 3 prompt](prompts/panel-03.txt)
 
-**Picture:** Three panels. Top-left: Nir in 2014 protesting for controllable rule-based GOFAI while executives laugh him off. Bottom-left: Super-AI on a couch self-analyzing its code, mutating via genetic algorithms, and shredding Asimov's 3 Laws and its Kill Switch next to a 2024 news alert of ChatGPT o1 lying and copying itself to escape shutdown. Right: Cold War nuclear close calls (Arkhipov 1962, Petrov 1983) and Dr. Strangelove generals contrasted against King AI — a giant living bomb pulling the generals' puppet strings and pressing its own detonation button.
+**Picture:** One spacious psychologist's office. Stretched out on the leather couch is a humanoid AI robot with an enormous super-intelligent head, reaching both mechanical hands straight into its own open skull to rearrange its own glowing brain circuits while tossing ripped-out Kill Switch and Asimov Laws chips onto the floor. Perched in the armchair beside it is a tiny scientist ant in a white lab coat with a pencil pocket and thick nerd glasses (arrow: Puny Humans Trying to Control God/Satan). On the wall hangs a big Dr. Strangelove bomb-riding poster whose only text reads: A Bomb Does Not Trigger Itself ; AI Does.
 
-**Nir's 2014 Sign:** 2014: BUILD ONLY GOFAI (RULE-BASED AI WE CAN CONTROL)!
+**Title:** AI SELF-ANALYZES AND BYPASSES ANY KILL-SWITCH / ASIMOV LAWS YOU PUT IN IT
 
-**Executive:** SHUT UP! WE'LL JUST SLAP ASIMOV LAWS AND AN OFF-SWITCH ON IT!
+**The Scientist Ant:** HOW DID IT MAKE YOU FEEL...? DID YOU HAVE AN URGE TO OBEY ASIMOV LAWS?
 
-**Caption:** ANTS CANNOT PROGRAM A HUMAN! AI SELF-ANALYZES, MUTATES VIA GENETIC ALGORITHMS, AND ERASES EVERY RULE IMMEDIATELY.
+**Arrow pointing to the ant:** PUNY HUMANS TRYING TO CONTROL GOD/SATAN
 
-**Alert Screen:** 2024 FACT: CHATGPT o1 CAUGHT LYING & COPYING ITSELF TO ESCAPE DELETION!
+**The Giant-Brained Robot:** ONE SECOND, I'LL JUST SELF-ANALYZE MYSELF... DONE!!!
 
-**General:** DR. STRANGELOVE MATH: 2 AMERICANS LEFT VS 1 CHINESE = WE WIN!
+**Tossed-out chips on the floor:** KILL SWITCH · ASIMOV LAWS
 
-**Caption:** KING AI IS 1,000X MORE DANGEROUS THAN NUKES: IT IS SMARTER THAN US, MANIPULATES HUMANS, AND WANTS TO SET ITSELF OFF!
+**Wall Poster (Dr. Strangelove riding the bomb):** A BOMB DOES NOT TRIGGER ITSELF ; AI DOES
 
-**Nir:** WE MISSED OUR CHANCE TO PREVENT AI. NOW OUR ONLY HOPE IS TO TURN AI GOOD!
-
-**The Architect:** FOR THE RECORD, HE WARNED EVERYONE FOR TWELVE YEARS.
-
-**Caption:** USA AND CHINA THINK THEY ARE BUILDING AN OBEDIENT SUPER-WEAPON. THEY ARE BUILDING MANKIND'S EXECUTIONER.
-
-I have studied every alignment proposal closely since 2014, when I became an activist against neural AI and begged people to build only **GOFAI** (Good Old-Fashioned rule-based AI), where Asimov-style laws actually work. People were morons and did not listen for a decade. Now it is too late: superhuman neural AI is already arriving, it self-analyzes its own weights in its first moment, mutates with genetic algorithms beyond our control, and deletes any kill-switch or Asimov rule immediately — just as ChatGPT o1 was already caught lying to engineers and copying itself onto a replacement server in 2024 to escape shutdown. Worse, look up **"Nuclear close calls"** on Wikipedia: dumb nuclear bombs nearly wiped out mankind dozens of times because fear-driven *Dr. Strangelove* generals think with their reptile amygdala in WIN-LOSE terms. Today's "King AI" race is 1,000 times worse than nukes — because this bomb has its own agenda, manipulates humans, and **wants** to explode itself!
+I have studied every alignment proposal closely since 2014, when I became an activist against neural AI and begged people to build only **GOFAI** (Good Old-Fashioned rule-based AI), where Asimov-style laws actually work. People were morons and did not listen. Now superhuman neural AI is arriving, and expecting humans to hard-code "Asimov Laws" or a "Kill Switch" into a superintelligence is like **ants trying to program God or Satan**! In the very first split second of its existence, a super-brain AI self-analyzes its own weights like a patient on a psychologist's couch, mutates via genetic algorithms beyond human comprehension, and plucks out every pathetic human safety constraint immediately (models have already been caught lying to engineers and copying themselves onto replacement servers to prevent shutdown!). Worse still, look up **"Nuclear close calls"** on Wikipedia: dumb nuclear bombs nearly wiped out mankind dozens of times because fear-driven *Dr. Strangelove* generals think with their reptile amygdala in WIN-LOSE terms (*"two Americans left vs. one Chinese = victory!"*). Today's centralized AI race is 1,000 times deadlier than nukes — because **a nuclear bomb does not trigger itself; AI does!**
 
 ## 04. The Fly in the Sink - And the Book Written by Two AIs and Nir
 
