@@ -27,10 +27,10 @@ Saved on December 17, 2026 at Nir's instruction.
 
 ## 3. Exact Unbreakable 3-Across HTML Block for `attract-mode/pages/front-template.html`
 
-Insert directly BELOW `<p><a href="SILVER_TONGUE_URL">Read the whole story in one comic.</a></p>` and ABOVE `<!-- SCENE 01 - THE HERO - P01 -->` (keeping `SILVER_TONGUE_HERO` and `SILVER_TONGUE_URL` intact above it so `verify-after-handover.php` passes all checks!):
+**Nir's decision (Dec 17, 2026):** On the home page (`front-template.html`), **REPLACE** the old Silver Tongue hero banner + its three lines (`SILVER_TONGUE_HERO` and the `Impress your boss...` lines) with ONLY this 3-button block right at the very top above `<!-- SCENE 01 - THE HERO - P01 -->`! (`hero.png` stays untouched at the top of Episode 001's comic page `id=61`, and keeping the `<!-- SILVER TONGUE - THE NEW PROJECT -->` comment + `SILVER_TONGUE_URL` inside Button 2 makes `verify-after-handover.php` pass 100% automatically!)
 
 ```html
-<!-- THREE COMIC EPISODE BUTTONS - ALWAYS 3 ACROSS ON EVERY PHONE AND PC -->
+<!-- SILVER TONGUE - THE NEW PROJECT - THREE COMIC EPISODE BUTTONS ON TOP; EXISTING HOME PAGE STAYS BELOW -->
 <div dir="ltr" lang="en" class="my-4" style="text-align:center">
 <h3 class="fw-bold mb-3" style="color:#24507a">Fight fire with fire - fight AI with AI</h3>
 <table role="presentation" style="width:100%;max-width:48rem;margin:0 auto;table-layout:fixed;border-collapse:collapse;border:0">
