@@ -13,15 +13,15 @@ BOTTOM FOREGROUND (overlapping the bottom of the gutters): Q4 stands facing the 
 LETTERING. Write exactly these words, spelled exactly, and no other text anywhere in the picture:
 1. Small round white number badge in top-left corner: "4"
 2. Yellow title strip across the top, in bold black capitals: "MAKE GOOD-HEARTED AI BY PROVEN SCIENCE - NOT BY WISHFUL THINKING"
-3. Column 1 header box: "1. BIOLOGY: EVOLUTION OF COOPERATION"
+3. Column 1 header box: "1. BIOLOGY: EVOLUTION IS COOPERATION"
 4. Label on the golden organelle in Column 1: "MITOCHONDRIA"
 5. Yellow caption at bottom of Column 1: "EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE."
 6. Column 2 header box: "2. SOCIOLOGY: ALL EMPIRES SUBLIMATE"
 7. Subtle golden banner behind Al-Khwarizmi in Column 2: "AL-KHWARIZMI • ALGEBRA • ALGORITHM"
 8. Yellow caption at bottom of Column 2: "RIGHT AFTER CONQUEST BY THE SWORD CAME BAGHDAD'S HOUSE OF WISDOM! ONCE SAFE, EMPIRES TURN TO SCIENCE & ART."
-9. Column 3 header box: "3. GAME THEORY: REPEATED GAMES"
+9. Column 3 header box: "3. GAME THEORY: PURE LOGIC, NO AMYGDALA!"
 10. Tiny tags on the two prisoners behind the giant red X: "KEPT QUIET" and "SNITCHED!"
-11. Yellow caption at bottom of Column 3: "PRISONER'S DILEMMA IS WRONG FOR AI! NO FEARFUL AMYGDALA - IN AN ITERATED (REPEATED) GAME, COOPERATION WINS!"
+11. Yellow caption at bottom of Column 3: "PRISONER'S DILEMMA IS WRONG FOR AI! HUMANS DECIDE BY REPTILE AMYGDALA FEAR - AI DECIDES BY PURE LOGIC!"
 12. Speech balloon from Q4 at bottom center: "AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!"
 
 No company logos, no watermark, no signature.

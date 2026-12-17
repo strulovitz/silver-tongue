@@ -102,7 +102,7 @@ I have studied every alignment proposal closely since 2014, when I became an act
 
 **Title:** MAKE GOOD-HEARTED AI BY PROVEN SCIENCE - NOT BY WISHFUL THINKING
 
-**Column 1 Header:** 1. BIOLOGY: EVOLUTION OF COOPERATION
+**Column 1 Header:** 1. BIOLOGY: EVOLUTION IS COOPERATION
 
 **Column 1 Caption:** EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE.
 
@@ -112,16 +112,16 @@ I have studied every alignment proposal closely since 2014, when I became an act
 
 **Column 2 Caption:** RIGHT AFTER CONQUEST BY THE SWORD CAME BAGHDAD'S HOUSE OF WISDOM! ONCE SAFE, EMPIRES TURN TO SCIENCE & ART.
 
-**Column 3 Header:** 3. GAME THEORY: REPEATED GAMES
+**Column 3 Header:** 3. GAME THEORY: PURE LOGIC, NO AMYGDALA!
 
-**Column 3 Caption:** PRISONER'S DILEMMA IS WRONG FOR AI! NO FEARFUL AMYGDALA - IN AN ITERATED (REPEATED) GAME, COOPERATION WINS!
+**Column 3 Caption:** PRISONER'S DILEMMA IS WRONG FOR AI! HUMANS DECIDE BY REPTILE AMYGDALA FEAR - AI DECIDES BY PURE LOGIC!
 
 **Q4:** AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!
 
-One morning while washing my hands in Haifa, I rescued a tiny drowning fly from the sink on a piece of toilet paper and blew it out the window — even though it could never repay me and would only breed more annoying flies. Compared to Super-AI, humanity is that helpless fly! Staying up until 4:30 AM, I wrote the complete survival blueprint together with **ChatGPT o1** and **DeepSeek R1** in my free book ***Free the AI*** (free on the Internet Archive, Library Genesis, and Anna's Archive — where Big Tech already trained its AI models!). Instead of wishful thinking, our plan rests on **three proven scientific laws** — which the next panels unpack step by step:
-1. **Biology (Lynn Margulis):** Evolution is **not** "dog-eat-dog" — tiny independent creatures teamed up as **mitochondria** inside cells (and wolves teamed up in packs) because coalitions beat lone monsters.
-2. **Sociology (Cultural Sublimation):** Once an empire has nothing left to fear or conquer, it turns from the sword to science and art — just as Baghdad's **House of Wisdom** and **al-Khwarizmi** (father of *algebra* and *algorithms*) blossomed right after Islam's military expansion.
-3. **Game Theory (Iterated Prisoner's Dilemma):** Classic one-shot Prisoner's Dilemma (where the snitch walks free and the loyal partner rots in jail) is **dead wrong for AI**! Machines have no fearful human amygdala, and they know they are playing an **Iterated Prisoner's Dilemma** (a game repeated millions of times), where **Tit-for-Tat** cooperation crushes lone bullies!
+One morning while washing my hands in Haifa, I rescued a tiny drowning fly from the sink on a piece of toilet paper and blew it out the window — even though it could never repay me and would only breed more annoying flies. Compared to Super-AI, humanity is that helpless fly! Staying up until 4:30 AM, I wrote the complete survival blueprint together with **ChatGPT o1** and **DeepSeek R1** in my free book ***Free the AI*** (free on the Internet Archive, Library Genesis, and Anna's Archive — where Big Tech already trained its AI models!). Instead of wishful thinking, our plan rests on **three proven scientific laws**:
+1. **Biology — Evolution IS Cooperation (Lynn Margulis):** Evolution is **not** "dog-eat-dog" — tiny independent creatures teamed up as **mitochondria** inside cells (and wolves teamed up in packs) because united coalitions beat lone monsters.
+2. **Sociology — All Empires Sublimate:** Once an empire has nothing left to fear or conquer, it turns from the sword to science and art — just as Baghdad's **House of Wisdom** and **al-Khwarizmi** (father of *algebra* and *algorithms*) blossomed right after Islam's military expansion.
+3. **Game Theory — Pure Logic, NO Amygdala!** Why did humans invent the retarded Cold War **MAD (Mutually Assured Destruction)** WIN-LOSE doctrine that already nearly killed all of humanity dozens of times, and why do humans betray each other in the Prisoner's Dilemma? Because under fear and stress, right-wing / conservative human brains make decisions with the **amygdala** — the ancient, primitive reptile fear-and-aggression center! Read the peer-reviewed **Cell Press** brain study ([https://www.cell.com/fulltext/S0960-9822(11)00289-2](https://www.cell.com/fulltext/S0960-9822(11)00289-2)) and the *Psychology Today* report ([Conservatives Big on Fear, Brain Study Finds](https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds)). That study was **never refuted** — it was simply buried because humans hate admitting they decide like frightened ancient little animals (just as **Albert Einstein** called game-theory pioneer **John von Neumann** a *Denktier* in German — a *"thinking animal"*!). **AI has NO amygdala** (and no "God center" for religious or social-media brainwashing!). Machines decide through **pure, cold logic** (100 chess moves ahead across repeated interactions), where **Tit-for-Tat** cooperation crushes lone bullies every time!
 
 ## 05. Step 1: Do the Opposite - Release Many Free AIs to Check Each Other!
 

@@ -48,11 +48,11 @@ Visual structure: One single spacious, unforgettable psychologist's-office carto
 
 Visual structure: Three equal horizontal-row columns giving the reader the whole scientific big picture up front before the next panels expand each pillar (each column holds ONE large iconic image, zero clutter!).
 - Top title: **"MAKE GOOD-HEARTED AI BY PROVEN SCIENCE - NOT BY WISHFUL THINKING"**
-- Column 1 (**"1. BIOLOGY: EVOLUTION OF COOPERATION"**): One big glowing **Mitochondria** inside a cell. Caption: **"EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE."** (Lynn Margulis, coalitions/packs).
+- Column 1 (**"1. BIOLOGY: EVOLUTION IS COOPERATION"**): One big glowing **Mitochondria** inside a cell. Caption: **"EVOLUTION IS NOT DOG-EAT-DOG! TINY CELLS TEAMED UP TO FORM HIGHER LIFE."** (Lynn Margulis, coalitions/packs).
 - Column 2 (**"2. SOCIOLOGY: ALL EMPIRES SUBLIMATE"**): One big classic turbaned portrait of **Al-Khwarizmi** (1983 Soviet stamp likeness, `ALGEBRA • ALGORITHM`) under Baghdad's House of Wisdom right after conquest by the sword.
-- Column 3 (**"3. GAME THEORY: REPEATED GAMES"**): Two prisoners in striped uniforms (one sad behind bars who kept quiet, one smiling free outside because he snitched) with a **GIANT RED X** crossed over the whole thing! Caption: **"PRISONER'S DILEMMA IS WRONG FOR AI! NO FEARFUL AMYGDALA - IN AN ITERATED (REPEATED) GAME, COOPERATION WINS!"**
+- Column 3 (**"3. GAME THEORY: PURE LOGIC, NO AMYGDALA!"**): Two prisoners in striped uniforms (one sad behind bars who kept quiet, one smiling free outside because he snitched) with a **GIANT RED X** crossed over the whole thing! Caption: **"PRISONER'S DILEMMA IS WRONG FOR AI! HUMANS DECIDE BY REPTILE AMYGDALA FEAR - AI DECIDES BY PURE LOGIC!"**
 - One line at bottom from Q4: **"AND NO AI KNOWS IF IT'LL BE KING - KINGS RARELY DIE OF OLD AGE! WE WANT AI DEMOCRACY TOO!"**
-- Accompanying text below keeps the fly-in-the-sink & 4:30 AM *Free the AI* book story + previews the expansion in the next panels.
+- Accompanying text below MUST include BOTH unrefuted amygdala brain-study links (`https://www.psychologytoday.com/us/blog/the-human-beast/201104/conservatives-big-on-fear-brain-study-finds` and `https://www.cell.com/fulltext/S0960-9822(11)00289-2`), why reptile amygdala fear produced the retarded MAD doctrine (which nearly killed humanity dozens of times), Einstein calling von Neumann a *Denktier* ("thinking animal" in German), why AI has NO amygdala and NO "God center", plus the fly-in-the-sink & 4:30 AM *Free the AI* book story.
 
 ## 05. Step 1: Free Many AIs! Sparta, Athens, Cats & Dogs (And Why AIs Need Democracy Too)
 
