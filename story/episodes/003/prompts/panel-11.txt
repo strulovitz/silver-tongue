@@ -2,7 +2,7 @@ Create one landscape comic panel, 1536 by 1024, aspect ratio 3:2, as ONE SINGLE 
 
 STYLE: a full-color comic page. Classic Franco-Belgian bande dessinee characters with clean black outlines of even weight, flat bright colors, expressive faces, natural adult proportions (no caricature or enlarged heads), over a breathtakingly warm painted anime sunset terrace overlooking a calm sea and blooming flowers in golden-pink light. Speech balloons are white with black outlines and clear black capitals. Caption strips are yellow with bold black capitals.
 
-NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual. Nir has green eyes.
+NIR: a thin, athletic, handsome man who looks about thirty-five, with short brown hair in a crew cut, slightly grey at the sides, a clean-shaven face, no glasses, thick expressive eyebrows and a warm, modest smile; he wears an old, faded olive-green T-shirt with a large yellow print on the chest of the emblem of the Israel Defense Forces (a sword wrapped in an olive branch inside the outline of a six-pointed star) and the letters "IDF" in big yellow capitals under it, long blue jeans, and black strappy trekking sandals; his posture is relaxed and casual, and he gestures with both hands when he talks. Nir has green eyes.
 
 NIR'S GIRLFRIEND: an adult woman with long wavy dark brown hair and green eyes. Intelligent, curious, at ease, warmly expressive. A small violet scarf and a cream top.
 
@@ -18,6 +18,7 @@ LETTERING. Write exactly these words, spelled exactly, and no other text anywher
 3. Speech balloon from Nir's girlfriend (in his arms, smiling tenderly): "DOES THE WORLD KNOW THAT I INSPIRED ALL THESE PROJECTS?"
 4. Speech balloon from Nir (holding her close, looking only at her): "I KNOW. AND FOR ME, THAT'S ALL THAT MATTERS!"
 5. Small speech balloon from Q4 (wiping a happy tear from his eye): "AWW... HE DOESN'T NEED MY HELP ANYMORE!"
-6. Yellow caption strip across the bottom: "YOUR LITTLE FINGER (LIKE, SHARE, TWEET, OR JOIN AS A FREE TESTER) SAVES MANKIND. A JOURNEY OF 1,000 MILES BEGINS IN ONE SMALL STEP!"
+6. On Nir's T-shirt, if visible, in big yellow capitals: "IDF"
+7. Yellow caption strip across the bottom: "YOUR LITTLE FINGER (LIKE, SHARE, TWEET, OR JOIN AS A FREE TESTER) SAVES MANKIND. A JOURNEY OF 1,000 MILES BEGINS IN ONE SMALL STEP!"
 
 No company logos, no watermark, no signature.
