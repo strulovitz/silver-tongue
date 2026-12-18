@@ -1,0 +1,53 @@
+HANDOFF — Put "As Long as She Likes — Suno 6.1" onto the Moodle site, from Linux
+Date: 2026-12-18
+From: OpenCode on new-laptop-windows (could NOT reach the Moodle server) to OpenCode on the Linux machine that has Moodle server access.
+
+WHY THIS FILE: Nir wants the 12 Suno songs (# 01-12 in story/music/suno/) visible on his real Moodle site (https://www.strulovitz.org), in ONE page, like the other Silver Tongue pages — and NOT by manual clicking. The Windows laptop cannot do it: the site is behind Cloudflare, the Windows session has no SSH key for the server, and new-desktop-linux refused SSH from it (port 22 closed). The Moodle host has /var/www/moodle and earlier episodes were published by running a PHP script there. Do the same here.
+
+TASK — four steps, no Moodle UI clicking:
+1. Get the repository on the Linux machine:
+   git clone https://github.com/strulovitz/silver-tongue.git   (or git pull if already present)
+2. Copy these two files together into one folder on the Moodle host, using the same SSH access the Episode 003 publish used:
+   story/music/suno/moodle-page.html
+   story/music/suno/publish.php
+   Example only (use Nir's real host/login from this machine):
+     ssh <moodlehost> 'mkdir -p ~/suno-page'
+     scp story/music/suno/moodle-page.html story/music/suno/publish.php <moodlehost>:~/suno-page/
+   If this Linux machine IS the Moodle host, skip the copy and run it in place.
+3. On the host run:   php ~/suno-page/publish.php
+   It creates or updates ONE stealth Page (idnumber 'silver-tongue-suno-61') in SITEID, exactly like story/episodes/003/publish.php creates its page, and prints the page URL.
+4. Then run:          php ~/suno-page/publish.php --verify      (must pass)
+   Open the printed URL logged out (guest) and check the four checks at the bottom. Send Nir the URL.
+
+WHAT THE PAGE CONTAINS (source of truth in the repo):
+- Title: "As Long as She Likes — Suno 6.1"
+- The lyrics ONCE at the top, credited exactly "Lyrics: Gemini 4 Carbon"
+- Then one block per song: heading, the YouTube video (as a normal YouTube URL link so Moodle's Multimedia plugins filter shows the player inline), and under it the exact style script, verbatim.
+- Lyrics file (verbatim, shown only once): story/episodes/002/rehearse/songs/as-long-as-she-likes/lyrics.txt
+- Style scripts (verbatim, one per song): 01 at story/episodes/002/rehearse/songs/as-long-as-she-likes/styles/01-hip-hop-melodic-trap.txt and 02-12 at story/music/suno/styles/NN-*.txt
+- Genres, order and MP3 paths: story/music/suno/README.md
+- The complete 12-song wording also exists in story/music/suno/as-long-as-she-likes-suno-6-1.html — copy wording from there; do not rewrite anything.
+- Do NOT put the image prompts (story/music/suno/covers/NN-*.txt) on this page; they are only for making the cover images.
+
+YOUTUBE LINKS SO FAR (one only):
+- 01 Gen Z Hip-Hop / Trap (Melodic Trap): https://www.youtube.com/watch?v=uF9l78rleiM
+  Verified on 2026-12-18 with yt-dlp: availability public, playable_in_embed True, age_limit 0, duration 187 s.
+- 02-12: pending. When Nir supplies a link, copy the "01" block inside moodle-page.html, change the number, genre heading, style script and the link; keep the lyrics only at the top. Re-run publish.php.
+
+EMBEDS — known facts:
+- Do NOT test by opening an HTML file locally: YouTube refuses file:// pages with "Video player configuration error 153". Serve over http(s); Moodle is https, so it is fine.
+- The page uses a normal YouTube link, so Moodle's "Multimedia plugins" filter turns it into the inline player (default in Moodle). If a guest sees only a plain link, enable that filter site-wide, or fall back to a URL resource (mod/url) exactly like Nir's "game" example: https://www.strulovitz.org/mod/url/view.php?id=5
+
+VERIFY (logged out, guest):
+1. Page opens; heading "As Long as She Likes — Suno 6.1".
+2. Lyrics appear exactly once, credited "Lyrics: Gemini 4 Carbon", verbatim.
+3. Song 01 shows a YouTube player; pressing play starts the audio (all 3:07).
+4. The style script under the song matches the repo text verbatim.
+5. No Episode page (001/002/003) was modified or republished.
+
+RULES:
+- No manual Moodle UI work — only the script pattern above.
+- Do not touch any other page or course module.
+- Do not change any lyric or style wording, and do not change the page name.
+- The Windows session maintains GitHub (covers, MP4s, the standalone page). Here you only publish the Moodle page.
+- The script creates the page stealth (visibleoncoursepage = 0), like the episodes. If Nir wants it to appear in a course menu (the "free-play" course shows the game), ask him; do not decide that yourself.
