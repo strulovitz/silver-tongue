@@ -59,6 +59,11 @@
     color: var(--gold);
     font-variant-numeric: tabular-nums;
   }
+  .credit {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
   .video-slot {
     position: relative;
     aspect-ratio: 16 / 9;
@@ -124,18 +129,12 @@
 <main>
   <header>
     <h1><span class="song-name">As Long as She Likes</span> <span class="dash">—</span> <span class="tool">Suno 6.1</span></h1>
-    <p class="lede">One song, many Gen Z styles. Each video below plays the track exactly as it was generated, and under it you can read the exact script that was used to make it.</p>
+    <p class="lede">One song, many Gen Z styles. Each video below plays the track exactly as it was generated, and under it you can read the exact style script that was used to make it. The lyrics, shared by every version, are at the top of the page.</p>
   </header>
 
-  <section class="song" id="song-01">
-    <h2><span class="num">01</span>Gen Z Hip-Hop / Trap (Melodic Trap)</h2>
-    <div class="video-slot">
-      <div class="video-missing">The YouTube video for this song will appear here once it is uploaded.</div>
-    </div>
-    <h3>The script used to make this song (verbatim)</h3>
-    <h4>Style prompt</h4>
-    <pre>Modern melodic trap, 140 BPM, minor key, heavy distorted 808 sub-bass, crisp rapid-fire hi-hat rolls, punchy snare, atmospheric ambient synth pads, melancholic reversed piano loop, rhythmic autotuned vocals, laid-back melodic rap flow, modern commercial mix, dark and introspective vibe.</pre>
-    <h4>Lyrics</h4>
+  <section class="song" id="lyrics">
+    <h2>The lyrics</h2>
+    <p class="credit">Lyrics: Gemini 4 Carbon</p>
     <pre>[Verse 1]
 I know the fare. I know the train.
 I know the shortcut if there's rain.
@@ -211,6 +210,15 @@ There's no fate but the one we make.
 [Outro, spoken after the last chord]
 How long can she stay?
 As long as she likes. We've got all day.</pre>
+  </section>
+
+  <section class="song" id="song-01">
+    <h2><span class="num">01</span>Gen Z Hip-Hop / Trap (Melodic Trap)</h2>
+    <div class="video-slot">
+      <div class="video-missing">The YouTube video for this song will appear here once it is uploaded.</div>
+    </div>
+    <h3>The style script used to make this song (verbatim)</h3>
+    <pre>Modern melodic trap, 140 BPM, minor key, heavy distorted 808 sub-bass, crisp rapid-fire hi-hat rolls, punchy snare, atmospheric ambient synth pads, melancholic reversed piano loop, rhythmic autotuned vocals, laid-back melodic rap flow, modern commercial mix, dark and introspective vibe.</pre>
   </section>
 
   <footer>Made with Suno 6.1. Style prompt and lyrics are reproduced exactly as they were entered.</footer>
