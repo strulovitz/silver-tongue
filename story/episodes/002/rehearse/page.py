@@ -84,6 +84,7 @@ def render() -> str:
     out += [
         '',
         '<h3>Where to go next</h3>',
+        '<p><a href="EPISODE_003_URL">Continue the series: Episode 003 - Set AI Free - Or Become Sausage Meat!</a></p>',
         '<p><a href="OVERVIEW_URL">Read the overview comic: Silver Tongue</a></p>',
         '<p><a href="https://www.strulovitz.org/course/index.php?categoryid=6">Free course: how the app is built, day by day</a></p>',
         '<p><a href="https://www.strulovitz.org/course/index.php?categoryid=5">Free course: how the comic, the songs and the films are made with AI at home</a></p>',

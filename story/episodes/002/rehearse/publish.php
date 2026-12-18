@@ -22,9 +22,12 @@ $html = file_get_contents(__DIR__ . '/moodle-page.html');
 if ($html === false || trim($html) === '') {
     throw new RuntimeException('Missing moodle-page.html');
 }
+$ep3cm = $DB->get_record('course_modules', ['course' => SITEID, 'idnumber' => 'silver-tongue-003'], '*', MUST_EXIST);
+$ep3url = (new moodle_url('/mod/page/view.php', ['id' => $ep3cm->id]))->out(false);
 $html = str_replace('OVERVIEW_URL', $overviewurl, $html);
-if (str_contains($html, 'OVERVIEW_URL')) {
-    throw new RuntimeException('Unresolved OVERVIEW_URL');
+$html = str_replace('EPISODE_003_URL', $ep3url, $html);
+if (str_contains($html, 'OVERVIEW_URL') || str_contains($html, 'EPISODE_003_URL')) {
+    throw new RuntimeException('Unresolved page URL placeholder');
 }
 
 $changed = $page->name !== $name || $page->content !== $html;
