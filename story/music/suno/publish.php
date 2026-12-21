@@ -15,8 +15,8 @@ require_once $CFG->dirroot . '/mod/page/lib.php';
 $name = 'As Long as She Likes — Suno 6.1';
 $idnumber = 'silver-tongue-suno-61';
 $courseshort = 'open-bench';
-$sectionname = 'Local AI — songs 🎵';
-$sectionsummary = 'Local AI: make songs on your own PC with Suno. 🎵💻 One song, many Gen Z styles — the lyrics once at the top, then each video with the exact style script used to make it.';
+$sectionname = 'Suno 6.1 — songs 🎵';
+$sectionsummary = 'Suno 6.1 is a cloud AI, not a local AI. These music styles are new to me and young people love them, so to give every style the fairest chance, I made this song first in Suno 6.1 — to hear each style at its best quality and get to know it. After that, I will take only the styles I like the most (not all of them) and make them with local AI on my own computer, so we can compare. The lyrics are the same for every version. Under each video is the exact style script that was used to make it, fully visible and with a one-click copy button. 🎵';
 
 $html = file_get_contents(__DIR__ . '/moodle-page.html');
 if ($html === false || trim($html) === '') {
@@ -27,16 +27,32 @@ $course = $DB->get_record('course', ['shortname' => $courseshort], '*', MUST_EXI
 $verify = ($argv[1] ?? '') === '--verify';
 $cm = $DB->get_record('course_modules', ['course' => $course->id, 'idnumber' => $idnumber]);
 
+$section = null;
+foreach ($DB->get_records('course_sections', ['course' => $course->id], 'section ASC') as $s) {
+    if ($s->name === $sectionname) {
+        $section = $s;
+        break;
+    }
+}
+if (!$section && $cm) {
+    $section = $DB->get_record('course_sections', ['id' => $cm->section]);
+}
+if ($section && ($section->name !== $sectionname || $section->summary !== $sectionsummary)) {
+    if ($verify) {
+        throw new RuntimeException('Section name or summary differs from repository');
+    }
+    $section->name = $sectionname;
+    $section->summary = $sectionsummary;
+    $section->summaryformat = FORMAT_HTML;
+    $DB->update_record('course_sections', $section);
+    rebuild_course_cache($course->id, true);
+    purge_all_caches();
+    echo "Updated section {$sectionname}\n";
+}
+
 if (!$cm) {
     if ($verify) {
         throw new RuntimeException('Suno 6.1 Moodle page does not exist yet');
-    }
-    $section = null;
-    foreach ($DB->get_records('course_sections', ['course' => $course->id], 'section ASC') as $s) {
-        if ($s->name === $sectionname) {
-            $section = $s;
-            break;
-        }
     }
     if (!$section) {
         $sections = $DB->get_records('course_sections', ['course' => $course->id], 'section ASC');
