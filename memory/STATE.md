@@ -9,7 +9,7 @@ Lyrics appear once at the top; each song has one embedded YouTube video and its
 verbatim style script with a Copy button.
 
 Done and pushed: 01 Hip-Hop/Melodic Trap, 02 Alt-pop, 03 Alt-RnB, 04 Country/Classic Rock, 05 Hyperpop (YouTube Short), 06 Bedroom Pop/Lo-fi, 07 Shoegaze/Zoomergaze.
-Next: 08 Y2K Alt-Rock/Indie Sleaze (video made and pushed, waiting for YouTube link; 09 video pushed, 10-12 in folder order).
+Next: 08 Y2K Alt-Rock/Indie Sleaze (video made and pushed, waiting for YouTube link; 09 video pushed; 10-12 covers pending). Songs 08-12 now show Coming soon placeholders with verbatim style scripts on the Moodle page until their videos arrive.
 
 Repeatable steps for each new song:
 1. Give Nir the cover prompt link (normal GitHub view): `story/music/suno/covers/<NN>-<name>.txt`.
