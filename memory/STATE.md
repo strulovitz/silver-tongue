@@ -1,6 +1,6 @@
 # Silver Tongue | Current state
 
-## 21 December 2026 — Suno 6.1 Moodle page (Open Bench), songs 01-07 done; next is song 08
+## 21 December 2026 — Suno 6.1 Moodle page (Open Bench), songs 01-07 embedded; 08-09 videos ready, waiting YouTube links; 10-12 covers pending
 
 Page: "As Long as She Likes — Suno 6.1" in the free Open Bench course, built from
 `story/music/suno/moodle-page.html` by `story/music/suno/publish.php`
@@ -9,7 +9,10 @@ Lyrics appear once at the top; each song has one embedded YouTube video and its
 verbatim style script with a Copy button.
 
 Done and pushed: 01 Hip-Hop/Melodic Trap, 02 Alt-pop, 03 Alt-RnB, 04 Country/Classic Rock, 05 Hyperpop (YouTube Short), 06 Bedroom Pop/Lo-fi, 07 Shoegaze/Zoomergaze.
-Next: 08 Y2K Alt-Rock/Indie Sleaze (video made and pushed, waiting for YouTube link; 09 video pushed; 10-12 covers pending). Songs 08-12 now show Coming soon placeholders with verbatim style scripts on the Moodle page until their videos arrive.
+Waiting for YouTube links (covers and videos already made and pushed): 08 Y2K Alt-Rock/Indie Sleaze, 09 Afrobeats/Amapiano/Afro-house.
+Still to do: covers/videos for 10 K-Pop, 11 J-Pop, 12 Latin (prompt txt files already in `covers/`).
+Placeholders: songs 08-12 currently appear on the Moodle page as "Coming soon" blocks with only their verbatim style script and Copy button.
+When a YouTube link arrives for 08 or 09, replace its placeholder note with the iframe embed (same format as 07; for Shorts use the video id in the embed URL).
 
 Repeatable steps for each new song:
 1. Give Nir the cover prompt link (normal GitHub view): `story/music/suno/covers/<NN>-<name>.txt`.
