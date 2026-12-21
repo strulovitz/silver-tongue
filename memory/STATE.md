@@ -1,5 +1,29 @@
 # Silver Tongue | Current state
 
+## 21 December 2026 — Suno 6.1 Moodle page (Open Bench), songs 01-04 done; next is song 05
+
+Page: "As Long as She Likes — Suno 6.1" in the free Open Bench course, built from
+`story/music/suno/moodle-page.html` by `story/music/suno/publish.php`
+(live: https://www.strulovitz.org/mod/page/view.php?id=64, `--verify` passes).
+Lyrics appear once at the top; each song has one embedded YouTube video and its
+verbatim style script with a Copy button.
+
+Done and pushed: 01 Hip-Hop/Melodic Trap, 02 Alt-pop, 03 Alt-RnB, 04 Country/Classic Rock.
+Next: 05 Hyperpop (then 06-12 in folder order).
+
+Repeatable steps for each new song:
+1. Give Nir the cover prompt link (normal GitHub view): `story/music/suno/covers/<NN>-<name>.txt`.
+   He generates the image with GPT Image on OpenRouter and saves it in `~/Pictures`.
+2. Move (not copy) his PNG from `~/Pictures` to `story/music/suno/covers/<NN>-<name>.png`
+   so Pictures does not fill up.
+3. Make the video from the cover + `story/music/suno/<NN>-<name>/as-long-as-she-likes.mp3`:
+   `ffmpeg -loop 1 -framerate 2 -i cover.png -i song.mp3 -vf "scale=1080:1080:force_original_aspect_ratio=decrease,pad=1080:1080:(ow-iw)/2:(oh-ih)/2:color=black" -c:v libx264 -profile:v high -pix_fmt yuv420p -r 2 -c:a copy -shortest -movflags +faststart youtube/<NN>-<name>.mp4`
+4. Commit and push (by exact path) the cover and the video. Give Nir the GitHub link for the mp4.
+5. After Nir uploads to YouTube and sends the link, add a new block to `moodle-page.html`
+   (h2 `<NN> &middot; <Style>`, iframe embed, Copy button, pre id `style-<NN>` with the exact text
+   of `styles/<NN>-<name>.txt`), then run `php publish.php`, `php publish.php --verify`,
+   commit and push `moodle-page.html`.
+
 **TODAY'S PRODUCTION (17 Dec 2026): [Episode 003 & 3 Front-Page Buttons DeepSeek Handoff](../DAILY-STUDIO-EP003.md)** (and [Episode 002 studio handoff](../DAILY-STUDIO.md)).
 - All 3 front-page 3D button prompts (`story/front-page-buttons/`), exact 3-across HTML table (`story/front-page-three-buttons-plan.md`), all 12 Episode 003 prompts (`story/episodes/003/prompts/panel-00.txt`..`panel-11.txt`), script (`story/episodes/003/README.md`), HTML builder (`story/episodes/003/page.py`), and Moodle publisher (`story/episodes/003/publish.php`) are complete and verified on GitHub. Follow `DAILY-STUDIO-EP003.md` one picture at a time with Nir.
 
