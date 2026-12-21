@@ -1,6 +1,6 @@
 # Silver Tongue | Current state
 
-## 21 December 2026 — Suno 6.1 Moodle page (Open Bench), songs 01-05 done; next is song 06
+## 21 December 2026 — Suno 6.1 Moodle page (Open Bench), songs 01-06 done; next is song 07
 
 Page: "As Long as She Likes — Suno 6.1" in the free Open Bench course, built from
 `story/music/suno/moodle-page.html` by `story/music/suno/publish.php`
@@ -8,8 +8,8 @@ Page: "As Long as She Likes — Suno 6.1" in the free Open Bench course, built f
 Lyrics appear once at the top; each song has one embedded YouTube video and its
 verbatim style script with a Copy button.
 
-Done and pushed: 01 Hip-Hop/Melodic Trap, 02 Alt-pop, 03 Alt-RnB, 04 Country/Classic Rock, 05 Hyperpop (YouTube Short).
-Next: 06 Bedroom Pop/Lo-fi (video made and pushed, waiting for YouTube link; then 07-12 in folder order).
+Done and pushed: 01 Hip-Hop/Melodic Trap, 02 Alt-pop, 03 Alt-RnB, 04 Country/Classic Rock, 05 Hyperpop (YouTube Short), 06 Bedroom Pop/Lo-fi.
+Next: 07 Shoegaze/Zoomergaze (video made and pushed, waiting for YouTube link; then 08-12 in folder order).
 
 Repeatable steps for each new song:
 1. Give Nir the cover prompt link (normal GitHub view): `story/music/suno/covers/<NN>-<name>.txt`.
