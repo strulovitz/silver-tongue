@@ -177,6 +177,37 @@ class EngineTests(unittest.TestCase):
             run = load_json(self.event_dir / "work" / "runs" / "r1_v1.json")
             self.assertEqual(len(run["turns"]), 6)
 
+    def test_live_max_moments_selection(self):
+        from .pack import select_moments
+        def mk(source, index):
+            return {"source": source, "cue": f"cue{index}"}
+        moments = [mk("gap", 0), mk("gap", 1), mk("r1_v1_t1", 2), mk("r1_v1_t2", 3),
+                   mk("r2_v1_t1", 4), mk("r2_v1_t2", 5), mk("r1_v2_t1", 6)]
+        selected, left_out = select_moments(moments, 2, 5)
+        self.assertEqual([m["cue"] for m in selected],
+                         ["cue0", "cue1", "cue4", "cue5", "cue2"])
+        self.assertEqual(left_out, 2)
+        selected, left_out = select_moments(moments, 2, 100)
+        self.assertEqual([m["cue"] for m in selected], [m["cue"] for m in moments])
+        self.assertEqual(left_out, 0)
+
+    def test_live_max_moments_in_packed_sheet(self):
+        import contextlib
+        import io
+        fake = FakeModels()
+        settings = dict(self.settings)
+        settings["LIVE_MAX_MOMENTS"] = "2"
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            with patch("engine.simulate.llm_json", fake.call):
+                self.assertEqual(simulate_event("sample-meeting", settings, self.event_dir), "ready")
+        sheet = load_json(self.event_dir / "cheatsheet.json")
+        validate_cheatsheet(sheet)
+        self.assertEqual(len(sheet["moments"]), 2)
+        self.assertTrue(all(m["source"] == "gap" for m in sheet["moments"]))
+        self.assertEqual([m["id"] for m in sheet["moments"]], ["m0001", "m0002"])
+        self.assertIn("left out 6", output.getvalue())
+
     def test_stop_file_is_clean_and_resumable(self):
         work = self.event_dir / "work"
         work.mkdir()

@@ -320,3 +320,9 @@
 - Real local smoke test on silver-live: sentence 1 quiet 1.25 s; sentence 2 prepared (m0001, SMART) 1.42 s; sentence 3 pending then new (BOSS) 3.06 s total; no text in records with DEBUG off; usage 5 calls, 27,306 prompt tokens, 179 completion tokens.
 - test_live.py is still the old L4-L6 code (step 5 will fix it). Engine tests were not run this step.
 - Next: STEP 4, Engine pack.py LIVE_MAX_MOMENTS.
+
+## 2027-01-01: STEP 4 done (DeepSeek, builder)
+- engine/pack.py: select_moments(moments, rounds, limit) keeps at most LIVE_MAX_MOMENTS (default 100): all gaps, then the last round, then earlier rounds newest to oldest, original order inside each group. pack_event applies it before numbering ids and prints how many moments were left out.
+- engine/test_engine.py: added test_live_max_moments_selection and test_live_max_moments_in_packed_sheet (fake models; limit 2 keeps the two gaps, ids m0001/m0002, prints left out 6).
+- Engine and conversation tests: 15 pass. No paid simulation was run; the sample Cheat Sheet (51 moments) is below the limit and unchanged.
+- Next: STEP 5, correct live/test_live.py, then run L4, L5, L6, L7.

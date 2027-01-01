@@ -13,6 +13,37 @@ from .validators import (
 )
 
 
+def select_moments(moments, rounds, limit):
+    """Keep at most limit moments: all gaps, then the last round, then earlier rounds."""
+    if not limit or limit <= 0 or len(moments) <= int(limit):
+        return list(moments), 0
+
+    def round_of(moment):
+        source = moment.get("source", "")
+        if source == "gap":
+            return None
+        head = source.split("_", 1)[0]
+        if head.startswith("r"):
+            try:
+                return int(head[1:])
+            except ValueError:
+                return 0
+        return 0
+
+    def key(item):
+        index, moment = item
+        round_number = round_of(moment)
+        if round_number is None:
+            return (0, 0, index)
+        if round_number == rounds:
+            return (1, 0, index)
+        return (2, -round_number, index)
+
+    ordered = [moment for _, moment in sorted(enumerate(moments), key=key)]
+    selected = ordered[:int(limit)]
+    return selected, len(moments) - len(selected)
+
+
 def _moment_files(work, rounds):
     for run_path in sorted((work / "runs").glob(f"r{rounds}_v*.json")):
         moment_path = work / "moments" / f"{run_path.stem}.json"
@@ -78,6 +109,12 @@ def pack_event(event_id, settings=None, event_dir=None):
     if gaps_path.exists():
         for moment in load_json(gaps_path)["moments"]:
             add_moment(moment, "gap", moment["cue"], False)
+
+    live_limit = int(settings.get("LIVE_MAX_MOMENTS", 100))
+    moments, left_out = select_moments(moments, rounds, live_limit)
+    if left_out:
+        print(f"LIVE_MAX_MOMENTS={live_limit}: kept {len(moments)} moments, left out "
+              f"{left_out} moments (kept the gaps, then the last round, then earlier rounds)")
 
     for index, moment in enumerate(moments, 1):
         moment["id"] = f"m{index:04d}"
