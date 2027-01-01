@@ -1,0 +1,269 @@
+{
+  "round": 0,
+  "variation_index": 1,
+  "variation": {
+    "title": "The One-Req Freeze and the Helpful Pivot",
+    "twist": "Dana puts the quiet Q3 headcount freeze on the table from the start—saying at most one requisition can survive today—and Marcus backs her with his pre-read flagging Falcon as a cost risk. Instead of fighting for two hires, Priya pivots to looking like the cooperative adult in the room: she asks for the single surviving req for Q3 revenue and suggests Falcon freeze permanent hiring, cut scope, and rely on a contractor or loaned help.",
+    "opening": "Dana opens the meeting briskly by saying leadership is pushing hard for a Q3 headcount freeze, so nobody is walking out with two requisitions today, and asks Marcus to walk through his pre-read numbers on Falcon's overtime before anyone pitches for capacity.",
+    "moods": [
+      {
+        "id": "p1",
+        "mood": "Guarded, budget-conscious, and looking for the cleanest way to protect September 14 without spending political capital",
+        "secret_plan": "Use the headcount freeze as a hard ceiling to force Alex to prove Falcon's overtime is under control and show what scope he can cut; if Priya's single-req pitch looks lower-risk, give her the req and tell Alex to make do until Q4."
+      },
+      {
+        "id": "p2",
+        "mood": "Cool, prosecutorial, and satisfied that Dana is already leaning toward a freeze",
+        "secret_plan": "Put Falcon's doubled overtime and three-week slip front and center from his pre-read, frame any permanent hire for Alex as throwing good money after bad, and lock in a spend freeze on Falcon alongside Priya's single-req compromise."
+      },
+      {
+        "id": "p3",
+        "mood": "Polished, accommodating, and quietly eager to avoid any scrutiny of her own roadmap",
+        "secret_plan": "Endorse Dana's one-req limit, ask for that single req for her team's 'fast-ramp revenue work,' and offer to 'help' Alex with a temporary contractor or partial support later—steering the room away from comparing her team's delivery metrics against Falcon's."
+      },
+      {
+        "id": "p4",
+        "mood": "Worn down, protective of the engineers, and increasingly irritated by finance talk that ignores the broken vendor API",
+        "secret_plan": "Tell the unvarnished truth if Dana asks him directly whether the team can hold September 14 with zero backfills and a spend freeze—even if it makes the codebase and morale sound fragile."
+      }
+    ],
+    "trouble": "Midway through, Dana turns past Alex to ask Tom directly whether adding a new hire now would actually slow Falcon down before September 14, while Marcus and Priya try to treat a single req for Priya plus a spend freeze and uncosted contractor for Falcon as the sensible consensus."
+  },
+  "cast": {
+    "p1": "tencent/hy4",
+    "p2": "inclusionai/ling-3.2-flash",
+    "p3": "deepseek/deepseek-v4.1-flash-1017",
+    "p4": "openai/gpt-6-luna"
+  },
+  "turns": [
+    {
+      "n": 1,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus opens his pre-read by highlighting Falcon's doubled overtime and three-week slip, then asks Alex to explain why another permanent hire would not simply add cost to a project already missing its date.",
+      "says": "Falcon's overtime has doubled since April, yet you're still three weeks behind, so help me understand the return on that spend. Why would adding two engineers mid-stream do anything other than slow you down further and push the cost higher?"
+    },
+    {
+      "n": 2,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Answer Marcus directly by separating the overtime and delay caused by the broken vendor API from the case for targeted capacity, without letting him frame the request as two mid-stream hires.",
+      "says": "Marcus, the overtime isn't bloat: it doubled after two engineers left in March, and the vendor's late API added three weeks. Can we first agree on the hours breakdown before judging the spend?"
+    },
+    {
+      "n": 3,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus concedes the hours breakdown only long enough to reframe it as proof of weak control, pressing Alex to explain why any permanent Falcon hiring should survive the freeze.",
+      "says": "Fine, we can look at the hours breakdown, but only so we can see where the control broke down. Two departures in March were inside your budget, so why weren't they absorbed by reprioritizing instead of buying the same capacity back at double the rate?"
+    },
+    {
+      "n": 4,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Answer Marcus’s challenge with the specific hours breakdown and explain why reprioritizing could not replace the two lost engineers without jeopardizing September 14.",
+      "says": "Marcus, the two March departures left a real gap, and the overtime followed from it. I can't give you a verified hours breakdown today, so I'll bring one by Thursday."
+    },
+    {
+      "n": 5,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus presses Alex on why the March departures were not absorbed through reprioritization, using the missing hours breakdown to cast Falcon's spending as poorly controlled.",
+      "says": "So there's no verified breakdown today, which means I can't tell whether the doubled spend bought speed or just covered a gap you chose not to reprioritize. If the Thursday breakdown can't show that overtime fell after you cut scope, I'll take that as evidence the spend wasn't controlled, not as evidence of a hiring need."
+    },
+    {
+      "n": 6,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Alex needs to reject Marcus’s loaded either-or test, commit to a verified Thursday breakdown, and refocus the decision on what Falcon must cut or staff to protect September 14.",
+      "says": "Marcus, the overtime followed two March departures and the vendor's late API, not a choice to avoid reprioritizing. Dana, what outcome do you need from this meeting on headcount?"
+    },
+    {
+      "n": 7,
+      "speaker": "p1",
+      "name": "Dana",
+      "direction": "Marcus wants to preempt Alex’s appeal to Dana by restating the one-requisition limit and pressing him to accept a Falcon spending freeze until he produces verified overtime controls.",
+      "says": "I need a path to September 14 that holds the line on headcount. Show me what we can cut from Falcon scope before you ask me for more budget."
+    },
+    {
+      "n": 8,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Alex should respond to Dana’s demand by proposing concrete Falcon scope cuts that protect September 14 while making clear that zero backfills would put the date at risk.",
+      "says": "Dana, the slip came from the vendor's late API, and I won't pretend we can cut our way back to 14 September. Which Falcon scope do you want me to drop first?"
+    },
+    {
+      "n": 9,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus wants to reframe Alex's scope-cut question as proof that Falcon's spending was poorly controlled and push Dana toward a Falcon hiring-and-spend freeze rather than new headcount.",
+      "says": "I hear no scope item named, on a project three weeks late with doubled overtime, and that is what uncontrolled spend looks like to me. I'm blocking new headcount for Falcon today and putting the spend freeze to a vote."
+    },
+    {
+      "n": 10,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Alex needs to respond to Marcus's blocking motion by naming concrete Falcon scope cuts and challenging the spend freeze before it hardens into consensus.",
+      "says": "Marcus, the overtime followed two March departures and the late vendor API, not poor planning. Dana, can you tell us whether a blocked headcount vote changes the 14 September demo commitment?"
+    },
+    {
+      "n": 11,
+      "speaker": "p1",
+      "name": "Dana",
+      "direction": "Dana wants to keep the freeze intact while forcing Alex to give a concrete answer on whether September 14 still stands and what Falcon scope he will cut.",
+      "says": "A blocked vote does not change the commitment. It changes the plan."
+    },
+    {
+      "n": 12,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus wants to lock in the freeze while Alex is exposed, pressing Dana to make the headcount block and Falcon spend freeze explicit rather than letting Alex reopen the case with Thursday's numbers.",
+      "says": "Then let's make the plan explicit: I move we freeze Falcon spend and hold headcount flat, and I ask Dana to put that to a vote now, before Thursday's numbers reopen the case."
+    },
+    {
+      "n": 13,
+      "speaker": "p3",
+      "name": "Priya",
+      "direction": "Alex needs to stop the immediate freeze vote by pressing Dana for a specific scope cut and a realistic September 14 plan before Marcus locks in the freeze.",
+      "says": "Before we vote, Dana, I think we owe it to Falcon to name the scope cut first — my team can absorb one req and start ramping within three weeks, so maybe the freeze isn't the only lever here."
+    },
+    {
+      "n": 14,
+      "speaker": "p4",
+      "name": "Tom",
+      "direction": "Marcus wants to shut down Priya’s delay tactic and force an immediate vote on freezing Falcon’s spend and headcount before Alex can regroup.",
+      "says": "Don’t vote on a freeze before the Thursday hours breakdown; it won’t tell you what the vendor API delay did to the work. The API arrived three weeks late, and half the endpoints were broken—we’ve been rebuilding around it."
+    },
+    {
+      "n": 15,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Marcus wants to dismiss Tom's vendor objection as unquantified, press Dana to lock in the Falcon spend freeze and flat headcount now, and frame Priya's single requisition as the cleaner use of capacity.",
+      "says": "Tom, before we vote, Dana needs your read: the API arrived three weeks late with broken endpoints, so what does that mean for the 14 September scope we can deliver?"
+    },
+    {
+      "n": 16,
+      "speaker": "p4",
+      "name": "Tom",
+      "direction": "Alex needs to answer Dana’s September 14 question without accepting Marcus’s freeze framing, while keeping Tom’s vendor-API evidence central and forcing a concrete scope decision before any vote.",
+      "says": "The API came three weeks late, and half the endpoints were broken; we’ve been rebuilding around it. I can’t honestly tell you September 14 is safe at the current scope—what specific scope are we cutting before anyone votes on a freeze?"
+    },
+    {
+      "n": 17,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus wants to dismiss Tom’s vendor explanation as another unverified excuse and press Dana to hold the vote on freezing Falcon’s spend and headcount now.",
+      "says": "Tom, a late API is a story until someone prices it, and nobody has shown me a single number tying those three weeks to the doubled overtime. Dana, I'm asking you to call the vote now on freezing Falcon spend and holding headcount flat, before Thursday's breakdown turns into another excuse."
+    },
+    {
+      "n": 18,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Alex needs to stop Marcus from forcing an immediate freeze vote by naming a concrete Falcon scope cut and asking Dana to judge that plan against the September 14 commitment.",
+      "says": "Marcus, nobody has proven the overtime is bloat, and it followed two March departures plus the late API. Dana, before any vote, can you say whether a blocked vote changes the demo date or just the plan?"
+    },
+    {
+      "n": 19,
+      "speaker": "p1",
+      "name": "Dana",
+      "direction": "Dana wants to stop the circular argument, restate the one-requisition ceiling, and put Alex on the spot to name a concrete Falcon scope cut before she allows any vote.",
+      "says": "No vote until Alex names one concrete Falcon scope cut. Which feature comes out first?"
+    },
+    {
+      "n": 20,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Name one concrete Falcon scope cut and tie it to the September 14 commitment before Dana allows any vote.",
+      "says": "Dana, the scope cut I can name today is the non-demo API integration work, which frees two engineers for the demo path. Can you confirm that removing that work from Falcon is a decision you will make, not just a plan I owe you?"
+    },
+    {
+      "n": 21,
+      "speaker": "p1",
+      "name": "Dana",
+      "direction": "Dana tests whether Alex's named cut is real and sufficient, pressing him to state exactly what September 14 scope survives and what capacity gap remains before she decides on the freeze.",
+      "says": "I'll make the call if the cut is real. Tell me exactly what ships on September 14 with that integration removed, and what capacity gap still remains."
+    },
+    {
+      "n": 22,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Answer Dana precisely by defining the reduced September 14 demo scope and the remaining capacity gap without inventing verified numbers or conceding that overtime was uncontrolled.",
+      "says": "Dana, the cut I can name is the non-demo API integration work, freeing two engineers for the demo path. Tom, can you say plainly whether the demo scope holds with that removed?"
+    },
+    {
+      "n": 23,
+      "speaker": "p4",
+      "name": "Tom",
+      "direction": "Tom should answer Dana’s capacity question plainly, explaining whether the named scope cut protects September 14 and whether a new hire would help or slow Falcon before the demo.",
+      "says": "With the non-demo API integration removed, September 14 is more plausible, but I still can’t say the demo scope holds safely—we have a capacity gap after two people left, and the broken endpoints are still driving rebuild work. A new engineer won’t be productive before the demo; backfills help us recover afterward, but they don’t make an earlier date safe."
+    },
+    {
+      "n": 24,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Seize on Tom's admission that a new hire will not help before September 14 to push Dana for an immediate Falcon spend-and-headcount freeze while dismissing backfills as an unjustified Q4 expense.",
+      "says": "Your own engineer just said a new hire won't be productive before the demo and backfills only help afterward, so Dana, I'm asking you to call the vote now on freezing Falcon spend and holding headcount flat through Q4. If Falcon needs bodies in Q4, Alex owes us a costed plan, not a hand-wave."
+    },
+    {
+      "n": 25,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Alex should stop Marcus from turning Tom's answer into a permanent freeze by separating pre-demo scope cuts from the Q4 backfill decision and asking Dana for a specific decision before any vote.",
+      "says": "Marcus, the overtime followed the two March departures and the late vendor API, and I won't let it be called bloat without the breakdown. Dana, before any freeze vote, can you say whether a blocked headcount vote changes the 14 September demo date?"
+    },
+    {
+      "n": 26,
+      "speaker": "p1",
+      "name": "Dana",
+      "direction": "Marcus wants to force Dana's freeze vote now, using Tom's admission that a new hire won't help before the demo and Alex's repeated refusal to accept the bloat framing as evidence that Falcon needs tighter spending control.",
+      "says": "I’m putting the freeze vote on the table now. Alex, give me the one number that makes two requisitions better for September 14 than holding headcount flat."
+    },
+    {
+      "n": 27,
+      "speaker": "p3",
+      "name": "Priya",
+      "direction": "Answer Dana’s demand with one concrete, defensible number or honestly admit that two requisitions cannot improve September 14, while separating demo recovery from Q4 capacity.",
+      "says": "Dana, my team can put a hire into production inside three weeks on the revenue work, so I'd ask for the single req we're allowed to go to my side today. For Falcon, a contractor or partial support from us after the demo is probably the cleaner lever than permanent headcount."
+    },
+    {
+      "n": 28,
+      "speaker": "p2",
+      "name": "Marcus",
+      "direction": "Marcus presses Dana to adopt Priya’s compromise and freeze Falcon spending immediately.",
+      "says": "Priya just handed us a lever that actually produces within three weeks, so Dana, take the single req off the table and move it to her side, and freeze Falcon spend today with the non-demo integration cut as the condition. If Falcon needs bodies after the demo, Alex brings me a costed plan with numbers, not a story."
+    },
+    {
+      "n": 29,
+      "speaker": "OUR_GUY",
+      "name": "Alex",
+      "direction": "Alex needs to stop Marcus and Priya from turning their single-req-plus-freeze proposal into consensus by forcing Dana to separate the September 14 scope decision from the Q4 headcount and spend decision.",
+      "says": "Marcus, the overtime followed two March departures and the late vendor API, and I won't accept bloat without the breakdown. Dana, does the non-demo integration cut change your vote on the two reqs?"
+    },
+    {
+      "n": 30,
+      "speaker": "p1",
+      "name": "Dana",
+      "direction": "Marcus wants to shut down Alex's attempt to reopen the two-req question by treating the scope cut as grounds for a freeze rather than new hiring, and press Dana to award Priya the single req.",
+      "says": "The cut keeps the September 14 path alive, but it doesn’t reopen two reqs. I’m moving the single req to Priya and freezing Falcon headcount through Q4."
+    }
+  ],
+  "ended": "max_turns",
+  "lessons_given": [
+    "Answer the question being asked before returning to your preferred argument. If you lack a credible scope list, admit it and commit to a specific deadline.",
+    "Bring a demo plan with named scope cuts, owners, dates and risks. Keep 14 September as the customer commitment; don't promise the same scope or an earlier date without evidence.",
+    "Separate what helps before the demo from what restores sustainable capacity afterward. Be candid about hiring ramp time and the onboarding burden.",
+    "Translate overtime and attrition into delivery and cost risks, backed by a breakdown of hours and work delivered. Don't assert that every extra hour was caused by the vendor or departures unless the data supports it.",
+    "Test a contractor on availability, cost, ramp and suitable tasks instead of rejecting the idea. A contractor can be a bridge without automatically replacing a permanent hire.",
+    "Prepare Tom to give a concise, honest account of technical risks and options, not a reassuring script. Agree beforehand who will answer which questions so his candor helps the decision.",
+    "Give a direct answer on the date, but attach the conditions needed to make it credible. Do not let a planning target become an unconditional promise.",
+    "Bring a verified overtime breakdown and a plan to reduce the load. If the numbers are not ready, say so and commit to a specific follow-up.",
+    "Explain how a backfill helps in stages: what it can realistically absorb after ramp-up and why the remaining team needs that relief. Do not imply a new hire instantly fixes the demo.",
+    "Prepare a demo-scope proposal and a capacity trade-off before the meeting. If leadership removes resources, make them choose what work stops and what risk they accept.",
+    "Coordinate with Tom beforehand without asking him to hide risks. Agree who will explain the technical facts and who will translate them into a decision.",
+    "When someone summarizes a decision you did not make, correct it immediately and ask the actual decision-maker to state the outcome."
+  ],
+  "cuts": {
+    "p1": 1
+  },
+  "event_id": "sample-meeting"
+}

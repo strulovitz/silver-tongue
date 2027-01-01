@@ -1,0 +1,6 @@
+EARLIER SUMMARY:
+{{SO_FAR}}
+SENTENCES SINCE THEN:
+{{SENTENCES}}
+In at most 120 words, say what has happened so far in this conversation, for an assistant helping {{OUR_GUY_NAME}}: what was decided, what is still open, who is pushing for what, and how it stands for him.
+Return: {"so_far": ""}

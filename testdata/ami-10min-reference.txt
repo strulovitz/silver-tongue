@@ -1,0 +1,234 @@
+# AMI corpus ES2002a, source time 60s to 660s (10 minutes). Speakers A-D as labelled in the AMI annotations.
+# Close-mic mix: ami-10min-close.wav. Far microphone: ami-10min-far.wav (Array1-01).
+[00:00.35-00:07.55] Speaker B: . Um and um this is just what we're gonna be doing over the next twenty five minutes
+[00:07.21-00:07.45] Speaker D: Mm-hmm.
+[00:07.55-00:14.91] Speaker B: . Um so first of all, just to kind of make sure that we all know each other, I'm Laura and I'm the project manager. Do
+[00:14.89-00:15.24] Speaker D: Great
+[00:14.91-00:16.10] Speaker B: you
+[00:16.10-00:17.29] Speaker B: want to introduce yourself again?
+[00:17.44-00:20.87] Speaker A: Hi, I'm David and I'm supposed to be an industrial designer
+[00:20.81-00:21.26] Speaker B: Okay
+[00:22.08-00:24.46] Speaker D: And I'm Andrew and I'm uh our marketing
+[00:25.99-00:27.17] Speaker C: Um
+[00:26.07-00:26.50] Speaker D: expert.
+[00:27.17-00:28.71] Speaker C: I'm Craig and I'm User Interface.
+[00:29.30-00:41.76] Speaker B: Great. Okay. Um so we're designing a new remote control and um Oh I have to record who's here actually. So that's David, Andrew and Craig, isn't it?
+[00:44.89-00:46.58] Speaker B: And you all arrived on time.
+[00:48.96-01:12.03] Speaker B: Um yeah so des uh design a new remote control. Um, as you can see it's supposed to be original, trendy and user friendly. Um so that's kind of our our brief, as it were. Um and so there are three different stages to the design. Um I'm not really sure what what you guys have already received um in your emails. What did you get?
+[01:12.57-01:15.18] Speaker A: Um, I just got the project announcement about
+[01:15.08-01:15.44] Speaker B: Mm-hmm
+[01:15.18-01:15.44] Speaker A: what the
+[01:15.44-01:17.37] Speaker A: project is. Designing
+[01:17.12-01:17.39] Speaker D: Mm-hmm
+[01:17.37-01:17.42] Speaker A: a
+[01:17.42-01:19.15] Speaker A: remote control. That's about it
+[01:18.96-01:19.51] Speaker D: Mm-hmm
+[01:19.15-01:19.73] Speaker A: , didn't
+[01:19.51-01:19.75] Speaker D: . Yeah
+[01:19.73-01:19.84] Speaker A: get
+[01:19.75-01:20.07] Speaker D: , that's
+[01:19.84-01:20.10] Speaker A: anything
+[01:20.07-01:20.36] Speaker D: that's
+[01:20.10-01:20.77] Speaker A: else
+[01:20.10-01:20.46] Speaker B: Is that what
+[01:20.36-01:20.56] Speaker D: it
+[01:20.46-01:20.83] Speaker B: everybody
+[01:20.47-01:20.83] Speaker C: Yeah
+[01:20.77-01:20.87] Speaker A: . Did
+[01:20.83-01:21.53] Speaker B: got
+[01:20.87-01:21.98] Speaker A: you get the same thing
+[01:21.53-01:22.66] Speaker B: ? Okay
+[01:21.80-01:21.95] Speaker D: Yeah.
+[01:22.66-01:46.72] Speaker B: . Um. So we're gonna have like individual work and then a meeting about it. And repeat that process three times. Um and at this point we get try out the whiteboard over there. Um. So uh you get to draw your favourite animal and sum up your favourite characteristics of it. So who would like to go
+[01:46.67-01:46.82] Speaker D: I
+[01:46.72-01:47.31] Speaker B: first
+[01:46.82-01:47.36] Speaker D: will go
+[01:47.36-01:47.81] Speaker D: . That's fine.
+[01:47.84-01:48.84] Speaker B: Very good.
+[01:54.20-01:56.69] Speaker D: Alright. So
+[02:01.39-02:02.34] Speaker D: This one here, right?
+[02:03.26-02:04.24] Speaker B: Mm-hmm
+[02:03.93-02:05.34] Speaker D: Okay
+[02:05.34-02:08.35] Speaker D: . Very nice. Alright. My favourite animal
+[02:10.01-02:11.68] Speaker D: is like
+[02:23.45-02:24.24] Speaker D: A beagle.
+[02:31.97-02:36.46] Speaker D: Um charac favourite characteristics of it? Is that right
+[02:35.95-02:36.60] Speaker B: Yeah
+[02:36.46-02:36.87] Speaker D: ? Uh
+[02:36.60-02:36.77] Speaker B: . Yeah.
+[02:36.87-03:02.41] Speaker D: , right, well basically um high priority for any animal for me is that they be willing to take a lot of physical affection from their family. And, yeah that they have lots of personality and uh be fit and in robust good health. So this is blue. Blue beagle. My family's beagle.
+[03:03.40-03:05.70] Speaker B: Right. Lovely.
+[03:15.07-03:17.26] Speaker C: Well, my favourite animal would be a monkey.
+[03:28.00-03:33.99] Speaker C: Then they're small cute and furry, and uh when planet of the apes becomes real, I'm gonna be up there with them.
+[03:35.67-03:36.02] Speaker B: Right
+[03:35.83-03:36.15] Speaker A: Cool
+[03:40.75-03:42.65] Speaker A: There's too much gear.
+[03:45.96-03:53.37] Speaker B: You can take as long over this as you like, because we haven't got an awful lot to discuss. Ok oh we do we do. Don't feel like you're in a rush, anyway
+[03:53.26-03:54.25] Speaker A: Okay
+[03:56.02-03:58.03] Speaker D: I coulda told you a whole lot more about beagles
+[03:57.94-03:58.70] Speaker B: Ach
+[03:58.03-03:58.88] Speaker D: . Boy, let me tell
+[03:58.70-03:58.97] Speaker B: why not
+[03:58.88-04:00.92] Speaker D: you
+[03:58.97-04:00.43] Speaker B: We might have to get you up again then.
+[04:01.14-04:03.58] Speaker B: I don't know what mine is. I'm gonna have to think on the spot now.
+[04:07.06-04:07.90] Speaker D: Impressionist.
+[04:09.38-04:10.85] Speaker A: Can't draw.
+[04:12.05-04:12.14] Speaker B: Is
+[04:12.06-04:12.84] Speaker A: Um
+[04:12.14-04:15.13] Speaker B: that a whale
+[04:12.84-04:13.52] Speaker A: . Yeah.
+[04:18.58-04:28.15] Speaker A: Um, well anyway, I don't know, it's just the first animal I can think off the top of my head. Um. Yes. Big reason is 'cause I'm allergic to most animals. Allergic
+[04:27.91-04:28.53] Speaker B: Ah
+[04:28.15-04:28.53] Speaker A: to animal
+[04:28.53-04:38.76] Speaker A: fur, so um fish was a natural choice. Um, yeah, and I kind of like whales. They come in and go eat everything in sight. And they're quite
+[04:38.48-04:39.05] Speaker D: Alright
+[04:38.76-04:39.27] Speaker A: harmless
+[04:39.27-04:41.52] Speaker A: and mild and interesting.
+[04:41.85-04:42.20] Speaker D: Mm.
+[04:42.42-04:46.85] Speaker B: Okay. God, I still don't know what I'm gonna write about. Um.
+[04:49.66-04:50.84] Speaker D: Superb sketch, by the way.
+[04:53.86-04:55.11] Speaker A: Tail's a bit big, I think
+[04:54.91-04:55.17] Speaker B: I
+[04:55.17-05:00.21] Speaker B: was gonna choose a dog as well. But I'll just draw a different kind of dog
+[04:59.62-04:59.90] Speaker D: Yep.
+[05:00.21-05:04.92] Speaker B: . M my favourite animal is my own dog at home. Um
+[05:07.01-05:08.63] Speaker B: That doesn't really look like him, actually.
+[05:13.30-05:14.72] Speaker B: He looks more like a pig, actually.
+[05:15.84-05:16.27] Speaker B: Ah well.
+[05:18.46-05:19.99] Speaker D: I see a dog in there
+[05:19.52-05:20.06] Speaker B: Do you
+[05:19.99-05:20.14] Speaker D: . Yep
+[05:20.06-05:20.19] Speaker B: ? Oh
+[05:20.19-05:20.97] Speaker B: that's very good of you.
+[05:22.82-05:23.68] Speaker D: Now I see a rooster.
+[05:28.27-05:29.07] Speaker B: Uh.
+[05:33.42-05:34.21] Speaker D: What kind is it?
+[05:34.87-05:53.77] Speaker B: Um he's a mixture of uh various things. Um and what do I like about him, um That's just to suggest that his tail wags. Um he's very friendly and cheery and always pleased to see you, and very kind of affectionate and um
+[05:55.00-06:02.22] Speaker B: uh and he's quite quite wee as well so you know he can doesn't take up too much space. Um
+[06:05.56-06:11.32] Speaker B: and uh And he does a funny thing where he chases his tail as well, which is quite amusing
+[06:11.27-06:11.38] Speaker D: Is
+[06:11.32-06:11.60] Speaker B: , so
+[06:11.38-06:13.44] Speaker D: he aware that th it's his own cha tail he's chasing?
+[06:13.83-06:20.90] Speaker B: It is. I think it is. He only does it after he's had his dinner and um he'll just all of a sudden just get up and start chasing his tail
+[06:20.33-06:20.47] Speaker D: Hmm.
+[06:20.90-06:21.92] Speaker B: 'round the living room.
+[06:22.02-06:23.21] Speaker A: It's an after dinner dog then.
+[06:23.59-06:24.34] Speaker B: Yeah, so
+[06:24.05-06:24.41] Speaker D: Probably when
+[06:24.34-06:25.26] Speaker B: uh
+[06:24.41-06:27.35] Speaker D: he was little he got lots of attention for doing it and
+[06:27.15-06:27.47] Speaker B: Yeah
+[06:27.35-06:27.54] Speaker D: has
+[06:27.47-06:28.08] Speaker B: , maybe
+[06:27.54-06:28.71] Speaker D: forever been conditioned
+[06:29.00-06:33.61] Speaker B: Maybe. Right, um where did you find this? Just down here? Yeah.
+[06:35.51-06:36.76] Speaker B: Okay.
+[06:38.92-06:42.97] Speaker B: Um what are we doing next? Uh um.
+[06:45.51-06:50.66] Speaker B: Okay, uh we now need to discuss the project finance. Um
+[06:52.41-07:08.64] Speaker B: so according to the brief um we're gonna be selling this remote control for twenty five Euro, um and we're aiming to make fifty million Euro. Um so we're gonna be selling this on an international scale. And uh we don't
+[07:08.56-07:08.91] Speaker D: 'Kay
+[07:08.64-07:08.93] Speaker B: want it to
+[07:08.93-07:15.00] Speaker B: cost any more than uh twelve fifty Euros, so fifty percent of the selling price.
+[07:16.02-07:17.60] Speaker D: Um, can we just go over that again?
+[07:17.99-07:18.46] Speaker B: Sure.
+[07:19.16-07:24.10] Speaker D: Uh, so bas at twel Alright, yeah. Okay.
+[07:25.28-07:28.76] Speaker D: So cost like production cost is
+[07:28.17-07:28.92] Speaker B: All together
+[07:28.76-07:29.00] Speaker D: twelve
+[07:29.00-07:34.00] Speaker D: fifty, but selling price is is that wholesale or retail? Like on the shelf.
+[07:35.16-07:38.35] Speaker B: Um I dunno. I imagine That's a good
+[07:38.31-07:38.59] Speaker D: Our
+[07:38.35-07:38.91] Speaker B: question
+[07:38.59-07:39.09] Speaker D: sale
+[07:39.09-07:40.65] Speaker D: our sale anyway
+[07:39.67-07:40.65] Speaker B: I imagine it probably is
+[07:40.65-07:40.81] Speaker B: our
+[07:40.65-07:41.09] Speaker D: Yeah
+[07:40.81-07:41.13] Speaker B: sale
+[07:41.09-07:42.24] Speaker D: , okay
+[07:41.13-07:42.28] Speaker B: actually because it's probably
+[07:42.24-07:42.57] Speaker D: okay
+[07:42.28-07:42.60] Speaker B: up to
+[07:42.60-07:42.91] Speaker B: the
+[07:44.21-07:46.94] Speaker B: the um the retailer to uh
+[07:46.79-07:47.05] Speaker D: Okay
+[07:46.94-07:47.21] Speaker B: sell
+[07:47.21-07:49.56] Speaker B: it for whatever price they want
+[07:48.90-07:49.14] Speaker D: Mm-hmm.
+[07:49.56-07:50.20] Speaker B: . Um.
+[07:51.58-07:51.81] Speaker D: Alright.
+[07:51.83-07:58.19] Speaker B: But I I don't know, I mean do you think the fact that it's going to be sold internationally will have a bearing on how we design it at all?
+[07:58.77-07:59.13] Speaker D: Yes.
+[07:59.31-08:01.17] Speaker B: Think it will
+[08:00.69-08:00.94] Speaker D: Mm-hmm.
+[08:01.17-08:02.15] Speaker B: ? Um.
+[08:03.86-08:04.12] Speaker D: Mm-hmm.
+[08:05.43-08:06.06] Speaker B: Hmm.
+[08:08.28-08:14.28] Speaker D: Well right away I'm wondering if there's um th th uh, like with D_V_D_ players, if there are zones
+[08:13.78-08:14.46] Speaker B: Oh yeah
+[08:14.28-08:15.01] Speaker D: . Um
+[08:14.46-08:15.06] Speaker B: , regions and
+[08:15.01-08:15.52] Speaker D: f
+[08:15.06-08:16.62] Speaker B: stuff, yeah
+[08:15.52-08:17.41] Speaker D: frequencies or something
+[08:16.62-08:17.56] Speaker B: . Yeah
+[08:17.41-08:18.44] Speaker D: um
+[08:17.56-08:18.06] Speaker B: . Okay.
+[08:18.44-08:25.35] Speaker D: as well as uh characters, um different uh keypad styles and s symbols
+[08:25.05-08:25.32] Speaker A: Hmm
+[08:25.13-08:25.93] Speaker B: Yeah
+[08:25.93-08:26.23] Speaker B: . Well for
+[08:26.17-08:26.70] Speaker D: Um
+[08:26.23-08:26.84] Speaker B: a remote control
+[08:26.84-08:28.63] Speaker B: , do you think that will be I suppose
+[08:28.46-08:28.66] Speaker D: I don't
+[08:28.63-08:28.81] Speaker B: it's
+[08:28.66-08:28.83] Speaker D: know
+[08:28.81-08:29.16] Speaker B: depends
+[08:29.16-08:31.01] Speaker B: on how complicated our remote control is.
+[08:31.22-08:31.58] Speaker D: Yeah.
+[08:31.74-08:40.21] Speaker A: It does make sense from maybe the design point of view 'cause you have more complicated characters like European languages, then you need more buttons.
+[08:40.42-08:41.33] Speaker B: Yeah
+[08:40.66-08:40.94] Speaker D: Yeah.
+[08:41.30-08:41.96] Speaker A: So
+[08:41.33-08:43.04] Speaker B: , yeah
+[08:41.96-08:42.52] Speaker A: , possibly
+[08:42.33-08:43.50] Speaker D: Yeah
+[08:43.04-08:43.90] Speaker B: . Okay
+[08:43.50-08:44.13] Speaker D: . And then a
+[08:44.13-08:48.82] Speaker D: and then al the other thing international is on top of the price. I'm thinking
+[08:51.00-08:56.78] Speaker D: the price might might appeal to a certain market in one region, whereas in another it'll be different, so
+[08:57.79-08:58.37] Speaker B: What, just like
+[08:58.26-08:58.45] Speaker D: Just
+[08:58.37-08:58.48] Speaker B: in
+[08:58.45-08:58.51] Speaker D: a
+[08:58.48-08:58.85] Speaker B: terms
+[08:58.51-08:59.01] Speaker D: chara just
+[08:58.85-08:59.18] Speaker B: of like
+[08:59.01-08:59.73] Speaker D: a characteristic
+[08:59.18-08:59.74] Speaker B: the wealth of the
+[08:59.73-08:59.88] Speaker D: of
+[08:59.74-09:00.43] Speaker B: country
+[08:59.88-09:00.01] Speaker D: the
+[09:00.43-09:01.18] Speaker B: ? Like how
+[09:01.09-09:01.65] Speaker D: Just
+[09:01.18-09:03.05] Speaker B: much money people have to spend on things
+[09:02.87-09:03.27] Speaker D: Or just
+[09:03.05-09:03.43] Speaker B: like
+[09:03.27-09:04.08] Speaker D: like
+[09:04.08-09:15.98] Speaker D: , basic product podi positioning, the twenty five Euro remote control might be a big hit in London, might not be such a big hit in Greece, who knows
+[09:15.74-09:15.98] Speaker B: Aye,
+[09:15.98-09:16.01] Speaker B: I
+[09:15.98-09:16.26] Speaker D: something
+[09:16.01-09:16.30] Speaker B: see what
+[09:16.26-09:16.39] Speaker D: like
+[09:16.30-09:16.41] Speaker B: you
+[09:16.39-09:16.77] Speaker D: that
+[09:16.41-09:16.91] Speaker B: mean
+[09:16.77-09:16.94] Speaker D: , yeah
+[09:16.91-09:17.28] Speaker B: , yeah
+[09:19.01-09:20.64] Speaker B: Marketing. Good marketing
+[09:20.48-09:20.64] Speaker D: Yep.
+[09:20.64-09:24.87] Speaker B: thoughts. Oh gosh, I should be writing all this down. Um.
+[09:55.45-10:00.07] Speaker D: Right away I'm making some kind of assumptions about what what information we're given

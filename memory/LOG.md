@@ -272,3 +272,15 @@
 
 ## 2026-12-16 — Production
 - Use [the studio handoff](../DAILY-STUDIO.md) for the current checkpoint and technical steps. All three songs, the comic, paired prompts, voices, film directions and lessons are in story/episodes/002/rehearse/.
+
+## 2027-01-01 — A3 Live built; L4 vector matcher failed; Nir's new vision for Opus 5.6
+- Asked Nir about songs; he wants the local song takes to wait for his girlfriend, and asked to continue with the actual software instead. A3 (Live, Part 3) started.
+- Installed Live packages (fastapi, uvicorn, sounddevice, soxr, onnxruntime, tokenizers, faster-whisper, pysilero-vad, sentence-transformers for verification only, piper-tts), libportaudio2, and the NVIDIA cuBLAS/cuDNN pip libraries.
+- Downloaded AMI meeting ES2002a audio and annotations; made 10-minute cuts testdata/ami-10min-close.wav and testdata/ami-10min-far.wav with testdata/ami-10min-reference.txt (232 utterances, 1,281 words).
+- Downloaded all-MiniLM-L6-v2 ONNX and tokenizer into local/models/minilm/ and five Piper English voices into local/models/piper/.
+- Wrote live/: audio.py, listener.py, stt.py, matcher.py, writer.py, session.py, health.py, devices.py, test_live.py, make_sample_run.py, background.txt (294 sentences), phantoms.txt; prompts live_system.txt, live_turn.txt, live_sofar.txt; engine/extra_run.py; added our_guy_name to the Cheat Sheet in engine/pack.py and regenerated the sample Cheat Sheet.
+- Ran one paid extra Engine run at Nir's approval: 65 calls, 130,210 prompt tokens, 6,118 completion tokens, 30 turns, saved testdata/extra-run.json. Made testdata/sample-run.wav with 5 distinct synthetic Piper voices (30 turns, 368.6 seconds).
+- Test results: L1 passed (microphones listed; 5 s recording loudness -28.3 dBFS); L2 passed (STT close mix 1,069 words, ratio 0.829; far mic 940 words, ratio 0.740); L3 passed (107 sentences, longest 12.0 s, none under 0.4 s); L4 FAILED 6/20 (MiniLM vectors verified identical to the official model, cosine 1.000; the vector/RAG matcher matches wording, and near-duplicate moments crowd the nearest 3); L5 ran (38 sentences, instant for all, refined for 22/38 due to 14-word rejections, 39 calls, 78,217 prompt and 4,166 completion tokens); L6 passed (triple speed, 3 abandoned calls, 0 stale lines); L7 passed with DEBUG_TRANSCRIPTS=off (0 new files contained a test sentence).
+- Nir rejected the RAG/vector approach completely and gave his new vision: NO PHONE AT ALL, ONLY STRONG LAPTOP; NO RAG STYLE AT ALL, ONLY CAPABLE LOCAL AI CHOOSE BETWEEN THE PRE-PREPARED OPTIONS. He chose Claude Opus 5.6 to replace Claude Fable 5.2 as architect.
+- Wrote the detailed hand-off memory/handoffs/2027-01-01-opus-new-vision.md (10,634 characters) and added a pointer at the top of memory/STATE.md and the global AGENTS.md. Next: Nir restarts OpenCode with Opus 5.6 and asks Opus to read the hand-off and correct the whole Bible.
+- Logs of the Live tests are in logs/live/ (git-ignored); local model files and test WAVs are not committed.

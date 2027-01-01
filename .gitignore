@@ -9,3 +9,5 @@ __pycache__/
 events/*
 !events/sample-meeting/
 events/*/work/
+local/models/
+testdata/*.wav

@@ -111,6 +111,7 @@ def pack_event(event_id, settings=None, event_dir=None):
     cheatsheet = {
         "schema_version": 1,
         "event": {"id": event_id, "title": event_input["title"], "created_at": created_at},
+        "our_guy_name": sheets["our_guy"]["name"],
         "tones": [{"key": key, "meaning": meaning} for key, meaning in tones.items()],
         "live_brief": merge["live_brief"],
         "lessons": merge["lessons"],

@@ -1,5 +1,9 @@
 # DECISIONS
 
+2027-01-01 — Nir rejected the RAG/vector matcher (all-MiniLM-L6-v2, dot product, nearest moments) after L4 passed only 6 of 20, and set the new vision: NO PHONE AT ALL, ONLY STRONG LAPTOP; NO RAG STYLE AT ALL, ONLY CAPABLE LOCAL AI CHOOSE BETWEEN THE PRE-PREPARED OPTIONS. He chose Claude Opus 5.6 to replace Claude Fable 5.2 as architect. The detailed hand-off is memory/handoffs/2027-01-01-opus-new-vision.md; Opus will correct the whole Bible.
+
+2027-01-01 — Builder addition, pending the architect's ruling: the Cheat Sheet in engine/pack.py now carries "our_guy_name" (regenerated events/sample-meeting/cheatsheet.json). Part 3.7's live_system prompt needs OUR_GUY_NAME, but the Part 1.9 Cheat Sheet schema has no field for it.
+
 16 December 2026 — Permanent: Nir expects creative invention and careful revision throughout Silver Tongue, equal to engineering. Songs need audible neighbouring rhymes, singable rhythm, character truth and meaningful development across refrains. Praise for one rhyme is not approval of a whole lyric. Check the words for mutual love and check the ending, even when spoken. See the whole-project craft amendment and new_testament/03-sound.md.
 
 15 December 2026 — Nir: the human story leads every artistic medium. The Last Alaskans, Alone and 14 Peaks are the references. Public support could change the outcome. Moodle shows how the work is made, like How Do They Do It? See the binding human-story amendment. Two Sentences rejected; retain the approved domino words.

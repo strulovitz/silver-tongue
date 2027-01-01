@@ -1,5 +1,22 @@
 # Silver Tongue | Current state
 
+## RESTART POINT (1 January 2027) — READ THIS FIRST
+
+Nir chose Claude Opus 5.6 as the new architect (replacing Claude Fable 5.2).
+Read `memory/handoffs/2027-01-01-opus-new-vision.md` before anything else: it
+explains Nir's new vision (NO PHONE AT ALL, ONLY STRONG LAPTOP; NO RAG STYLE AT
+ALL, ONLY CAPABLE LOCAL AI CHOOSE BETWEEN THE PRE-PREPARED OPTIONS), the L4
+failure (6 of 20), and what Opus must correct in the Bible.
+
+## App engineering status (1 January 2027)
+
+- A2 (Engine) complete: events/sample-meeting/cheatsheet.json has 51 moments.
+- A3 (Live) built today: live/ modules + test_live.py; L1, L2, L3, L5, L6, L7
+  ran and passed; L4 failed 6/20 because the MiniLM vector/RAG matcher matches
+  wording, not meaning. Nir rejected the vector approach; waiting for Opus.
+- A4 (Wire + phone), A5 (Desk) not started. Phone app must follow the new vision.
+- Test recordings are local only (testdata/*.wav, local/models/): not in git.
+
 ## 22 December 2026 — Suno 6.1 Moodle page (Open Bench) COMPLETE: all 12 songs embedded
 
 Page: "As Long as She Likes — Suno 6.1" in the free Open Bench course, built from
