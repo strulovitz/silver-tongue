@@ -326,3 +326,13 @@
 - engine/test_engine.py: added test_live_max_moments_selection and test_live_max_moments_in_packed_sheet (fake models; limit 2 keeps the two gaps, ids m0001/m0002, prints left out 6).
 - Engine and conversation tests: 15 pass. No paid simulation was run; the sample Cheat Sheet (51 moments) is below the limit and unchanged.
 - Next: STEP 5, correct live/test_live.py, then run L4, L5, L6, L7.
+
+## 2027-01-01: STEP 5 done (DeepSeek, builder) - L4 to L7 pass with the local model
+- live/test_live.py: L4 now runs live.choose_check; L5 report has, per sentence, the text (test audio only), understood (means), kind, lines, best and seconds after speech; passed when no finished call is left without a result and last_resort is at most 2. L6 computes cancelled produced results, two in a row, max calls at once, stale order. L7 does not print the probe sentence and reports PASS on zero new files.
+- live/session.py: added active-call counters and a processed list (no behaviour change) for the L6 log.
+- L4: PASSED. prepared 16 of 20 (same moment 9), small talk quiet 4/4, surprises 3/3, invalid 0, median 1.61 s, longest 2.62 s; 2 min 13 s total.
+- L5: PASSED. 38 sentences, cancelled 1, last_resort 0, missing 0, calls 43 (256,323 prompt, 1,624 completion tokens); 1.93 s first result, 3.19 s last, about 1.8-3.2 s after the speech ended.
+- L6: PASSED at triple speed. 13 cancelled calls, 0 produced a result, 0 two cancelled in a row, max 1 call at a time, 0 stale; calls 33 (194,491 prompt, 1,209 completion tokens).
+- L7: PASSED. DEBUG_TRANSCRIPTS=off, probe of 40 words from testdata/extra-run.json (not printed); 4 files already contained it (test sources and an old report); 0 new files after the session.
+- Offline suites: engine.test_engine + engine.test_conversation + live.test_session = 25 tests, all pass.
+- Next: STEP 6, L8 bag test on battery (needs Nir to unplug, close the lid and put the laptop in the bag).

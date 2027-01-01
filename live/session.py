@@ -91,6 +91,9 @@ class Session:
         self._summary_target = None
         self._summary_event = None
         self._summarizing = False
+        self.processed = []
+        self.active_calls = 0
+        self.max_active_calls = 0
 
     def start(self):
         with self._lock:
@@ -114,6 +117,9 @@ class Session:
             self._summary_target = None
             self._summary_event = None
             self._summarizing = False
+            self.processed = []
+            self.active_calls = 0
+            self.max_active_calls = 0
         if self.debug_transcripts:
             log("DEBUG_TRANSCRIPTS=on: text is written for test audio only")
         self.stt.load()
@@ -268,6 +274,9 @@ class Session:
                     self._active_event = event
                     self._active_protected = protected
                     self._processing = True
+                    self.active_calls += 1
+                    if self.active_calls > self.max_active_calls:
+                        self.max_active_calls = self.active_calls
                 else:
                     info = None
                     target = self._summary_target
@@ -279,9 +288,18 @@ class Session:
                     event = threading.Event()
                     self._summary_event = event
                     self._summarizing = True
+                    self.active_calls += 1
+                    if self.active_calls > self.max_active_calls:
+                        self.max_active_calls = self.active_calls
             if info is not None:
                 cancelled = self._process(info, event)
                 with self._cond:
+                    self.active_calls -= 1
+                    self.processed.append({
+                        "n": info["n"], "cancelled": bool(cancelled),
+                        "kind": self.records.get(info["n"], {}).get("kind"),
+                        "at": time.monotonic(),
+                    })
                     self._active_event = None
                     self._active_protected = False
                     self._processing = False
@@ -299,6 +317,7 @@ class Session:
             except Exception:
                 result = None
             with self._cond:
+                self.active_calls -= 1
                 self._summary_event = None
                 self._summarizing = False
                 if result:

@@ -125,36 +125,13 @@ def test_l3(settings=None):
 
 
 def test_l4(settings=None):
-    from .matcher import Matcher
+    from .choose_check import Check
 
-    if settings is None:
-        settings = load_settings()
     _ensure_logs()
-    cheatsheet = load_json(ROOT / "events" / "sample-meeting" / "cheatsheet.json")
-    moments = cheatsheet["moments"]
-    sample = moments[:20]
-    hits = []
-    misses = []
-    matcher_full = Matcher(cheatsheet, settings)
-    shared_embedder = matcher_full.embedder
-    for moment in sample:
-        query = moment["also_heard_as"][0]
-        found = matcher_full.find(query, excluded=[query])
-        nearest_ids = [item["moment_id"] for item in found["nearest"]]
-        if moment["id"] in nearest_ids:
-            hits.append(moment["id"])
-        else:
-            misses.append({"moment": moment["id"], "query": query, "nearest": nearest_ids})
-    lines = ["L4 MATCHER: also_heard_as REMOVED FROM THE INDEX"]
-    lines.append(f"moments tested: {len(sample)}")
-    lines.append(f"right moment in nearest 3: {len(hits)}")
-    lines.append(f"misses: {len(misses)}")
-    for miss in misses:
-        lines.append(f"miss {miss['moment']}: query={miss['query']} nearest={miss['nearest']}")
-    report = LOGS / "matcher-report.txt"
-    report.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {report}")
-    return {"moments": len(sample), "hits": len(hits), "misses": misses}
+    check = Check()
+    passed = check.run()
+    print(f"L4 choice check: {'PASSED' if passed else 'FAILED'} (see logs/choose/)")
+    return {"passed": passed}
 
 
 def _run_session(audio_file, speed, debug, settings=None, event_id=None):
@@ -178,29 +155,53 @@ def test_l5(settings=None, audio_file=None):
     session, records = _run_session(audio_file, 1.0, True, settings)
     lines = ["L5 LIVE CHAIN ON THE SAMPLE RUN"]
     lines.append("DEBUG_TRANSCRIPTS=on: test audio only")
+    last_resort_count = 0
+    missing = []
     for n in sorted(records):
         record = records[n]
         text = record.get("text") or ""
         base = record.get("stream_started", 0) + record.get("end_of_speech", 0)
         lines.append("")
         lines.append(f"sentence {n}: {text}")
-        instant = record.get("instant")
-        if instant:
-            lines.append(f"  instant ({instant['at'] - base:.2f}s), best {instant['best']}: "
-                         + " | ".join(f"{key}={value}" for key, value in instant["lines"].items()))
+        if record.get("cancelled"):
+            lines.append("  no answer: the call was cancelled by a newer sentence")
+            continue
+        kind = record.get("kind")
+        if kind in ("prepared", "new", "quiet", "last_resort"):
+            means = record.get("means")
+            if means is not None:
+                lines.append(f"  understood: {means}")
+            at = record.get("at")
+            when = f"{at - base:.2f}s after the speech ended" if at is not None else "time unknown"
+            if kind == "quiet":
+                lines.append(f"  kind: quiet ({when})")
+            else:
+                moment = record.get("moment")
+                label = f"{kind} ({moment})" if moment else kind
+                lines.append(f"  kind: {label} ({when}), best {record.get('best')}")
+                block = record.get("lines") or {}
+                lines.append("  lines: " + " | ".join(f"{key}={value}" for key, value in block.items()))
+                if record.get("pending_at") is not None:
+                    lines.append(f"  pending shown at {record['pending_at'] - base:.2f}s")
+                if kind == "last_resort":
+                    last_resort_count += 1
+            continue
+        if kind in ("failed", "limit") or record.get("pending_at") is not None:
+            missing.append(n)
+            lines.append(f"  kind: {kind or 'none'} (NO RESULT)")
         else:
-            lines.append("  instant: none")
-        refined = record.get("refined")
-        if refined:
-            lines.append(f"  refined ({refined['at'] - base:.2f}s), best {refined['best']}: "
-                         + " | ".join(f"{key}={value}" for key, value in refined["lines"].items()))
-        else:
-            lines.append("  refined: none")
+            lines.append("  no answer: a newer sentence overtook it before it was chosen")
+    usage = getattr(session.chooser, "usage", {}) or {}
+    passed = not missing and last_resort_count <= 2
+    lines.append("")
+    lines.append(f"sentences heard: {len(records)}; cancelled: {session.abandoned_calls}; "
+                 f"last_resort: {last_resort_count}; calls: {usage.get('calls', 0)}")
+    lines.append(f"result: {'PASS' if passed else 'FAIL'}")
     report = LOGS / "session-report.txt"
     report.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {report} sentences={len(records)} abandoned={session.abandoned_calls} "
-          f"calls={session.writer.usage['calls']}")
-    return {"records": records, "abandoned": session.abandoned_calls}
+          f"last_resort={last_resort_count} missing={len(missing)} calls={usage.get('calls', 0)}")
+    return {"records": records, "abandoned": session.abandoned_calls, "passed": passed}
 
 
 def test_l6(settings=None, audio_file=None):
@@ -208,25 +209,35 @@ def test_l6(settings=None, audio_file=None):
     if audio_file is None:
         audio_file = ROOT / "testdata" / "sample-run.wav"
     session, records = _run_session(audio_file, 3.0, True, settings)
-    lines = ["L6 LATEST WINS AT TRIPLE SPEED"]
-    lines.append(f"sentences: {len(records)}")
-    lines.append(f"abandoned calls: {session.abandoned_calls}")
-    stale = []
-    last_n = 0
-    for n in sorted(records):
-        record = records[n]
-        for kind in ("instant", "refined"):
-            if kind in record:
-                if n < last_n:
-                    stale.append((n, kind))
-                last_n = max(last_n, n)
-    lines.append(f"stale lines emitted: {len(stale)}")
-    functions_ok = len(stale) == 0
-    lines.append(f"result: {'PASS' if functions_ok else 'FAIL'}")
+    lines = ["L6 NEWEST FIRST AT TRIPLE SPEED"]
+    usage = getattr(session.chooser, "usage", {}) or {}
+    lines.append(f"sentences heard: {len(records)}")
+    lines.append(f"cancelled calls: {session.abandoned_calls}")
+    cancelled_ns = [n for n in sorted(records) if records[n].get("cancelled")]
+    lines.append("cancelled sentences: " + (", ".join(str(n) for n in cancelled_ns) or "none"))
+    produced = [n for n in cancelled_ns
+                if records[n].get("kind") in ("prepared", "new", "quiet", "last_resort")]
+    lines.append(f"cancelled sentences that produced a result: {len(produced)}")
+    seq = getattr(session, "processed", [])
+    consecutive = 0
+    for first, second in zip(seq, seq[1:]):
+        if first.get("cancelled") and second.get("cancelled"):
+            consecutive += 1
+    lines.append(f"two cancelled calls in a row: {consecutive}")
+    max_active = getattr(session, "max_active_calls", 0)
+    lines.append(f"largest number of calls at the same time: {max_active}")
+    results = [item["n"] for item in seq
+               if item.get("kind") in ("prepared", "new", "quiet", "last_resort")]
+    stale = sum(1 for first, second in zip(results, results[1:]) if second <= first)
+    lines.append(f"results sent in an older order after a newer one (stale): {stale}")
+    lines.append(f"calls used: {usage.get('calls', 0)}")
+    passed = (len(produced) == 0 and consecutive == 0 and max_active <= 1 and stale == 0)
+    lines.append(f"result: {'PASS' if passed else 'FAIL'}")
     report = LOGS / "latest-wins-report.txt"
     report.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {report} sentences={len(records)} abandoned={session.abandoned_calls} stale={len(stale)}")
-    return {"records": records, "abandoned": session.abandoned_calls, "stale": stale}
+    print(f"wrote {report} sentences={len(records)} abandoned={session.abandoned_calls} "
+          f"produced={len(produced)} consecutive={consecutive} max_active={max_active} stale={stale}")
+    return {"records": records, "abandoned": session.abandoned_calls, "stale": stale, "passed": passed}
 
 
 def _search_text(probe):
@@ -253,10 +264,12 @@ def test_l7(settings=None, audio_file=None):
     _ensure_logs()
     if audio_file is None:
         audio_file = ROOT / "testdata" / "sample-run.wav"
-    source = load_json(ROOT / "testdata" / "extra-run.json") if (ROOT / "testdata" / "extra-run.json").exists() else None
     probe = None
-    if source:
-        for turn in source.get("turns", []):
+    source_path = ROOT / "testdata" / "extra-run.json"
+    if source_path.exists():
+        source = load_json(source_path)
+        run = source.get("run", source) if isinstance(source, dict) else {}
+        for turn in run.get("turns", []):
             if len(turn.get("says", "").split()) >= 8:
                 probe = turn["says"].strip()
                 break
@@ -266,17 +279,20 @@ def test_l7(settings=None, audio_file=None):
     new_files = sorted(after - baseline)
     lines = ["L7 PRIVACY SEARCH"]
     lines.append("DEBUG_TRANSCRIPTS=off")
-    lines.append(f"probe sentence: {probe}")
-    lines.append(f"files that already contain the probe (test sources): {len(baseline)}")
+    words = len(probe.split()) if probe else 0
+    lines.append(f"probe: one sentence of {words} words from testdata/extra-run.json (not printed here)")
+    lines.append(f"files that already contain it before the session: {len(baseline)}")
     for item in sorted(baseline):
         lines.append(f"  source: {item}")
     lines.append(f"new files containing it after the session: {len(new_files)}")
     for item in new_files:
         lines.append(f"  found: {item}")
+    passed = bool(probe) and len(new_files) == 0
+    lines.append(f"result: {'PASS' if passed else 'FAIL'}")
     report = LOGS / "privacy-report.txt"
     report.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {report} new={len(new_files)}")
-    return {"found": new_files, "baseline": sorted(baseline)}
+    print(f"wrote {report} new={len(new_files)} probe_words={words}")
+    return {"found": new_files, "baseline": sorted(baseline), "passed": passed}
 
 
 def main():

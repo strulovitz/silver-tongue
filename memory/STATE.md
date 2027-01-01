@@ -4,9 +4,10 @@
 
 Claude Opus 5.6 corrected the Bible to Nir's decisions: no vectors; a capable local model on the closed laptop in the bag chooses the prepared answer by meaning and writes new ones only when nothing fits; the phone is a screen; the earphone is required and says the best answer by itself; our own APK first, Google Play optional and later.
 
-STEP 1 to STEP 4 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 4: engine/pack.py keeps at most LIVE_MAX_MOMENTS (100) moments: all gaps first, then the last round, then earlier rounds from newest to oldest; prints the number left out; ids are renumbered. Two new offline tests (selection and packed sheet). Engine tests: 15 pass. No paid simulation was run. test_live.py still has the old L4-L6 code (STEP 5).
+STEP 1 to STEP 5 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 5 results on the laptop, local model, mains power: L4 PASSED (choose_check: prepared 16 of 20, the very same moment 9, small talk quiet 4 of 4, surprises noticed 3 of 3, invalid 0, median choice 1.61 s, longest 2.62 s). L5 PASSED (sample-run.wav at real speed: 38 sentences, cancelled 1, last_resort 0, missing 0, 43 calls; about 1.8 to 3.2 s from end of speech to result). L6 PASSED at triple speed (13 cancelled calls, 0 produced a result, 0 two in a row, max 1 call at a time, 0 stale; 33 calls). L7 PASSED (DEBUG_TRANSCRIPTS=off: 0 new files contain the probe sentence). Offline tests: Engine 15 and live 10, all pass (25). live/test_live.py now matches the new flow.
+- Reports: logs/live/session-report.txt, latest-wins-report.txt, privacy-report.txt; logs/choose/silver-live.txt (all git-ignored).
 
-NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 5 (correct live/test_live.py; run L4, L5, L6, L7). Wait for Nir's go.
+NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 6 (L8 bag test on battery; Nir unplugs, closes the lid and puts the laptop in the bag). Wait for Nir's go.
 
 ## App engineering status
 
