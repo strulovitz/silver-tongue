@@ -295,10 +295,197 @@ def test_l7(settings=None, audio_file=None):
     return {"found": new_files, "baseline": sorted(baseline), "passed": passed}
 
 
+class _LoopSource:
+    """Loop one WAV file for a fixed time, at real speed, until asked to stop."""
+
+    def __init__(self, path, seconds, state, speed=1.0):
+        self.path = path
+        self.seconds = float(seconds)
+        self.state = state
+        self.speed = float(speed)
+
+    def chunks(self):
+        from .audio import FileSource
+
+        end = time.monotonic() + self.seconds
+        while time.monotonic() < end and not self.state.get("stop"):
+            source = FileSource(self.path, realtime=True, speed=self.speed)
+            for chunk in source.chunks():
+                if time.monotonic() >= end or self.state.get("stop"):
+                    source.close()
+                    return
+                yield chunk
+            source.close()
+
+    def close(self):
+        pass
+
+
+def test_l8(settings=None, audio_file=None, minutes=30.0, wait_unplug=3600.0,
+            require_battery=True):
+    import statistics
+    import threading
+
+    import psutil
+
+    from .health import read_health
+    from .session import Session
+
+    _ensure_logs()
+    if settings is None:
+        settings = load_settings()
+    settings = dict(settings)
+    settings["DEBUG_TRANSCRIPTS"] = "off"
+    if audio_file is None:
+        audio_file = ROOT / "testdata" / "sample-run.wav"
+    state = {"stop": False, "reason": None}
+    if require_battery:
+        print("L8 waiting for the charger to be unplugged...", flush=True)
+        waited = time.monotonic()
+        while True:
+            battery = psutil.sensors_battery()
+            if battery is not None and not battery.power_plugged:
+                break
+            if time.monotonic() - waited > float(wait_unplug):
+                print("L8 ABORTED: still on mains after waiting.", flush=True)
+                return {"aborted": "still on mains"}
+            time.sleep(2.0)
+    started_health = read_health(settings)
+    samples = []
+    stop_monitor = threading.Event()
+
+    def monitor():
+        while not stop_monitor.is_set():
+            health = read_health(settings)
+            sample = {
+                "time": time.monotonic(),
+                "percent": health["battery"]["percent"],
+                "on_mains": health["battery"]["on_mains"],
+                "gpu_temp": health.get("gpu_temp"),
+                "cpu_temp": health.get("cpu_temp"),
+            }
+            samples.append(sample)
+            if sample["percent"] is not None and sample["percent"] <= 8:
+                state["stop"] = True
+                state["reason"] = "battery at 8 percent or less"
+            if require_battery and sample["on_mains"]:
+                state["stop"] = True
+                state["reason"] = "charger plugged in during the test"
+            stop_monitor.wait(10.0)
+
+    monitor_thread = threading.Thread(target=monitor, daemon=True)
+    monitor_thread.start()
+    session = Session(settings)
+    source = _LoopSource(audio_file, float(minutes) * 60.0, state)
+    run_started = time.monotonic()
+    try:
+        records = session.run(source)
+    finally:
+        run_ended = time.monotonic()
+        stop_monitor.set()
+        monitor_thread.join(timeout=5)
+    ended_health = read_health(settings)
+    duration = max(run_ended - run_started, 0.001)
+    start_pct = started_health["battery"]["percent"]
+    end_pct = ended_health["battery"]["percent"]
+    lost = None
+    if start_pct is not None and end_pct is not None:
+        lost = start_pct - end_pct
+    gpu_values = [x["gpu_temp"] for x in samples if x["gpu_temp"] is not None]
+    cpu_values = [x["cpu_temp"] for x in samples if x["cpu_temp"] is not None]
+    if ended_health.get("gpu_temp") is not None:
+        gpu_values.append(ended_health["gpu_temp"])
+    if ended_health.get("cpu_temp") is not None:
+        cpu_values.append(ended_health["cpu_temp"])
+    highest_gpu = max(gpu_values) if gpu_values else None
+    highest_cpu = max(cpu_values) if cpu_values else None
+    latencies = []
+    call_seconds = []
+    kinds = {}
+    result_kinds = ("prepared", "new", "quiet", "last_resort")
+    for n in sorted(records):
+        record = records[n]
+        kind = record.get("kind")
+        if kind in result_kinds:
+            kinds[kind] = kinds.get(kind, 0) + 1
+            if record.get("at") is not None:
+                base = record.get("stream_started", 0) + record.get("end_of_speech", 0)
+                latencies.append(record["at"] - base)
+            if record.get("seconds") is not None:
+                call_seconds.append(record["seconds"])
+    usage = getattr(session.chooser, "usage", {}) or {}
+    minutes_used = duration / 60.0
+    rate = lost / minutes_used if (lost is not None and minutes_used > 0) else None
+    full_minutes = None
+    to_warning_minutes = None
+    if rate and rate > 0:
+        full_minutes = 100.0 / rate
+        to_warning_minutes = 80.0 / rate
+    lat_median = statistics.median(latencies) if latencies else None
+    lat_max = max(latencies) if latencies else None
+    call_median = statistics.median(call_seconds) if call_seconds else None
+    call_max = max(call_seconds) if call_seconds else None
+    lines = ["L8 BAG RUN ON BATTERY"]
+    lines.append(f"duration: {minutes_used:.1f} minutes ({duration:.0f} seconds)")
+    lines.append(f"audio: {Path(audio_file).name} looped at real speed; DEBUG_TRANSCRIPTS=off")
+    lines.append(f"battery at start: {start_pct}%; at end: {end_pct}%")
+    if lost is not None and rate is not None:
+        lines.append(f"battery lost: {lost:.1f} points in {minutes_used:.1f} minutes "
+                     f"({rate:.2f} points per minute)")
+    else:
+        lines.append("battery lost: could not be read")
+    if full_minutes is not None:
+        lines.append(f"one charge, this load, 100% to 0%: about {full_minutes:.0f} minutes")
+        lines.append(f"one charge, this load, 100% to the 20% warning: about {to_warning_minutes:.0f} minutes")
+    else:
+        lines.append("one charge: not measured (no battery change seen)")
+    lines.append(f"highest GPU temperature: {highest_gpu} C; highest CPU temperature: {highest_cpu} C")
+    lines.append(f"sentences heard: {len(records)}; results: "
+                 + ", ".join(f"{key} {value}" for key, value in sorted(kinds.items())))
+    if latencies:
+        lines.append(f"seconds from end of speech to result: median {lat_median:.2f}, longest {lat_max:.2f} "
+                     f"({len(latencies)} sentences)")
+    else:
+        lines.append("seconds from end of speech to result: no results")
+    if call_seconds:
+        lines.append(f"model call seconds: median {call_median:.2f}, longest {call_max:.2f}")
+    lines.append(f"cancelled sentences: {session.abandoned_calls}; calls: {usage.get('calls', 0)} "
+                 f"(prompt tokens {usage.get('prompt_tokens', 0)}, completion {usage.get('completion_tokens', 0)})")
+    if state.get("reason"):
+        lines.append(f"stopped early: {state['reason']}")
+    if require_battery and not state.get("reason") == "charger plugged in during the test":
+        replugged = any(x["on_mains"] for x in samples)
+        if replugged:
+            lines.append("note: the charger was seen plugged in during the test")
+    warnings = []
+    if full_minutes is not None and full_minutes < 60:
+        warnings.append("a full charge at this load is under 60 minutes (Part 6, 6.4)")
+    if lat_max is not None and lat_max > 4.0:
+        warnings.append("the longest choice took more than about 4 seconds (Part 6, 6.4)")
+    if warnings:
+        for warning in warnings:
+            lines.append(f"WARNING: {warning}")
+    else:
+        lines.append("no warning by the Bible limits (60 minutes on one charge; 4 seconds per choice)")
+    report = LOGS / "bag-report.txt"
+    report.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for line in lines:
+        print(line)
+    print(f"wrote {report}")
+    return {
+        "minutes": minutes_used, "start_percent": start_pct, "end_percent": end_pct,
+        "lost": lost, "full_minutes": full_minutes, "gpu_max": highest_gpu,
+        "cpu_max": highest_cpu, "latency_median": lat_median, "latency_max": lat_max,
+        "sentences": len(records), "kinds": kinds, "calls": usage.get("calls", 0),
+        "stopped": state.get("reason"),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("test", choices=["l1", "l2", "l3", "l4", "l5", "l6", "l7"])
+    parser.add_argument("test", choices=["l1", "l2", "l3", "l4", "l5", "l6", "l7", "l8"])
     parser.add_argument("--file", default=None)
+    parser.add_argument("--minutes", type=float, default=30.0)
     args = parser.parse_args()
     if args.test == "l1":
         test_l1()
@@ -314,6 +501,8 @@ def main():
         test_l6(audio_file=args.file)
     elif args.test == "l7":
         test_l7(audio_file=args.file)
+    elif args.test == "l8":
+        test_l8(audio_file=args.file, minutes=args.minutes)
 
 
 if __name__ == "__main__":

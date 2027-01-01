@@ -336,3 +336,13 @@
 - L7: PASSED. DEBUG_TRANSCRIPTS=off, probe of 40 words from testdata/extra-run.json (not printed); 4 files already contained it (test sources and an old report); 0 new files after the session.
 - Offline suites: engine.test_engine + engine.test_conversation + live.test_session = 25 tests, all pass.
 - Next: STEP 6, L8 bag test on battery (needs Nir to unplug, close the lid and put the laptop in the bag).
+
+## 2027-01-01: STEP 6 done (DeepSeek, builder) - L8 bag run on battery: WARNINGS
+- Added test_l8 to live/test_live.py (CLI l8, --minutes): waits for the charger to be unplugged, loops sample-run.wav at real speed, samples battery and GPU/CPU temperatures every 10 s, stops safely if the charger returns or the battery reaches 8%, writes logs/live/bag-report.txt. Dry-run on mains passed before the real run.
+- Real run, started about 15:05, duration 30.4 minutes (1827 s), DEBUG_TRANSCRIPTS=off.
+- Battery: 100% at start, 23% at end; 77 points lost in 30.4 minutes (2.53 points/minute). One charge, this load: about 40 minutes 100% to 0%, about 32 minutes to the 20% warning.
+- Temperatures: highest GPU 50 C, highest CPU 90 C.
+- Timing: 185 sentences heard; results prepared 122, new 9, quiet 25; cancelled 23; 6 overtaken. From end of speech to result: median 5.05 s, longest 13.04 s. Model call: median 3.79 s, longest 5.92 s. Calls 170 (1,033,007 prompt tokens, 5,778 completion tokens). One summary call timed out.
+- Warnings by Part 6.4 and 3.13: under 60 minutes on one charge, and choices over about 4 seconds. Report in logs/live/bag-report.txt (git-ignored).
+- Battery was still 22% and unplugged when Nir wrote done; told him plainly to plug in.
+- Next: Nir decides between trying Part 6.4 remedies first or STEP 7 old texts.

@@ -4,10 +4,10 @@
 
 Claude Opus 5.6 corrected the Bible to Nir's decisions: no vectors; a capable local model on the closed laptop in the bag chooses the prepared answer by meaning and writes new ones only when nothing fits; the phone is a screen; the earphone is required and says the best answer by itself; our own APK first, Google Play optional and later.
 
-STEP 1 to STEP 5 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 5 results on the laptop, local model, mains power: L4 PASSED (choose_check: prepared 16 of 20, the very same moment 9, small talk quiet 4 of 4, surprises noticed 3 of 3, invalid 0, median choice 1.61 s, longest 2.62 s). L5 PASSED (sample-run.wav at real speed: 38 sentences, cancelled 1, last_resort 0, missing 0, 43 calls; about 1.8 to 3.2 s from end of speech to result). L6 PASSED at triple speed (13 cancelled calls, 0 produced a result, 0 two in a row, max 1 call at a time, 0 stale; 33 calls). L7 PASSED (DEBUG_TRANSCRIPTS=off: 0 new files contain the probe sentence). Offline tests: Engine 15 and live 10, all pass (25). live/test_live.py now matches the new flow.
-- Reports: logs/live/session-report.txt, latest-wins-report.txt, privacy-report.txt; logs/choose/silver-live.txt (all git-ignored).
+STEP 1 to STEP 6 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 5 results (mains): L4 PASSED (16 of 20 prepared, median 1.61 s), L5 PASSED (38 sentences, 0 missing, 0 last_resort, about 1.8-3.2 s after speech), L6 PASSED (13 cancelled, none produced a result, never two in a row, max 1 call at a time), L7 PASSED (0 new files). Offline tests: 25 pass.
+STEP 6, L8 bag run on battery (30.4 minutes, lid closed, in the bag): battery 100% -> 23%, 77 points lost, 2.53 points per minute: about 40 minutes on one full charge, about 32 minutes to the 20% warning. GPU highest 50 C, CPU highest 90 C. From end of speech to result: median 5.05 s, longest 13.04 s (model call median 3.79 s, longest 5.92 s). 185 sentences: prepared 122, new 9, quiet 25, cancelled 23; 170 calls. Both Bible warnings triggered (under 60 minutes; over 4 seconds). Part 6.4 remedies: (a) performance power profile; (b) shorter moment list (the sample has 51, already under 60, so no effect here); (c) join one-word acknowledgements; (d) cloud live for users only, never Nir; (e) a power bank to keep the laptop in mains mode inside the bag.
 
-NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 6 (L8 bag test on battery; Nir unplugs, closes the lid and puts the laptop in the bag). Wait for Nir's go.
+NEXT ACTION: Nir decides whether to try the battery remedies first (recommended) or go on to STEP 7 (old texts). Report: logs/live/bag-report.txt.
 
 ## App engineering status
 
