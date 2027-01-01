@@ -346,3 +346,9 @@
 - Warnings by Part 6.4 and 3.13: under 60 minutes on one charge, and choices over about 4 seconds. Report in logs/live/bag-report.txt (git-ignored).
 - Battery was still 22% and unplugged when Nir wrote done; told him plainly to plug in.
 - Next: Nir decides between trying Part 6.4 remedies first or STEP 7 old texts.
+
+## 2027-01-01 evening: hand-off for the next session
+- Nir's decision after L8 recorded in DECISIONS: battery topic closed; no more bag tests; users choose a smaller model or their own power bank.
+- Wrote memory/handoffs/2027-01-01-builder-handoff-after-step6.md: full situation, files, test results, Nir's decision, STEP 7 instructions and STEP 8 outline.
+- Updated memory/STATE.md and the pointer in ~/.config/opencode/AGENTS.md to this hand-off.
+- Next session: read the hand-off, then STEP 7 (old texts), then STEP 8 (Wire and Phone).
