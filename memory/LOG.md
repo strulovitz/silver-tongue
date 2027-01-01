@@ -300,3 +300,12 @@
 - Checked Ollama model silver-live exists: num_ctx 16384, temperature 0.2.
 - Live code still imports matcher/writer until STEP 2 and STEP 3; not run in between.
 - Next: STEP 2, live/chooser.py.
+
+## 2027-01-01: STEP 2 done (DeepSeek, builder)
+- Wrote live/chooser.py per Part 3, 3.6 and 3.7: builds the system message once (51 moments, one line each); warm_up sends "Hello."; choose uses live_choose.txt (CHOOSE_MAX_TOKENS, temp 0.2, JSON form, thinking off); write uses live_write.txt after a "none"; quiet; summarize uses live_sofar.txt with the same system message.
+- Streaming with stream_options include_usage; closing the connection when a newer sentence cancels the call. LIVE_ settings only (LIVE_BASE_URL, LIVE_API_KEY); never the OpenRouter key.
+- Written lines: accept up to 18 words; drop only the bad line; best falls back to the first remaining tone. Repeated moment in the last 4 offered: next tone not yet whispered (avoid_repeat).
+- On a failed call or no usable lines: last_resort with kind last_resort.
+- Smoke test on the local silver-live model (free): warm-up 10 s cold, 1 s warm; prepared m0001; quiet on small talk; new lines written; summary clean UTF-8 after fixing a decoding bug; pre-set and mid-stream cancellation both raise Cancelled; usage tokens counted.
+- Deleted live/writer.py. session.py and test_live.py still import the old modules until STEP 3 and STEP 5.
+- Next: STEP 3, live/session.py and offline tests with a fake model.

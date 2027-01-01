@@ -4,9 +4,9 @@
 
 Claude Opus 5.6 corrected the Bible to Nir's decisions: no vectors; a capable local model on the closed laptop in the bag chooses the prepared answer by meaning and writes new ones only when nothing fits; the phone is a screen; the earphone is required and says the best answer by itself; our own APK first, Google Play optional and later.
 
-STEP 1 of memory/handoffs/2027-01-01-builder-steps.md is DONE (settings.env cleaned; matcher.py, background.txt, live_turn.txt and local/models/minilm deleted; sentence-transformers uninstalled; tokenizers kept).
+STEP 1 and STEP 2 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 2: new live/chooser.py (choose, write, summarize, warm_up; streaming with cancel; 18-word check; repeated-moment tone rotation); live/writer.py deleted. Local smoke test on silver-live passed (prepared, quiet, new lines, summary, cancellation, usage tokens). session.py and test_live.py still expect the old modules and will be rewritten in STEP 3 and STEP 5.
 
-NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 2 (live/chooser.py, replacing live/writer.py). Wait for Nir's go.
+NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 3 (live/session.py and offline tests with a fake model). Wait for Nir's go.
 
 ## App engineering status
 
