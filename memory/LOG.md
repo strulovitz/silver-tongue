@@ -309,3 +309,14 @@
 - Smoke test on the local silver-live model (free): warm-up 10 s cold, 1 s warm; prepared m0001; quiet on small talk; new lines written; summary clean UTF-8 after fixing a decoding bug; pre-set and mid-stream cancellation both raise Cancelled; usage tokens counted.
 - Deleted live/writer.py. session.py and test_live.py still import the old modules until STEP 3 and STEP 5.
 - Next: STEP 3, live/session.py and offline tests with a fake model.
+
+## 2027-01-01: STEP 3 done (DeepSeek, builder)
+- Rewrote live/session.py per Part 3, 3.6 to 3.8. Handler methods: heard, pending, quiet, lines. One worker thread, one model call at a time. New sentence arrives during a call: cancel the call if it is not protected (protected means the previous call was cancelled: never cancel twice in a row). A protected call finishes and its answer is sent, even if newer sentences wait. Sentences overtaken get no message, as Part 4 allows.
+- pending is sent before the write call after "none"; quiet on quiet; prepared copies the moment lines from the Cheat Sheet; new and last_resort as written. offered keeps the last 4 prepared/new best lines as "m0000: line" or "new: line".
+- Written lines checked in chooser.clean_written (up to 18 words, drop only the bad line, best falls back to the first remaining tone). Repeated moment uses avoid_repeat.
+- Story so far: every SUMMARY_EVERY sentences, older than the recent window; runs only when no sentence is pending; cancelled when a sentence arrives and retried at the next quiet moment; same system message.
+- stop() erases the transcript, summary, offered list and listener buffer; records keep text only when DEBUG_TRANSCRIPTS=on. chooser usage tokens counted.
+- New live/test_session.py, 10 tests, all pass with a fake model and a local fake HTTP server (no GPU): prepared known id, none then new, quiet, broken JSON -> last_resort, timeout -> last_resort, 20-word line dropped, repeated moment next tone, fast sentences (1 cancellation, never twice in a row, max 1 call at a time), summary waits for silence, helper tests.
+- Real local smoke test on silver-live: sentence 1 quiet 1.25 s; sentence 2 prepared (m0001, SMART) 1.42 s; sentence 3 pending then new (BOSS) 3.06 s total; no text in records with DEBUG off; usage 5 calls, 27,306 prompt tokens, 179 completion tokens.
+- test_live.py is still the old L4-L6 code (step 5 will fix it). Engine tests were not run this step.
+- Next: STEP 4, Engine pack.py LIVE_MAX_MOMENTS.

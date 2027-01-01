@@ -293,6 +293,10 @@ class Chooser:
         return {"kind": "last_resort", "lines": lines, "best": best,
                 "error": error, "seconds": seconds}
 
+    def last_resort(self):
+        """The reserved lines for the rare moment the model failed."""
+        return self._reserve()
+
     def write(self, newest, recent, so_far="", cancel_event=None):
         prompt = fill_prompt("live_write.txt", {
             "SO_FAR": so_far or "(nothing yet)",

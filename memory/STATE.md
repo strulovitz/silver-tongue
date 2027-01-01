@@ -4,9 +4,9 @@
 
 Claude Opus 5.6 corrected the Bible to Nir's decisions: no vectors; a capable local model on the closed laptop in the bag chooses the prepared answer by meaning and writes new ones only when nothing fits; the phone is a screen; the earphone is required and says the best answer by itself; our own APK first, Google Play optional and later.
 
-STEP 1 and STEP 2 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 2: new live/chooser.py (choose, write, summarize, warm_up; streaming with cancel; 18-word check; repeated-moment tone rotation); live/writer.py deleted. Local smoke test on silver-live passed (prepared, quiet, new lines, summary, cancellation, usage tokens). session.py and test_live.py still expect the old modules and will be rewritten in STEP 3 and STEP 5.
+STEP 1, STEP 2 and STEP 3 of memory/handoffs/2027-01-01-builder-steps.md are DONE. STEP 3: live/session.py rewritten (one model call at a time; newest sentence first; cancel once but never twice in a row; pending, quiet, prepared, new, last_resort; offered list of the last 4; story-so-far runs only when no sentence waits and is retried). live/chooser.py gained last_resort(). New live/test_session.py: 10 offline tests with a fake model, all pass. Local smoke test on silver-live passed (quiet, prepared, pending then new; no text stored with DEBUG_TRANSCRIPTS=off). test_live.py still has the old L4-L6 code and will be rewritten in STEP 5.
 
-NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 3 (live/session.py and offline tests with a fake model). Wait for Nir's go.
+NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 4 (Engine pack.py: LIVE_MAX_MOMENTS; no paid simulation). Wait for Nir's go.
 
 ## App engineering status
 
