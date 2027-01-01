@@ -3,7 +3,7 @@
 
 ## 6.1 Purpose
 
-This part begins only after milestone A6: the whole chain works in a real room with cloud models. Now the local models enter, by settings only. The aim is that during the real conversation nothing needs the internet and nothing leaves the laptop and the phone. This part also turns the project into something an ordinary person can install.
+The live model is local from the start (Part 3). This part does the rest: it makes the live model fit a laptop on battery and other people's computers, moves the simulations to local models for those who want it, and turns the project into something an ordinary person can install. The aim is that during the real conversation nothing needs the internet and nothing leaves the laptop and the phone.
 
 ## 6.2 The local server
 
@@ -11,26 +11,24 @@ Default: Ollama, reached at http://localhost:11434/v1. Any other OpenAI-compatib
 Add one setting per role, <ROLE>_THINKING_STYLE, so a local role can use the style "ollama" while cloud roles keep "openrouter".
 
 Four things the builder must do, because each one fails silently if forgotten:
-a. Context length. Ollama's default context is small and it cuts long prompts without warning. For every local model we use, create a named variant from a Modelfile in local/modelfiles/ that sets the context: 8192 for the live model, 32768 for Engine roles. Use the variant's name in the settings.
+a. Context length. Ollama's default context is small and it cuts long prompts without warning. For every local model we use, create a named variant from a Modelfile in local/modelfiles/ that sets the context: 16384 for the live model, because all the prepared moments are in front of it, 32768 for Engine roles. Use the variant's name in the settings.
 b. Keep the model loaded. At the start of Live, load the live model through Ollama's native API with keep_alive set to stay loaded, so the first sentence of a session does not wait for loading.
-c. Keep the cached beginning. A local server reuses its work when a new request begins exactly like the previous one. The live system message is identical for the whole session (Part 3, 3.7). Change the story-so-far task so that it sends that same system message followed by its own user message. This amends 3.7.
+c. Keep the cached beginning. A local server reuses its work when a new request begins exactly like the previous one. The live system message is identical for the whole session, in every kind of call (Part 3, 3.7).
 d. Thinking off for Live, verified with llm_ping: no reasoning text may come back.
 
 ## 6.3 Choosing the live model: the bake-off
 
-Nothing already installed is preferred. Download several candidates and choose by reading.
+The laptop starts with Qwen3.8 27B, already installed and tested for this job on 1 January 2027. No new downloads are needed for Nir's laptop unless test L8 shows that it is too slow on battery. The bake-off is run then, and in any case before the release, to find the right model for smaller graphics cards.
 
 Candidates: with Nir, list four to six current models from Ollama's library and Hugging Face, in different sizes: one of about 4 billion parameters, one of about 9, one of about 12 to 14, one of about 27 (for example the Qwen3.8 27B already used in Crystal Balls). Include the newest Qwen and Gemma generations, and include one abliterated variant, since some users will want one. All in 4-bit form.
 
-The material: save the sentences heard in test L5, with their nearest moments, as testdata/bakeoff-input.json, and the cloud model's refined lines for them as the reference.
+The material: the same as test L4 (Part 3), for every candidate: python -m live.choose_check --model <name>. The reference is the output of Qwen3.8 27B.
 
-live/bakeoff.py runs the writer on that material with every candidate and writes:
-- logs/bakeoff/<model>.txt: for every sentence the four lines, the seconds the call took, and whether the answer passed the check.
-- logs/bakeoff/side-by-side.txt: for every sentence, the reference lines and each candidate's lines, one under the other. Plain text.
+The program writes one file per candidate, logs/choose/<model>.txt: for every sentence what the model understood, what it chose, the line, and the seconds.
 Run it twice: on mains power, and on battery with the lid closed in the bag.
 
-Judging is by reading, not by a score. The side-by-side file goes to the architect once, through an architect hand-off (Part 9), and Nir reads it too.
-The choice, in words: the largest model whose refined lines arrive within about two seconds on battery, whose answers pass the check nearly always, and whose lines read as well as the reference or close to it. Its file size plus about 3 GB for the speech model and the context must fit in the graphics memory.
+Judging is by reading, not by a score: does the chosen answer reply to what was said? The builder sorts the sentences where the candidates differ into one file, and Nir reads it. The architect sees it only if Nir says so.
+The choice, in words: the model that understands best among those that choose within about three seconds on battery. A small model that is fast and misunderstands is worthless here: understanding is the whole point. Its file size plus about 3 GB for the speech model and the context must fit in the graphics memory.
 
 The same bake-off idea applies to speech-to-text: run tests L2 and L5 with the second engine (Parakeet through sherpa-onnx), read both transcripts, and keep the better one.
 
@@ -38,10 +36,10 @@ The same bake-off idea applies to speech-to-text: run tests L2 and L5 with the s
 
 Apply in this order, and tell Nir plainly what was needed (Rule 10):
 a. Set the operating system's power profile to performance while Live runs, and check the laptop's own power mode. Measure again.
-b. Choose the next smaller live model. The instant lines, which cost almost nothing, then carry more of the weight.
-c. Do not call the writer for pure acknowledgements ("okay", "right", "yeah", "mm-hm", "thanks"). Keep the list in live/acknowledgements.txt. Ask Nir before turning this on.
-d. LIVE_WHERE=cloud: when the laptop has internet through the phone, the live role may point at a fast cloud model. This is a setting for the user, never the default.
-e. For users, not for Nir: a power bank able to feed a laptop keeps it in mains mode inside the bag.
+b. Make the list shorter: LIVE_MAX_MOMENTS 60. Measure again. Then choose the next smaller live model that still passes test L4.
+c. Sentences of one or two words ("okay", "right", "mm-hm") do not go to the live model alone; they are joined to the next sentence. The list is in live/acknowledgements.txt.
+d. For users, never for Nir and never the default: the live role may point at a fast cloud model when the laptop has internet. Then the words of the room leave the laptop, and the Desk says so in red.
+e. A power bank able to feed a laptop keeps it in mains mode inside the bag. This may turn out to be the simplest answer for Nir too; on day one the closed laptop used 65 percent of its battery in 20 minutes of steady work. Live works only part of the time, so it should last longer. How much longer is measured by L8, not guessed.
 
 ## 6.5 Simulations on local models
 
@@ -60,11 +58,11 @@ The cloud line of the Desk (Part 2, 2.5) always tells the truth about the active
 ## 6.6 Hardware tiers for users
 
 The installer reads the graphics memory with nvidia-smi and proposes a tier. The user may change it.
-- 24 GB or more: the large live model chosen in the bake-off; speech model large-v3-turbo on the GPU.
-- 12 to 16 GB: the medium model (about 9 billion parameters).
-- 8 GB: the small model (about 4 billion parameters).
-- Less, or no NVIDIA card: "Instant only". No live model runs; the phone shows the lines prepared by the simulations. The speech model runs on the processor in a smaller size. Simulations run in the cloud. This still gives the heart of the product, because the simulations did the thinking in advance. The other choice for such a user is preset 3.
-Record for each tier, from real measurement where we have the hardware and marked "not measured" where we do not: seconds to refined lines, and battery life.
+- 24 GB or more: Qwen3.8 27B, as on Nir's laptop; speech model large-v3-turbo on the GPU.
+- 12 to 16 GB: the medium model, if one passes test L4.
+- 8 GB: the small model, only if one passes test L4. If none does, say honestly that this computer is not strong enough for the live part.
+- Less, or no NVIDIA card: this computer can prepare a conversation (simulations in the cloud, the Forecast, the Lines to read the night before), but it cannot advise during one. The only other way is preset 3. There is no weak mode without a model: without understanding, the answers would be wrong, and a wrong answer in the ear is worse than none.
+Record for each tier, from real measurement where we have the hardware and marked "not measured" where we do not: seconds to choose, and battery life.
 AMD and Intel graphics and Apple computers are not tested in this version. The README says so in one line.
 
 ## 6.7 Installing on a user's computer
@@ -92,8 +90,8 @@ Uninstalling removes the program, the models it downloaded, and all events. Upda
 ## 6.8 The order of work for the builder
 
 1. Install the candidates and create their Modelfiles.
-2. Run the bake-off on mains and on battery. Make the hand-off. Set the chosen model.
-3. Run again with the local live model: L5, L8, P10 and the real-room test of 5.12.
+2. Run the bake-off on mains and on battery. Nir reads the differences. Set the chosen model for each tier.
+3. If the live model was changed, run again: L4, L5, L8, P10 and the real-room test of 5.12.
 4. Run the Engine once on the sample meeting, quick depth, everything local. Record the time.
 5. Build the two installers. Test each on a clean user account by following only the README.
 If a prompt behaves worse on the local model, do not rewrite it alone. Describe the fault and make an architect hand-off.
@@ -110,8 +108,8 @@ f. Never ship Nir's settings.env, events, paired.json or keys inside an installe
 ## 6.10 Tests
 
 G1. llm_ping for every local role: the model answers, and no reasoning text comes back where thinking is off.
-G2. Context proof: send the live variant a prompt of about 6,000 tokens that begins with a marker word and asks for the marker. It must be returned.
-G3. The bake-off files exist for every candidate, on mains and on battery.
+G2. Context proof: send the live variant a prompt of about 14,000 tokens that begins with a marker word and asks for the marker. It must be returned.
+G3. The choose_check files exist for every candidate, on mains and on battery.
 G4. Test L5 with the local live model. The session report is written.
 G5. Test L8 with the local live model, on battery in the bag.
 G6. The Engine on the sample meeting, quick depth, everything local, finishes and passes the validators.

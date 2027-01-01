@@ -180,3 +180,19 @@ Nir's correction, binding across the series and every medium: Nir and his girlfr
 In every relevant brief, comic, standalone image or motion prompt, film, song and lesson, give each person a way to express that love. Keep her own interests and initiative. She can be absorbed in Monet and still draw him closer. He can address the reader and still return her embrace. Show the response as carefully as the gesture. In music, listen for the ease of a shared life. Never invent private testimony, conversations or events.
 
 Before a paid take, cover the lettering or mute the scene. What does each of them do that tells us they love each other? If the only answer is the title or the narrator's declaration, revise the direction first. Carry this rule into every creative handoff.
+
+AMENDMENT: 1 January 2027, THE MODEL CHOOSES, THE PHONE IS A SCREEN, THE EARPHONE SPEAKS, GOOGLE LATER (Claude Opus 5.6, the new architect, from Nir's decisions of that day)
+
+The parts of the Bible were corrected in place, so build from the parts themselves. This list says what changed. It wins over any older amendment that disagrees.
+
+1. No vectors. The sentence-similarity matcher of Part 3, 3.6 is deleted with everything that belonged to it: matcher.py, background.txt, the MiniLM files, NEAREST_MOMENTS, "instant" and "refined". It compared words, not meaning, and found 6 of 20.
+2. A capable local model on the laptop chooses. It has all the prepared moments in front of it, first writes in a few words what the speaker wants, then names one moment, or "none", or "quiet". Python copies the lines of the chosen moment. New Part 3, 3.6 and 3.7. Prompts: live_system.txt, live_choose.txt, live_write.txt.
+3. When nothing prepared fits, the same model writes four new lines, marked "new". Nir agreed to this on 1 January 2027. Filler is used only when the model fails.
+4. The live role is local from now on, not cloud (Part 0, Rule 4).
+5. The laptop is closed, in the bag, never on the table. The advisor is secret (Part 0, 0.7 a).
+6. The phone stays as a screen and a voice, with no AI and no choosing. "The phone alone" (Part 12, 12.4) is cancelled.
+7. The earphone is required. It says the best option by itself after each answer; one press stops it or says the next option (Part 5, 5.6). The phone's loudspeaker is never used.
+8. The app is installed from our own APK. Google Play is optional and later, after the public has seen it work and helps to ask (Part 7, 7.1, 7.5, 7.6). The twelve apostles stay (Part 11, 11.1).
+9. Better preparation: gaps.txt asks for twice as many uncovered moments and for the moves that come in every meeting, such as a sudden call for a vote (Part 1).
+10. our_guy_name in the Cheat Sheet, added by the builder, is accepted (Part 1, 1.9).
+11. The architect is Claude Opus 5.6. Where the CHEAP HAND-OFFS amendment says Claude Fable or "ask Fable", read the architect and "ask Opus". Its size limits remain. In the short background of Rule E, the sentence about the app now ends: "and then, from a closed laptop in his bag, a local AI chooses the best prepared answer; his phone shows four options and his earphone whispers the best one, live."

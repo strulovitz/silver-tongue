@@ -65,12 +65,16 @@ heard, when a sentence has been turned into text:
     {"type": "heard", "n": 17, "text": "..."}
 n counts the sentences of the session from 1.
 
-pending, when sentence n has no instant lines and refined lines are being written:
+pending, when nothing prepared fits sentence n and new lines are being written:
     {"type": "pending", "n": 17}
 
+quiet, when sentence n needs no answer:
+    {"type": "quiet", "n": 17}
+
 lines:
-    {"type": "lines", "n": 17, "kind": "instant", "lines": {"TONE_KEY": ""}, "best": "TONE_KEY"}
-kind is "instant", "refined" or "last_resort".
+    {"type": "lines", "n": 17, "kind": "prepared", "lines": {"TONE_KEY": ""}, "best": "TONE_KEY"}
+kind is "prepared", "new" or "last_resort". There is one lines message, or one quiet message, for a sentence, never two. Some sentences get neither, when a newer one overtook them.
+The laptop decides everything, also which line is best. The phone shows and speaks what it receives.
 
 status, every 30 seconds and whenever something changes:
     {"type": "status", "state": "session", "mic": "usb", "mic_alive": true, "model_alive": true, "battery": {"percent": 64, "on_mains": false, "level": "ok"}, "heat": "ok"}
@@ -86,7 +90,7 @@ pong.
 
 ## 4.8 Order and loss
 
-The phone always shows the lines with the highest n it has received. A message with a lower n than the newest heard, pending or lines message is ignored. For the same n, "refined" replaces "instant", and nothing replaces "refined".
+The phone always shows the newest lines message it has received. A lines or quiet message whose n is lower than that of the last lines or quiet message is ignored. Lines may arrive for sentence 17 when sentence 18 was already heard; they are shown, because they are still the newest answer there is.
 If the connection is lost in a session, Live keeps listening. When the phone returns with a valid hello, Live sends welcome, then status, then the newest heard and the newest lines.
 If the phone was sending the sound and the connection is lost, Live has nothing to hear; the status says mic_alive false, and the phone resumes sending when it reconnects.
 When the phone sends end_session, Live erases the session (Part 3, 3.8) and only then sends session_ended. If the phone never returns, Live ends the session by itself 30 minutes after the last sound.
@@ -95,7 +99,7 @@ When the phone sends end_session, Live erases the session (Part 3, 3.8) and only
 
 wire/fake_phone.py: a Python program that plays the phone. It finds Live by the announcement, pairs or says hello, asks for the event, starts a session, optionally sends a WAV file as sound frames at real speed, prints every message it receives with the time, and ends the session.
 
-wire/fake_laptop.py: a Python program that plays the laptop with no GPU, no microphone and no model. It announces itself, accepts pairing with the code 000000, answers get_event from the sample Cheat Sheet, and on start_session replays a script of heard, pending, lines and status messages with their real delays. The script is testdata/wire-script.jsonl, one message per line with the seconds to wait before it. Create it by recording the messages of test L5 (Part 3).
+wire/fake_laptop.py: a Python program that plays the laptop with no GPU, no microphone and no model. It announces itself, accepts pairing with the code 000000, answers get_event from the sample Cheat Sheet, and on start_session replays a script of heard, pending, quiet, lines and status messages with their real delays. The script is testdata/wire-script.jsonl, one message per line with the seconds to wait before it. Create it by recording the messages of test L5 (Part 3). It contains at least one of each kind and one quiet.
 The script must also contain, near its end, one status with battery "urgent", one with heat "hot", one error message, and a 20-second silence followed by a dropped connection, so that the phone's handling of each can be seen.
 
 ## 4.10 Pitfalls
@@ -110,7 +114,7 @@ f. The laptop's firewall must allow TCP 8771 and UDP 8772 on the local network. 
 ## 4.11 Tests (the builder runs these alone)
 
 W1. fake_phone pairs with Live using the code from the Desk. A wrong code is refused. A wrong token is refused. A second phone is refused while the first is connected.
-W2. fake_phone runs a whole session while Live reads testdata/sample-run.wav as its FILE source. Every sentence produces heard, then instant lines or pending, then refined lines, with rising n and never out of order.
+W2. fake_phone runs a whole session while Live reads testdata/sample-run.wav as its FILE source. Every sentence produces heard; then quiet, or lines of kind prepared, or pending followed by lines of kind new, unless a newer sentence overtook it; n never goes down.
 W3. The phone-microphone path: fake_phone sends the same WAV as sound frames. The sentences heard are the same as in W2, allowing for small differences in wording.
 W4. Break the connection in the middle of W2 and let fake_phone reconnect. It receives welcome, status, the newest heard and the newest lines.
 W5. end_session is followed by session_ended, and test L7 (privacy) still passes.

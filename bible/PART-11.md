@@ -3,12 +3,12 @@
 
 ## 11.1 Purpose
 
-Google will not let a new developer publish until at least 12 testers have been opted in to a closed test for 14 days without a break. Nir has no audience. The series exists, among its other reasons, to find those people; this part is the practical side: how a stranger becomes an apostle, what he is asked, what he receives, and how the fourteen days are kept.
+The twelve come in two steps. First they install the app from our own APK, use it for fourteen days, and tell the truth about it in public. Later, when Nir says so, they stand with him before Google, which lets a new developer publish only after at least 12 testers were opted in to a closed test for 14 days without a break. Nir has no audience. The series exists, among its other reasons, to find those people; this part is the practical side: how a stranger becomes an apostle, what he is asked, what he receives, and how the fourteen days are kept.
 The twelve come from the public, through the series. No paid testers and no tester-exchange services are used, unless Nir himself decides otherwise and it is written in memory/DECISIONS.md.
 
 ## 11.2 What an apostle needs and gives
 
-Needs: an Android phone and a Google account. Nothing else.
+Needs: an Android phone. For the later step with Google, also a Google account. Nothing else.
 Gives: fourteen days opted in, and a few honest words now and then. No money, ever.
 Two kinds, equal in honor and equal for Google's count:
 - Phone apostles have only the phone. They use the demo, the Reading screen, the installation, the wording, and tell us what a newcomer feels.
@@ -17,12 +17,12 @@ Agreeing with Nir's beliefs is not asked. One chair is kept for a doubter on pur
 
 ## 11.3 The call
 
-This text, verbatim, is the call. It stands on the join page, at the end of episode 1, and wherever Nir posts it.
+This text, verbatim, is the call. It is published only when there is an APK to install, and Nir approves it once more before that. It stands on the join page, at the end of episode 1, and wherever Nir posts it.
 
 "WANTED: TWELVE APOSTLES
 My name is Nir Strulovitz. I live in Haifa, Israel, and I cannot write a line of code.
-With AI that runs on my own computers I am building Silver Tongue: a free app that rehearses your important conversation in advance, with AI playing everyone in the room, and then shows you four things to say, live.
-Google will not let me publish it until twelve people have tested it for fourteen days in a row. I have two: my mother and my father.
+With AI I am building Silver Tongue: a free app that rehearses your important conversation in advance, with AI playing everyone in the room, and then, live, shows you four things to say and whispers the best one in your ear. During the conversation the AI runs on your own laptop.
+You can install it today from my own site, without Google Play. Google asks for twelve people who test it for fourteen days, and it did not accept my papers. So first I want to show that it works. I have two people: my mother and my father.
 There is a bigger reason. I believe the AI of the giant companies is the greatest danger mankind has ever faced, and that the answer is AI that runs in your own home and answers to you. This app is the first small proof. The rest of the story is in the comic.
 I am not asking for money. I am asking for an Android phone and fourteen days.
 There are twelve chairs. One of them is yours."
@@ -77,6 +77,15 @@ Thomas: the doubter, whose task is to prove the whole thing useless. If he fails
 
 ## 11.8 The welcome letter
 
+There are two letters. The first goes out with the APK:
+"Welcome. Chair {{NUMBER}} is yours.
+1. On your Android phone, open this link and install Silver Tongue: {{APK PAGE}}. The page shows every window Android will open and what to press.
+2. Put in an earphone, open the app and tap 'Try the demo'.
+Then answer this letter with the two words 'I'm in'.
+Each day for fourteen days I will send you that day's page of the comic and one small thing to try. Answer when you feel like it, in one line or in twenty. Tell me the truth, especially when it is unpleasant.
+Thank you. Nir"
+The second letter, below, is kept for the day of the Google test.
+
 The builder prepares it; Nir sends it from his own mail. Exact text:
 
 "Welcome. Chair {{NUMBER}} is yours.
@@ -90,7 +99,7 @@ One thing matters more than all the rest: please stay in the test for fourteen d
 Each day I will send you that day's page of the comic and one small thing to try. Answer when you feel like it, in one line or in twenty. Tell me the truth, especially when it is unpleasant.
 Thank you. Nir"
 
-## 11.9 Starting the clock
+## 11.9 Starting the clock (only for the Google test, Part 7, 7.6)
 
 Google counts only what its own console shows. So:
 - Collect addresses first. Do not send the opt-in link to people one by one as they arrive.
@@ -105,7 +114,7 @@ One small thing a day, sent with that day's comic page. Each is optional, takes 
 1. The Arrival. Install, open, run the demo. What did you think it was before you ran it, and after?
 2. The Reading. Read the sample Forecast. Would you want one before a hard conversation of your own?
 3. The Four. In the demo, which of the four tones would you really say aloud? Which never?
-4. The Whisper. With earphones on, press Whisper in the demo. Could you listen and stay in a conversation?
+4. The Whisper. Put in an earphone and run the demo. Could you listen to the voice and stay in a conversation?
 5. The Glance. Put the phone on a table and read the lines from where you sit. Too small, too much, too fast?
 6. The Words. Find one line in the demo that no real person would say. Rewrite it.
 7. The First Event (PC). Install the PC program and prepare any real conversation of your own. Where did you get stuck?
@@ -113,7 +122,7 @@ One small thing a day, sent with that day's comic page. Each is optional, takes 
 9. The Forecast (PC). Read your own Forecast. What did it get right, and what is nonsense?
 10. The Room (PC). Try a session with a video of people talking playing in the room. What did it hear, and how late were the lines?
 11. The Keeper. Read the privacy page and the permissions. What worries you? What is unclear?
-12. The Long Day. Leave the app connected or in demo for an hour with the screen off. Battery? Heat? Did it survive?
+12. The Long Day. Leave the app in the demo for an hour with the screen off. Battery? Heat? Did it survive?
 13. The Friend. Show it to one person and watch his face. What did he say?
 14. The Verdict. If you were not helping Nir, would you keep Silver Tongue on your phone? Why?
 The answers are kept in story/apostles/trials/day-NN.md under the chosen names, with consent. The summary of each day is public, including the bad news. The answers of day 14 are published whole, and they are the truthful basis of what is told to Google when production access is requested.
@@ -132,8 +141,8 @@ The answers are kept in story/apostles/trials/day-NN.md under the chosen names, 
 The public map of the climb. Each peak carries one status in words: not attempted, in progress, blocked, demonstrated, or verified by a stranger. The last status is used only when someone outside the project has repeated the thing himself.
 1. A simulation plays a meeting.
 2. The second round plays better than the first, because of the Coach's lessons.
-3. The laptop hears a room and writes four lines.
-4. The phone shows them.
+3. The laptop hears a room, understands it, and chooses the right answer.
+4. The phone shows four options and the earphone says the best one.
 5. It works from a closed laptop in a bag.
 6. It works with no internet at all.
 7. The first stranger installs it.
@@ -142,13 +151,13 @@ The public map of the climb. Each peak carries one status in words: not attempte
 10. Fourteen days are completed.
 11. Google Play.
 12. The watch.
-13. The phone with no laptop.
+13. Nobody in the room noticed: a whole real conversation with the secret advisor.
 14. Twelve computers of the apostles carry out one task together: the first step of the Hive.
 
 ## 11.13 The obstacle register (story/obstacles/, public)
 
 One page per real obstacle, written so that a knowledgeable stranger can check it and, if he chooses, speak up about it with the facts in his hand. Each page: what I was trying to do; what I did, with dates; what happened, in the exact words received, with private details removed; what I know for certain; what I do not know; possible ways forward; the kind of help that would matter; the status.
-The first pages: Google's rule of twelve testers; Google's developer verification of 2027; the unsigned-program warning on Windows; the payments that stopped the Hive; the closed accounts. For the last two the builder interviews Nir and writes only what can be shown with a date and a document.
+The first pages: Google not accepting Nir's identity documents (only what he can show, and never a picture or number of a document); Google's rule of twelve testers; Google's developer verification of 2027; the unsigned-program warning on Windows; the payments that stopped the Hive; the closed accounts. For the last two the builder interviews Nir and writes only what can be shown with a date and a document.
 When a company's decision looks wrong, its own appeal path is used first and the page records it. The pages are the series' evidence; they are written coolly even when the comic is not.
 
 ## 11.14 The press page (site/press.html)

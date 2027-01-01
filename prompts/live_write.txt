@@ -1,0 +1,8 @@
+WHAT HAS HAPPENED SO FAR:
+{{SO_FAR}}
+THE LAST SENTENCES HEARD:
+{{RECENT}}
+THE NEWEST SENTENCE:
+{{NEWEST}}
+Nothing we prepared answers this. Now write four answers yourself for {{OUR_GUY_NAME}} to say right now, one in each tone. Each one: at most 12 words, sayable in one breath, a direct reply to the newest sentence, pushing toward what he must get. Take a position. Do not merely agree, and do not only promise to check later if the facts above already give an answer. Use only the facts above and words spoken in the room. Never invent a number, a date, a promise or an approval.
+Return only this JSON object: {"lines": {"TONE_KEY": ""}, "best": "TONE_KEY"}

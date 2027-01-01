@@ -1,5 +1,7 @@
 # DECISIONS
 
+2027-01-01 (later the same day, with Claude Opus 5.6): Nir decided: (1) the phone stays, as a screen only; all choosing is in the laptop. (2) The laptop is never on the table; the advisor is secret. (3) The earphone is required, not optional, and says the best of the four options. (4) If nothing prepared fits, the local model writes new options, about 3 seconds more. (5) Our own APK first. Google Play is optional and later: show the public that it works, then ask Google together, as in 14 Peaks. The twelve apostles stay. This replaces "no phone at all" in the entry below.
+
 2027-01-01 — Nir rejected the RAG/vector matcher (all-MiniLM-L6-v2, dot product, nearest moments) after L4 passed only 6 of 20, and set the new vision: NO PHONE AT ALL, ONLY STRONG LAPTOP; NO RAG STYLE AT ALL, ONLY CAPABLE LOCAL AI CHOOSE BETWEEN THE PRE-PREPARED OPTIONS. He chose Claude Opus 5.6 to replace Claude Fable 5.2 as architect. The detailed hand-off is memory/handoffs/2027-01-01-opus-new-vision.md; Opus will correct the whole Bible.
 
 2027-01-01 — Builder addition, pending the architect's ruling: the Cheat Sheet in engine/pack.py now carries "our_guy_name" (regenerated events/sample-meeting/cheatsheet.json). Part 3.7's live_system prompt needs OUR_GUY_NAME, but the Part 1.9 Cheat Sheet schema has no field for it.

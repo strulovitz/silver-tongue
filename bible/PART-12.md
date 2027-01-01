@@ -1,12 +1,12 @@
 # SILVER TONGUE - THE BIBLE
-# PART 12 OF 12 - AFTER CHRISTMAS
+# PART 12 OF 12 - LATER
 
 ## 12.1 Purpose and order
 
 Everything here is built after milestone A8 (the release on GitHub). The order below is the architect's suggestion; Nir may change it, and the change is written in memory/DECISIONS.md.
 1. The watch.
 2. Encryption of the Wire, with pairing by QR code.
-3. The phone alone, with no laptop.
+3. (Cancelled: the phone alone, with no laptop. See 12.4.)
 4. Other screens: iPhone, iPad, headsets, glasses.
 5. More kinds of conversation.
 6. The bridge to the Hive.
@@ -14,7 +14,7 @@ Each item is small enough to be an amendment-sized job. Before starting any of t
 
 ## 12.2 The watch (Galaxy Watch6 Classic and other Wear OS watches)
 
-Step one, with no watch code. During a session the phone keeps one ordinary notification that is not marked as ongoing, and rewrites it silently whenever refined lines arrive: the best line as its title, the other three in its expanded text. Android copies ordinary notifications to the watch by itself. Test on the real watch whether the rewritten text appears there each time, and whether a setting "tap the wrist on new lines" is bearable in a real conversation. Record the plain result.
+Step one, with no watch code. During a session the phone keeps one ordinary notification that is not marked as ongoing, and rewrites it silently whenever lines arrive: the best line as its title, the other three in its expanded text. Android copies ordinary notifications to the watch by itself. Test on the real watch whether the rewritten text appears there each time, and whether a setting "tap the wrist on new lines" is bearable in a real conversation. Record the plain result.
 
 Step two, a small watch app. Kotlin, Compose for Wear OS, same package name and same signing key as the phone app, talking to the phone app through the Wearable Data Layer (messages), never to the laptop directly.
 - One screen: the best line, large. Turning the bezel or swiping moves through the four tones.
@@ -22,8 +22,8 @@ Step two, a small watch app. Kotlin, Compose for Wear OS, same package name and 
 - A long press pauses and resumes.
 - The watch shows the session as an ongoing activity so the line stays one glance away.
 - The watch stores nothing.
-An experiment for Nir's old idea of a secret signal on the wrist: when lines arrive that came from a simulated moment (an instant hit), the watch gives one soft tap; when only refined lines exist, none. He learns to glance when tapped.
-Traps: a watch app reaches ordinary users only through Google Play, so it follows milestone A9; the watch's battery; text must be readable at arm's length, so the watch shows one line at a time and never four.
+An experiment for Nir's old idea of a secret signal on the wrist: when prepared lines arrive, the watch gives one soft tap; when the lines are new and weaker, none. He learns to glance when tapped.
+Traps: without Google Play a watch app is hard for ordinary users to install, so step one may be all we offer until milestone A9; the watch's battery; text must be readable at arm's length, so the watch shows one line at a time and never four.
 Tests: on the Wear OS emulator against the scripted fake laptop; then on the real watch over wireless debugging; then Nir's wrist in the real-room test.
 
 ## 12.3 Encryption of the Wire
@@ -34,17 +34,9 @@ Version 1 of the Wire is unencrypted and relies on a private hotspot. Version 2:
 - The six-digit code remains for phones whose camera cannot be used, with a line saying it should be done on a private hotspot.
 The Wire's "wire" number becomes 2. Live and the phone both keep speaking version 1 to older partners for a while and say so on screen. This is an amendment to Part 4 first, then code.
 
-## 12.4 The phone alone
+## 12.4 The phone alone: cancelled
 
-For the day our guy has no laptop with him. The phone then gives the instant lines only: what it hears is matched against the moments the simulations prepared. No language model runs on the phone in the first version of this mode.
-- The Cheat Sheet travels to the phone over the Wire the evening before (a new message, an amendment to Part 4). The phone keeps the moments, the lines and the last-resort lines. "Forget this event" deletes them.
-- Hearing: sherpa-onnx for Android, with its voice detection and a streaming English speech model. Choose the model by a bake-off on testdata/, read side by side, exactly as in Part 6; start with the small streaming Zipformer models and the newest streaming Parakeet, and take the best that the phone runs cool.
-- Matching: the same recipe as Part 3, section 3.6, with the same model files (all-MiniLM-L6-v2 from local/models/minilm/) through the Sentence-Embeddings-Android library, and the same background sentences. First prove by test that the phone and the laptop produce the same nearest moments for the same 50 sentences.
-- The phone shows the sentence it heard, as always, so our guy can judge whether to trust the lines; small speech models make more mistakes across a room.
-- At session start, if no laptop is found, the app offers: "No laptop found. Use this phone alone? You will get the prepared lines only."
-- Test for an hour on the Samsung S22 Ultra, screen off, on the debug WAV microphone: battery lost, warmth, and whether Android let it live.
-Only after this works: an experiment with a small language model on the phone for refined lines, judged by the same bake-off reading and by heat. If the phone runs hot or slow, the experiment ends and the mode stays as it is.
-With this mode, phone apostles can use the real thing, and the promise "it works in an elevator" holds even without the bag.
+Nir, 1 January 2027: all the choosing is done in the laptop, and the phone is a screen. The earlier plan, in which the phone matched sentences to moments by itself, is withdrawn with the vector method it was built on. Do not build it, and do not put a language model, a speech model or any matching on the phone.
 
 ## 12.5 Other screens
 
@@ -62,7 +54,7 @@ Tones are data, and the Engine's prompts speak of "a conversation", so a new kin
 - The negotiation: salary, landlord, contractor, car dealer.
 - The interview. The appointment (doctor, bank, office), where the lines are mostly the right questions to ask.
 Each new kind is one hand-off that returns the tone set and any wording the prompts need for it.
-Also here: reading PDF and Word files in the Desk; and starter Cheat Sheets, made by us with deep simulations of common situations (a job interview, asking for a raise, a first date), shipped with the app so a new user or a phone apostle has something real on the first day. A Cheat Sheet of a general situation can be passed from one user to another as a file; a personal one should not be, and the Desk says so when exporting.
+Also here: reading PDF and Word files in the Desk; and starter Cheat Sheets, made by us with deep simulations of common situations (a job interview, asking for a raise, a first date), shipped with the app so a new user has something real on the first day. A Cheat Sheet of a general situation can be passed from one user to another as a file; a personal one should not be, and the Desk says so when exporting.
 
 ## 12.7 Rented machines
 

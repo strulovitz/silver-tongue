@@ -1,6 +1,6 @@
 # SILVER TONGUE - THE BIBLE
 # PART 0 OF 12 - FOUNDATIONS
-Written by the architect (Claude Fable) for Nir Strulovitz, 13 December 2026.
+Written by the architect (Claude Fable) for Nir Strulovitz, 13 December 2026. Corrected throughout on 1 January 2027 by the new architect, Claude Opus 5.6, after Nir's new decisions. For Live, the phone and Google, the text of the parts is now the current truth; the last amendment in AMENDMENTS.md says what changed and why. Earlier amendments on other subjects remain in force.
 
 ## 0.1 What we are building
 
@@ -10,7 +10,7 @@ Two things, on equal footing. Each feeds the other.
 
 THE APP. Silver Tongue prepares one person ("our guy") for one real conversation and then helps him during it.
 Before: AI models play every person in the room, several times, with variations. A Coach studies each run and learns what serves our guy. This is the Crystal Balls method applied to one meeting: shoot, read the wind, aim again.
-During: a laptop in his bag hears the room. After every sentence it sends his phone four things he could say right now. The phone is the face of the system; the laptop is the workhorse.
+During: a closed laptop in his bag hears the room. After every sentence that needs an answer, a capable AI model on that laptop understands what was said and chooses the best of the answers prepared in advance. His phone shows the four options, and his earphone says the best one. Nobody in the room can see that he has an advisor. The phone is only a screen and a voice; all the thinking is in the laptop.
 
 THE SERIES. "Strulovitz and the 12 Apostles": a daily comic, with songs, films, lessons and a public log, telling the true story of building the app, gathering the twelve testers Google demands, and the larger mission behind it (local AI in the hands of ordinary people against Big AI; the Hive as the grail).
 
@@ -18,8 +18,8 @@ Author and owner: Nir Strulovitz, Haifa. Everything is free and open source. Cod
 
 ## 0.2 How this Bible is used
 
-a. The builder is the coding agent in OpenCode (DeepSeek or another). The architect is Claude Fable. The owner is Nir.
-b. Each part is saved verbatim, word for word, as bible/PART-00.md to bible/PART-12.md. The builder never edits these files.
+a. The builder is the coding agent in OpenCode (DeepSeek or another). The architect is Claude Opus 5.6 (until 1 January 2027 it was Claude Fable). The owner is Nir.
+b. Each part is saved verbatim, word for word, as bible/PART-00.md to bible/PART-12.md. The builder never edits these files; the architect may, when Nir says so.
 c. Every morning the builder reads all parts of the Bible, then memory/STATE.md, and continues from there.
 d. The builder keeps three memory files and updates them at the end of every session, then commits and pushes:
    memory/STATE.md      where we are: milestone, step, what passed, what failed, the exact next action. Rewritten each time, short.
@@ -43,15 +43,15 @@ g. Nir is not a programmer and has attention deficit disorder. Every instruction
 9. The Hand-offs: daily comic, side dish, architect
 10. The Side Dish and Publishing: songs, voices, films, Moodle, site
 11. The Twelve: recruiting and keeping the apostles
-12. After Christmas: the watch, the phone alone, other screens, the bridge to the Hive
+12. Later: the watch, encryption, other screens, the bridge to the Hive
 
 ## 0.4 The programs
 
 ENGINE (Part 1). Python on the PC. Plays the simulations. Output: one text file, the Cheat Sheet.
 DESK (Part 2). A local web page on the PC. Our guy describes the event, pastes his material, starts the Engine, reads the Forecast.
-LIVE (Part 3). Python on the laptop in the bag. Hears through a USB microphone or through the phone's microphone, turns speech into text, produces four lines after every sentence.
+LIVE (Part 3). Python on the laptop in the bag. Hears through a USB microphone or through the phone's microphone, turns speech into text, and lets a capable local model choose the prepared answer that fits by meaning, or write a new one when nothing fits.
 WIRE (Part 4). The messages between laptop and phone over a local network with no internet.
-PHONE (Part 5). The Android app. Shows the four lines all the time. The Whisper button speaks the best line in the earphone only when pressed. Contains no AI in this version.
+PHONE (Part 5). The Android app, installed from our own APK. Shows the four options and speaks the best one into the earphone. A screen and a voice: it contains no AI, no matching and no decision, now or later.
 STORY (Parts 8 to 11). Files, hand-off prompts and scripts that make and publish the series.
 
 ## 0.5 Vocabulary (use these exact words in code, files and prompts)
@@ -73,8 +73,11 @@ Cue: the sentence that triggers a moment.
 Tone: one of four ways to answer. Tones are data, not code.
 Cheat Sheet: the packed result of the Engine, one JSON file.
 Forecast: the part of the Cheat Sheet he reads the night before.
-Live brief: the short text the live model reads before every suggestion.
-Whisper: the button, and the act of speaking the best line into the earphone.
+Live brief: the short text about our guy and the room that the live model always has in front of it.
+Live model: the one capable local model that chooses, and writes when nothing fits. Role name LIVE.
+Prepared: an answer that comes from the Cheat Sheet. New: an answer the live model wrote because nothing prepared fitted.
+Quiet: the live model's word for a sentence that needs no answer.
+Whisper: the phone speaking a line into the earphone. The best line is whispered by itself; the button whispers another one.
 Session: one real conversation, from Start to End on the phone.
 Hand-off: a self-contained prompt for a new chat with the architect.
 Series Book: the files that define the series (Part 8).
@@ -86,7 +89,7 @@ Station: one chapter of the series. Apostle: one tester. Side dish: everything i
 Rule 1. No database. Data lives in JSON and text files.
 Rule 2. Models produce words, never numbers. No scores, no probabilities, no ratings. Where a choice is needed the model names it in a word. Counting is done by Python only.
 Rule 3. Every model is reached through an OpenAI-compatible HTTP endpoint named in config/settings.env. Each role has its own model line. Any role can point anywhere: OpenRouter, a local server, a rented machine. No model name appears in code. No model is holy; the defaults are a starting point.
-Rule 4. Development uses fast cloud models through OpenRouter for every role, including the live role. A local model is not used until the whole chain works end to end (milestone A6). It then enters by editing settings lines only (Part 6).
+Rule 4. The Engine may use cloud models through OpenRouter. The live role is local from the first day: it runs on the laptop, and choosing and writing during a conversation never need the internet.
 Rule 5. Every job is resumable. Save after every step, keep a status per step, skip what is done.
 Rule 6. Every stage has a test the builder runs alone, with files in place of a live human voice. Test audio is recordings of native English speakers. Nir's voice and his girlfriend's voice are never used for tests and never cloned.
 Rule 7. Ask models for JSON, validate, retry up to 3 times with the rejection reason, log the failure, continue.
@@ -101,20 +104,22 @@ Rule 14. What the hand-offs return (plot, scripts, lyrics, prompts) is the archi
 ## 0.7 Decisions already made (do not reopen them)
 
 These were settled between Nir and the architect. They are listed so that nobody re-argues them later.
-a. The laptop in the bag is the main mode, not an option.
-b. The phone app is built first among the user-facing pieces and is the face of the system. In this version it has no AI inside.
-c. A suggestion appears after every sentence heard, on the screen, continuously. The earphone speaks only when Whisper is pressed.
-d. The system does not try to recognize who is speaking. It cares only about what was said. Our guy ignores suggestions that follow his own words.
-e. Filler lines are a last resort. The system always tries to give the real thing.
-f. The live model never uses thinking. Thinking belongs to the simulations.
+a. The laptop is closed and in the bag, always. It is never on the table. An advisor that can be seen is a failure.
+b. The phone app is the face of the system: a screen and a voice, with no AI inside. This is permanent, not only for this version.
+c. The phone shows the four options, and the earphone says the best one by itself. The earphone is a required part of the system, not an option. (Changed by Nir, 1 January 2027; before, the earphone spoke only when a button was pressed.)
+d. The system does not identify voices. The live model judges from the words alone whether our guy himself is probably speaking, and then stays quiet. It will sometimes be wrong; he ignores it or presses once to stop it.
+e. The order is fixed: first a prepared answer; if none fits, the live model writes four new ones; filler (last_resort) only when the model itself failed, on the screen and never in the ear.
+f. The live model runs with thinking mode off, because of time. Understanding is not lost: it must first write in a few words what the speaker wants, and only then choose.
 g. Simulations may run on cloud models chosen by the user through OpenRouter, or on local models. The Desk shows one plain line saying which, because cloud simulations send his pasted material to that provider.
 h. The user may paste any material he chooses about himself and about others. The app does not scrape anything by itself. He is an adult and responsible for his use; one plain notice screen says so.
 i. English only. No Hebrew, now or later in this Bible.
-j. The watch, and a phone that works with no laptop, come after Christmas (Part 12).
-k. The APK on GitHub comes before Google Play. Google Play follows when twelve testers have completed fourteen days.
+j. The watch comes later (Part 12). A phone that works with no laptop is cancelled: no AI and no matching on a phone.
+k. The APK on GitHub comes first, and it does not depend on Google Play. Google Play is optional and later: first we show the world that it works, then the public helps to ask Google (Part 7, 7.6).
 l. The app is free. Nothing is sold.
 m. Which models are already installed on Nir's computers does not matter. Download candidates and pick the best (Part 6).
 n. Series tone: the cast teases Nir without mercy, and he can take it. Two things are never a joke: the extinction of mankind and the Hive. The enemy, Big AI, is named Satan in Nir's own voice. Centre the mission and the reader's choice. Show Nir and his girlfriend's mutual love in the agreed scenes. Keep private conversations private and distinguish imagined scenes from actual events.
+
+o. No vectors. No sentence embeddings, no similarity arithmetic, no "nearest" anything, anywhere in the project. They compare wording, not meaning, and failed the real test on 1 January 2027 (6 right of 20). A capable model that understands the conversation chooses.
 
 ## 0.8 Repository layout (github.com/strulovitz/silver-tongue)
 
@@ -142,17 +147,17 @@ Two tracks run side by side. Track A is built on the laptop (Debian 13, RTX 5090
 Track A, the app:
 A1. Day one (0.10).
 A2. Engine passes its full test on the sample meeting (Part 1).
-A3. Live answers a recorded meeting with four lines after every sentence (Part 3).
-A4. The phone shows those lines and Whisper speaks (Parts 4 and 5).
+A3. Live answers a recorded meeting: the local model chooses prepared answers by meaning and writes when none fits (Part 3).
+A4. The phone shows the options and the earphone says the best one (Parts 4 and 5).
 A5. The Desk creates and runs an event from the browser (Part 2).
-A6. Real-room test: Rode microphone, laptop in the bag, phone on the table.
-A7. Local models enter (Part 6).
-A8. Release on GitHub (Part 7). Target: Christmas 2026.
-A9. Google Play closed test, started the day twelve apostles exist (Parts 7 and 11). It does not wait for A7.
+A6. Real-room test: Rode microphone, closed laptop in the bag on battery, phone as the screen, earphone in the ear.
+A7. Everything local, other computers, installers (Part 6). The live model itself is local since A3.
+A8. Release on GitHub: the APK and the PC program (Part 7).
+A9. Google Play, optional, only when Nir says so, after the public has seen the app working (Part 7, 7.6).
 
 Track B, the series:
 B1. The Series Book is saved (Part 8) and the first hand-off is made (Part 9).
-B2. Episode 1 and the call for the twelve go public (Parts 10 and 11). As early as possible: Google's fourteen days cannot be shortened.
+B2. Episode 1 and the call for the twelve go public (Parts 10 and 11). The twelve are asked first to use the app from our own APK, and later to stand with Nir before Google.
 B3. The daily rhythm: Captain's Log, hand-off, comic page, filing, publishing.
 B4. The side dish: songs, voices, films, lessons.
 
@@ -161,7 +166,7 @@ When time is short, the order of sacrifice is: side dish first, then the Desk's 
 ## 0.10 Day one, before any feature
 
 For Nir:
-1. Open a Google Play Console personal account (25 dollars, government ID). The steps are in Part 7. Do it today.
+1. Open a Google Play Console personal account (25 dollars, government ID). Done in December 2026; the result is in Part 7, 7.4.
 2. Put an OpenRouter key into config/settings.env when the builder asks.
 
 For the builder, on the laptop:

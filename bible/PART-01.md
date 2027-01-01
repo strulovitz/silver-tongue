@@ -40,7 +40,8 @@ sources/status.txt: "Project Falcon is three weeks behind because a vendor deliv
     RUNS_PER_ROUND=4
     MIN_TURNS=12
     MAX_TURNS=30
-    GAP_COUNT=15
+    GAP_COUNT=30
+    LIVE_MAX_MOMENTS=100
     PARALLEL_RUNS=3
     TEMPERATURE_CAST=0.9
     TEMPERATURE_OTHER=0.6
@@ -185,14 +186,16 @@ gaps.txt
     EVERYTHING THE RUNS ALREADY COVERED (one line per cue):
     {{CUES}}
     THE FOUR TONES: {{TONES}}
-    List up to {{GAP_COUNT}} things that could be said to our guy in the real conversation that no run covered. Prefer the hardest ones: the question he fears, the accusation, the trap, the offer he must not accept. Write the lines by the same rules: at most 14 words, sayable, specific.
+    List up to {{GAP_COUNT}} things that could be said to our guy in the real conversation that no run covered. Every one must be really different from what is covered and from the others: a new wish, not new words.
+    Cover two kinds. First the hardest ones for this event: the question he fears, the accusation, the trap, the offer he must not accept. Then the moves that come in almost any conversation, in the form they would take here: someone calls for a vote or a decision right now; someone wants to postpone everything; he is asked for a plain yes or no; he is asked for a number he does not have; someone answers for him or takes his credit; someone says he already agreed; a half offer; an unexpected good offer; a personal question; bad news that changes everything; someone defends him.
+    Write the lines by the same rules: at most 14 words, sayable, specific, a direct reply.
     Return: {"moments": [{"cue": "the sentence someone says", "also_heard_as": ["", ""], "situation": "", "lines": {"TONE_KEY": ""}, "best": "TONE_KEY"}]}
 
 merge.txt
     OUR GUY'S SHEET: {{OUR_GUY_SHEET}}
     THE PERSONS (public parts and how they behaved): {{PERSONS}}
     ALL COACH REPORTS: {{COACH_REPORTS}}
-    Merge the lessons into at most 12, the strongest first, with no repeats. Then write the live brief: at most 250 words that a fast assistant will read before every suggestion it makes during the real conversation. It must hold his real interest, what he must get, what he must avoid, the facts he can use, and how each person tends to behave.
+    Merge the lessons into at most 12, the strongest first, with no repeats. Then write the live brief: at most 250 words that the live model keeps in front of it during the real conversation. It must hold his real interest, what he must get, what he must avoid, the facts he can use, and how each person tends to behave.
     Return: {"lessons": [""], "live_brief": ""}
 
 forecast.txt
@@ -217,6 +220,7 @@ date: WITTY "quick and playful"; WARM "sincere and romantic"; COOL "relaxed and 
 
     {"schema_version": 1,
      "event": {"id": "", "title": "", "created_at": ""},
+     "our_guy_name": "the name from the sheets, copied by pack.py",
      "tones": [{"key": "", "meaning": ""}],
      "live_brief": "",
      "lessons": [""],
@@ -228,6 +232,8 @@ date: WITTY "quick and playful"; WARM "sincere and romantic"; COOL "relaxed and 
 
 For a moment that comes from a run, pack.py copies the cue from the run file by turn number. Never trust a model to quote.
 pack.py drops a moment whose lines are missing or over the word limit, and drops exact duplicates.
+The live model reads all the moments at once, so there is a limit: at most LIVE_MAX_MOMENTS (100). If there are more, pack.py keeps all the gaps, then the moments of the last round, then those of earlier rounds until the limit, and prints how many were left out.
+also_heard_as stays in the file. It is used by test L4 only; the live model is not shown it.
 The sheets with the "hides" fields stay in work/ and are never copied into the Cheat Sheet.
 
 ## 1.10 Validators (engine/validators.py)
@@ -244,6 +250,8 @@ e. Parallel runs write separate files. Only the main thread writes status.json.
 f. A person never receives another person's sheet. Prove it: write one fully assembled character prompt into the log at the start of each job.
 g. Seeds or temperatures must differ between runs, or the runs repeat.
 h. A commercial model may refuse to play an unpleasant person or a romantic scene. That is what the refusal fallback in 1.4 e is for.
+
+i. Near twins. Four runs of one meeting produce many moments that ask the same thing in other words. This does no harm to a model that understands, but every twin takes the place of something not covered. The cure is in gaps.txt, which asks for different wishes and not different words. Coverage is the limit of the product: what was never prepared must be written live, and that is weaker.
 
 ## 1.12 Tests (the builder runs these alone)
 

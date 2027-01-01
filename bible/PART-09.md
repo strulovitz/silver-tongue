@@ -19,11 +19,11 @@ ARCHITECT: rarely. Prompt tuning from reports, engineering problems, design chan
 The program fills the template of that kind (9.4 to 9.6) from the files named in it and refuses to finish if any placeholder is left empty or any file is missing.
 Then the builder gives Nir these steps, exactly:
 1. Open the file <path>. Select all. Copy.
-2. Open a new chat with Claude Fable (the newest one) in OpenRouter. Paste. Send.
+2. Open a new chat with the architect (Claude Opus 5.6) in OpenRouter. Paste. Send.
 3. When the answer is complete, copy the whole answer.
 4. Paste it to me here.
 The builder saves the answer verbatim as answer.md beside the hand-off, and only then works from it (Rule 14).
-If Claude Fable is not available, any of the strongest models may receive the same hand-off; it is self-contained.
+If he is not available, any of the strongest models may receive the same hand-off; it is self-contained.
 
 Every answer is asked to use fixed marker lines (for example "=== IMAGE PROMPT 1 ==="), so the builder can cut it into files without guessing.
 
@@ -32,8 +32,8 @@ Every answer is asked to use fixed marker lines (for example "=== IMAGE PROMPT 1
 Save this text verbatim. Update only its last paragraph.
 
 "THE PROJECT. Nir Strulovitz lives in Haifa, Israel. He cannot code; he builds software by directing AI models. For ten years he has warned that the AI of the giant cloud companies ('Big AI') is leading mankind to extinction; he calls it Satan and means it. He is not against AI: he believes it cannot be stopped, and that the answer is local AI on ordinary people's own machines and, in the end, his project the Hive, a network of such machines. He has written free books about this and once wrote to the Pope; nobody answered.
-Silver Tongue is his new free, open-source app. Before an important conversation, AI models on the user's PC play every person who will be in the room, several times, and a Coach learns what works. During the real conversation a laptop in the user's bag listens and sends his phone four things he could say, after every sentence. It runs on the user's own machines.
-Nir is building in public and gathering twelve testers for the Google Play route. The comic, 'Strulovitz and the 12 Apostles', has songs, films and lessons around it. His dream is a life with the woman he loves. Their mutual affection is visible in the agreed scenes. Give the public a useful project to try and a reason to share it.
+Silver Tongue is his new free, open-source app. Before an important conversation, AI models on the user's PC play every person who will be in the room, several times, and a Coach learns what works. During the real conversation a closed laptop in the user's bag listens, and a local AI on it understands what is said and chooses the best of the prepared answers. His phone shows four options and his earphone whispers the best one. Nobody in the room knows. It runs on the user's own machines.
+Nir is building in public and gathering twelve people who use the app from his own site; later they will help him ask Google to let it into Google Play. The comic, 'Strulovitz and the 12 Apostles', has songs, films and lessons around it. His dream is a life with the woman he loves. Their mutual affection is visible in the agreed scenes. Give the public a useful project to try and a reason to share it.
 You, the model reading this, are the architect: you designed the system and you write the series. You have no memory of earlier chats, and that is expected. Everything you need is in this message. Nir is not technical and has attention deficit disorder. He will copy your whole answer and paste it to a simpler model that files it. So: no tables, no collapsible sections, no equations; plain headings and lists; anything meant to be pasted somewhere else goes in its own code block.
 WHERE THINGS STAND TODAY: {{STATE_PARAGRAPH}}"
 

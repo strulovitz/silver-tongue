@@ -42,7 +42,7 @@ Screen 4, the event when Ready. Four tabs.
 - Forecast: headline, the short summary, the forecast, what to expect from each person, three things to do, three things not to do, how to open.
 - Lessons: the final list.
 - Runs: every run in the run viewer, with the Coach's outcome and turning points beside it.
-- Lines: every moment, with its cue, its situation, its four lines, and the best tone marked.
+- Lines: every moment, with its cue, its situation, its four lines, and the best tone marked. These are the answers the live model will choose from.
 - Buttons: "Make this the active event", "Export Cheat Sheet" (downloads cheatsheet.json), "Add material and simulate again".
 Home also has "Import Cheat Sheet", for when the simulations ran on another computer than the one that goes into the bag.
 
@@ -51,7 +51,7 @@ Screen 5, settings.
 - One model line per role (Director, Stage manager, Avatar, Coach, Live) and the cast list. Each is a text field with a "choose" button that lists the models from OpenRouter's live model list.
 - A button "Test" that runs llm_ping for every role and shows, per role, the model, the seconds, and one word: works or failed.
 - The spending guard limit.
-The local preset is added to this screen in Part 6.
+The Live line names a model on this computer (Part 3). The presets are added to this screen in Part 6.
 
 The run viewer is also what Nir films for the series. Make it readable from a camera: large type, dark background, strong colors.
 

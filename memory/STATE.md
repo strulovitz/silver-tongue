@@ -1,21 +1,19 @@
 # Silver Tongue | Current state
 
-## RESTART POINT (1 January 2027) — READ THIS FIRST
+## RESTART POINT (1 January 2027, after the architect's work): READ THIS FIRST
 
-Nir chose Claude Opus 5.6 as the new architect (replacing Claude Fable 5.2).
-Read `memory/handoffs/2027-01-01-opus-new-vision.md` before anything else: it
-explains Nir's new vision (NO PHONE AT ALL, ONLY STRONG LAPTOP; NO RAG STYLE AT
-ALL, ONLY CAPABLE LOCAL AI CHOOSE BETWEEN THE PRE-PREPARED OPTIONS), the L4
-failure (6 of 20), and what Opus must correct in the Bible.
+Claude Opus 5.6 corrected the Bible to Nir's decisions: no vectors; a capable local model on the closed laptop in the bag chooses the prepared answer by meaning and writes new ones only when nothing fits; the phone is a screen; the earphone is required and says the best answer by itself; our own APK first, Google Play optional and later.
 
-## App engineering status (1 January 2027)
+NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 1.
+
+## App engineering status
 
 - A2 (Engine) complete: events/sample-meeting/cheatsheet.json has 51 moments.
-- A3 (Live) built today: live/ modules + test_live.py; L1, L2, L3, L5, L6, L7
-  ran and passed; L4 failed 6/20 because the MiniLM vector/RAG matcher matches
-  wording, not meaning. Nir rejected the vector approach; waiting for Opus.
-- A4 (Wire + phone), A5 (Desk) not started. Phone app must follow the new vision.
-- Test recordings are local only (testdata/*.wav, local/models/): not in git.
+- A3 (Live) in work: microphone, listener and speech-to-text passed (L1 to L3). The new choice test L4 passed with silver-live (Qwen3.8 27B): 16 of 20 prepared, small talk quiet, median 1.6 seconds on mains. chooser.py and session.py are still to be written; L5 to L8 are to be run.
+- Not measured: battery time and speed in the bag with the live model (L8).
+- A4 (Wire and phone), A5 (Desk) not started.
+- Test recordings are local only (testdata/*.wav): not in git.
+- Google did not accept Nir's license and identity card (told by Nir, 1 January 2027).
 
 ## 22 December 2026 — Suno 6.1 Moodle page (Open Bench) COMPLETE: all 12 songs embedded
 
@@ -69,4 +67,4 @@ Fable's Engine tuning answer was saved verbatim in memory/handoffs/2026-12-14-en
 
 REMAINING FAILURE: the cut-rate test fails in 4 of 8 runs: r1_v2 Priya 1/2, r1_v3 Alex 3/13, r1_v4 Alex 3/12, and r2_v3 Alex 3/12. The models sometimes ignored the two-sentence instruction, so code cut the extra sentences. This is one quality-check failure, not half of the project failing. No further prompt change was made. events/sample-meeting/TUNING-REPORT.txt has every count and test result. events/sample-meeting/REPORT.txt has all round-two transcripts and lessons.
 
-A3 has NOT started. Before app engineering, read the Bible, amendments and engineering records. Never start A3 or paid simulations as part of media production.
+Before app engineering, read the Bible, amendments and engineering records. Never start A3 or paid simulations as part of media production.

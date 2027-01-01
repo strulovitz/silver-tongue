@@ -4,7 +4,7 @@
 ## 8.1 What the series is
 
 Title: STRULOVITZ AND THE 12 APOSTLES. Under it, always: "A true story. Still happening."
-A daily comic page, with songs, films, lessons and a public log around it (Part 10). It tells, as it happens, how a man in Haifa who cannot code builds Silver Tongue with AI, why Google makes him find twelve strangers, and what he is really after.
+A daily comic page, with songs, films, lessons and a public log around it (Part 10). It tells, as it happens, how a man in Haifa who cannot code builds Silver Tongue with AI, why twelve strangers join him before the closed door of Google, and what he is really after.
 
 The three wishes of the hero, which every reader should be able to repeat:
 1. To build something people actually want: an app that tells you what to say.
@@ -114,8 +114,9 @@ Google's fourteen days and the fourteen stations are the same number. A station 
 10. Nothing to Hide. The open code, and the airplane-mode test on camera.
 11. The Twelve Chairs. The table is full. A thirteenth chair appears, facing the reader.
 12. Fourteen Days. The test. One candle a day.
-13. The Waiting Room. The application to Google.
+13. The Waiting Room. The public asks Google together with him.
 14. The Door. Google's answer, whatever it is, and the invitation to the twelve to become the first twelve Worker Bees of the Hive.
+The road since 1 January 2027: first the app on people's phones from our own APK, then the twelve, then Google. Google not accepting his documents belongs to station 9. Like 14 Peaks, and only if it really happens: the door opens because the public asked.
 Later seasons, as possibilities and not promises: the release and its users; the Resurrection (the books, Butlerism, the letter); the Hive; the Grail; the Journey.
 
 ## 8.8 The files of the series

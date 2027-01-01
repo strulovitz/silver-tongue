@@ -284,3 +284,10 @@
 - Nir rejected the RAG/vector approach completely and gave his new vision: NO PHONE AT ALL, ONLY STRONG LAPTOP; NO RAG STYLE AT ALL, ONLY CAPABLE LOCAL AI CHOOSE BETWEEN THE PRE-PREPARED OPTIONS. He chose Claude Opus 5.6 to replace Claude Fable 5.2 as architect.
 - Wrote the detailed hand-off memory/handoffs/2027-01-01-opus-new-vision.md (10,634 characters) and added a pointer at the top of memory/STATE.md and the global AGENTS.md. Next: Nir restarts OpenCode with Opus 5.6 and asks Opus to read the hand-off and correct the whole Bible.
 - Logs of the Live tests are in logs/live/ (git-ignored); local model files and test WAVs are not committed.
+
+## 2027-01-01: Claude Opus 5.6, the new architect, corrects the Bible
+- Read the whole Bible. Tested the idea locally before writing, at no cost, with Qwen3.8 27B on the laptop on mains. An older draft in which one call both chose and wrote went to new lines far too often (15 of 19 in the unseen meeting), so choosing and writing are two calls.
+- Final prompts, live/choose_check.py: 16 of 20 prepared (10 the very same moment; the vectors had 6), small talk 4 of 4 quiet, surprises 3 of 3 noticed, 0 invalid, median choice 1.60 s, longest 2.55 s, writing about 5 s in all. Live model and speech model together: 20.8 GB.
+- Known weak points: our guy's own words are recognized only part of the time; a sudden call for a vote got a prepared answer that fits only halfway; battery not measured.
+- Changed Parts 0 to 9, 11 and 12, prompts, settings example; added the last amendment and the builder's steps.
+- Read Google's developer verification pages: outside Google Play our APK still installs; the free limited account (50 devices) asks for no government ID. Written in Part 7, 7.5.
