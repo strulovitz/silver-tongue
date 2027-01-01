@@ -4,7 +4,9 @@
 
 Claude Opus 5.6 corrected the Bible to Nir's decisions: no vectors; a capable local model on the closed laptop in the bag chooses the prepared answer by meaning and writes new ones only when nothing fits; the phone is a screen; the earphone is required and says the best answer by itself; our own APK first, Google Play optional and later.
 
-NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 1.
+STEP 1 of memory/handoffs/2027-01-01-builder-steps.md is DONE (settings.env cleaned; matcher.py, background.txt, live_turn.txt and local/models/minilm deleted; sentence-transformers uninstalled; tokenizers kept).
+
+NEXT ACTION: memory/handoffs/2027-01-01-builder-steps.md, STEP 2 (live/chooser.py, replacing live/writer.py). Wait for Nir's go.
 
 ## App engineering status
 

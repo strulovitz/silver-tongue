@@ -291,3 +291,12 @@
 - Known weak points: our guy's own words are recognized only part of the time; a sudden call for a vote got a prepared answer that fits only halfway; battery not measured.
 - Changed Parts 0 to 9, 11 and 12, prompts, settings example; added the last amendment and the builder's steps.
 - Read Google's developer verification pages: outside Google Play our APK still installs; the free limited account (50 devices) asks for no government ID. Written in Part 7, 7.5.
+
+## 2027-01-01: STEP 1 done (DeepSeek, builder)
+- Read the whole corrected Bible, all amendments, STATE.md and memory/handoffs/2027-01-01-builder-steps.md.
+- config/settings.env: Live lines replaced by the Part 3, 3.10 lines (MODEL_LIVE=silver-live, local Ollama URL, no OpenRouter key for Live); GAP_COUNT=30; LIVE_MAX_MOMENTS=100; LIVE_MAX_TOKENS and NEAREST_MOMENTS removed. The OpenRouter key was not printed.
+- Deleted live/matcher.py, live/background.txt, prompts/live_turn.txt and local/models/minilm/.
+- Uninstalled sentence-transformers (installed in ~/.local; PEP 668 needed --break-system-packages). Kept tokenizers and faster-whisper: both still import.
+- Checked Ollama model silver-live exists: num_ctx 16384, temperature 0.2.
+- Live code still imports matcher/writer until STEP 2 and STEP 3; not run in between.
+- Next: STEP 2, live/chooser.py.
